@@ -78,6 +78,11 @@
 | **72. The Concord of the Unscripted Margin** | Rather than destroying or banishing The Human, Hobbs and Ilyria formally ratify a sovereign treaty designating an expanse of reality exempt from causal scripts and Fate threads, proving cosmic order can coexist with pure free will. | **Hobbs, Ilyria, The Human, Shanli:** Book 6 Act V. | Book 6 |
 | **73. The Unscripted Thread (Shanli's Keepsake)** | The Human gifts Shanli a single silver-and-blue thread of pure unscripted contingency from his coat; kept in her investigation journal, it serves as an eternal reminder that the next second is always unwritten. | **Shanli, The Human:** Book 6 Act V. | Book 6 |
 | **74. Nova Probability Ripples (Calderis Interlude)** | The wandering proximity of The Human causes baseline statistical anomalies across Aurence on Nova, noted on subterranean Jokin sensors by Prof. Farrow, Wren Castellan, and Idris Achebe. | **Farrow, Wren, Idris:** Book 6 Act I. | Book 6 |
+| **75. The Living Threshold (Imprisonment of The Unbounded)** | Cassian (Void Rune) and Brian (fluid Continuation) defeat The Unbounded by weaving a recursive self-folding doorway (Klein bottle corridor) that traps the entity's borderless hunger inside its own infinite expansion. | **Cassian, Brian, Sigils:** Book 7 Act V. | Book 7 |
+| **76. The Bell of the First Echo** | An ancient bronze tuning fork from Hobbs's original rustic village; its humble, pure acoustic chime re-establishes physical coordinate anchors when local geometry completely collapses. | **Hobbs, Kaelen, Cassian:** Book 7 Act I & IV. | Book 7 |
+| **77. Dax's Dimensional Braces** | An evolution of the Bond-Anchor where Dax projects massive copper-gold tethers across miles of open void to physically lock drifting floating terraces together against spatial collapse. | **Dax, Cassian, Astoth:** Book 7 Act III. | Book 7 |
+| **78. Brian's Spatial Flow** | Brian learns to channel his fluid Continuation light through folded and compressed dimensions without friction or vertigo by treating space like rushing water currents. | **Brian, Cassian:** Book 7 Act II. | Book 7 |
+| **79. Umbergate's Acoustic Tea Ceremony** | The quiet ritual shared between Cassian Thorne and Warden Kaelen on foggy cantilevered balconies, showcasing Umbergate's contemplative acoustic culture before war. | **Cassian, Kaelen:** Book 7 Act I. | Book 7 |
 
 ---
 

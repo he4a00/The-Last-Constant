@@ -35,7 +35,7 @@
 
 ### C. The Circle of Lieutenants & The Concord of the Hearth (Locked Canon Ruling)
 Each Sigil's world is anchored by a trusted mortal second-in-command:
-- **Warden Kaelen (Umbergate — Retainer to Cassian):** Chief threshold ranger of the Silent Marches; communicates via slate tuning-fork acoustic resonance and eloquent silence.
+- **Warden Kaelen (Umbergate — Retainer to Cassian):** Chief threshold ranger of the Silent Marches and commander of the Void-Glider Corps. Communicates via slate acoustic resonance and eloquent silence. Shares a quiet, sacred tea ceremony with Cassian on foggy balconies; fiercely refuses to let Cassian shoulder spatial strain alone, ringing the Great Sunk Bell with bare hands and striking Hobbs's rustic bronze tuning fork (*The Bell of the First Echo*) to anchor Umbergate's coordinates against The Unbounded (Book 7).
 - **First Oath-Bearer Theron (Vael — Retainer to Amyas):** Commander of the Resonant Citadel and covenant brother.
 - **Archon Linnea (Ilmere — Retainer to Selwyn):** Lead calculation archivist of the Sea of Echoes.
 - **Scribe-Arbiter Vaelen (Kethys — Retainer to Ilyria):** High milestone arbiter of the Pale Steppe.

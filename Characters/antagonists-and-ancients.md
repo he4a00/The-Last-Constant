@@ -88,6 +88,7 @@ Because the Seven Ancients were involuntarily generated the moment Hobbs separat
 - **Combat Mechanics & Philosophy (Locked Canon Ruling):**
   - **Spatial Inversion & Collapse of Distance:** The Unbounded folds and collapses spatial geometry until distance itself ceases to exist. It compresses thousands of leagues into an inch, collapsing planetary atmospheres and tectonic plates into each other and erasing defensive margins.
   - **Grudge Against Cassian:** Despises Cassian's Void Rune, arguing that boundaries, doorways, and thresholds are artificial prisons invented by cowards to divide what was meant to be one infinite expanse. Focus of **Book 7 (*The Silent Threshold*)**.
+  - **Defeat & Imprisonment in The Living Threshold (Book 7 — Locked Canon Ruling):** In the climax of Book 7, Cassian and Brian refuse to fight infinity with rigid walls. Instead, they combine the Void Rune with fluid Continuation light to construct **The Living Threshold**—an endless, self-folding recursive corridor (Klein bottle geometry) that perpetually redirects The Unbounded's borderless expansion back into itself, sealing the entity within its own boundless hunger outside mortal reality.
 
 ### D. The Human (The Unscripted / Fourth Ancient — Opposite of Fate)
 - **Domain:** Mortal anomaly, defiance of prophecy, chaotic free will, absolute unscripted contingency.
