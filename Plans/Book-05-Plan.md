@@ -82,12 +82,12 @@
   - Pushing Brian to his absolute physical and spiritual limits, Ryo unleashes true Killing Intent and compressed temporal fields.
   - Brian is forced to stop relying on visual reactions and align entirely with the invisible rhythm of intent, earning Ryo's grim nod of approval.
 - **Chapter 111 — The Primordial Crucible:**
-  - Brian steps into the ancient **Primordial Crucible** at the center of the Door-World, where the unrefined currents of all seven Runes swirl like a celestial storm.
-  - Brian must hold his clear-water soul centered without drowning or being overwritten by the foreign elements.
+  - Brian steps into the ancient **Primordial Crucible** at the sunken center of the Door-World, where the unrefined currents of all seven Runes swirl like a celestial storm of seven unaligned colors (crimson Destruction, slate Void, silver Fate, gold Mind, copper Bond, and shifting Form).
+  - Rather than fighting or resisting the roaring storm, Brian allows the foreign torrents to wash through his **clear-water soul** like water flowing through a sieve, using their friction to refine his White Rune without being overwritten.
   - Hobbs watches quietly from the upper gallery, deliberately withholding intervention as Brian faces the trial alone.
 - **Chapter 112 — The Unbroken Flow:**
   - Within the roaring currents of the Crucible, Brian releases all imitation of swords and armor.
-  - From the depth of his Peaceful Loop soul, his **original Spirit Weapon** is born: a brilliant, shifting construct of seamless white light that embodies **Continuation**—fluid like water, unyielding like diamond, incapable of being broken or unlinked.
+  - From the depth of his Peaceful Loop soul, his **original Spirit Weapon** is born: **a shifting blade of fluid white light** that embodies pure **Continuation and Flow** without rigid fixed geometry—transitioning seamlessly between an unbreakable solid edge and fluid liquid radiance.
   - Brian steps out of the Crucible holding his true weapon, recognized by all Six Sigils as an awakened equal.
 
 ---

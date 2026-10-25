@@ -50,7 +50,7 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 
 ### A. The Lord of Darkness (First Ancient — Opposite of White Rune)
 - **Domain:** Total entropy, the heat death of stars, decay of memory, and cessation.
-- **The Cosmic Weariness of Continuation (Locked Philosophical Worldview):**
+- **The Cosmic Weariness of Continuation:**
   - When the Lord of Darkness communicates with Hobbs and Brian, he does not speak in mindless malice. He views himself as the **compassionate, necessary sleep of an exhausted universe**.
   - **The Grievance Against Hobbs:** He argues that Hobbs's insistence on infinite reincarnation loops, continuous mortal struggles, and the White Rune's law of Continuation is a selfish, cruel refusal to let suffering souls finally rest in peaceful, eternal silence: *"You wake them only to watch them weep again, Hobbs. You force a dying universe to keep walking on broken legs because you cannot bear to sit in the dark alone."*
 - **Presence:** A vast, silent twilight that bleeds warmth from living souls. Watched Nova for four decades through a torn spatial seam.
@@ -67,7 +67,10 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 ### D. The Human (The Unscripted / Fourth Ancient — Opposite of Fate)
 - **Domain:** Mortal anomaly, defiance of prophecy, chaotic free will.
 - **Appearance:** A **ragged wanderer woven from broken timelines**—a threadbare traveler in a heavy coat patched from the unspun threads of shattered worlds.
-- **Mechanics & Parley:** Carries no weapons and radiates no divine aura, but his mere presence causes causal scripts, prophecies, and predetermined `IF/THEN` verdicts to shatter into unpredictable mortal choices. Initiates the first major philosophical parley with Hobbs and Ilyria in **Book 6**.
+- **Mechanics:** Carries no weapons and radiates no divine aura, but his mere presence causes causal scripts, prophecies, and predetermined `IF/THEN` verdicts to shatter into unpredictable mortal choices.
+- **Vocal Cadence & Attitude Toward Hobbs (Book 6 Parley — Locked Canon Ruling):**
+  - **A Weary, Equal Peer:** When The Human speaks with Hobbs, he uses zero divine titles, honorifics, or bowing. He speaks like an old, tired acquaintance sitting across a dying campfire, using a dry, grounded mortal cadence.
+  - **Shared Grief of Lost Timelines:** Addresses Hobbs with quiet melancholy rather than fury: *"Neither of us belongs to this sky, Hobbs. We are the only two left who remember the names of the worlds you burned to build this one."*
 
 ### E. The Undivided (Fifth Ancient — Opposite of Mind)
 - **Domain:** Assimilation, erasure of ego, the hive mind.
@@ -75,11 +78,11 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 
 ### F. The Amalgam (Sixth Ancient — Opposite of Bond)
 - **Domain:** Grotesque fusion, forced cohesion, dissolution of identity.
-- **Appearance:** An **undifferentiated, weeping biomass** of translucent slime, shifting bone, and melted sinew that continuously subsumes and fuses the faces and limbs of absorbed victims into a single collective shriek of corrupted connection.
+- **Appearance:** An **undifferentiated, weeping biomass** of translucent slime, shifting bone, and melted sinew that continuously subsumes and fuses the faces and limbs of absorbed victims into a single collective shriek of corrupted connection. Focus of **Book 9**.
 
 ### G. The Unmoved (Seventh Ancient — Opposite of Form)
 - **Domain:** Absolute stagnation, cosmic petrifaction, impassive observation.
-- **Appearance:** An **impassive, colossal monolith of petrified white marble draped in rusted chains**. It sits in eternal stillness, radiating a chilling paralysis that freezes matter, cell-division, and atomic vibration—serving as the dark mirror of Hobbs's own detachment.
+- **Appearance:** An **impassive, colossal monolith of petrified white marble draped in rusted chains**. It sits in eternal stillness, radiating a chilling paralysis that freezes matter, cell-division, and atomic vibration—serving as the dark mirror of Hobbs's own detachment. Focus of **Book 10**.
 
 ---
 

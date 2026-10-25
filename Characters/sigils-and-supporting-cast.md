@@ -9,7 +9,7 @@
   - **Retained with Sharp Clarity:** Their mortal childhood origins, their profound eternal love and trust in Hobbs, and the searing, apocalyptic agony of the **Final Loop** where the Runes were forged.
   - **Blurred into Quiet Instinct:** The chaotic, soul-crushing noise of thousands of repetitive intermediate deaths and resets is softened into an ocean of intuitive familiarity—ensuring they retain their individual sanity, humor, and mortal humanity.
 
-### B. Interpersonal Companion Pairings (Locked Canon Ruling)
+### B. Interpersonal Companion Pairings
 When not in combat, the Six Sigils naturally gravitate into complementary dynamic pairings forged across eternity:
 1. **Ryo & Cassian (The Silent Twin Blades):** The two frontline vanguards. Ryo's fiery, clinical finality balances Cassian's quiet, understated absence. They spar without speaking, understand each other's footwork without looking, and share a quiet grief over the mortals they could not save.
 2. **Selwyn & Ilyria (The Archival Architects):** The intellectual keystones. Selwyn's dry, hyper-rational mathematical probabilities clash and harmonize with Ilyria's solemn, unbending causal decrees. They debate cosmic logistics over tea, both exhausted by Hobbs's habit of taking unnecessary risks for the sake of mortal warmth.
@@ -24,6 +24,8 @@ When not in combat, the Six Sigils naturally gravitate into complementary dynami
 - **Opposite Ancient:** **The Undethroned** (*Demon King*).
 - **Spirit Weapon:** **Formless Destruction** (Raw unstable erasure shaped directly from his Rune).
 - **Visceral Combat Manifestation:** Condensed crimson rays that cancel matter at the atomic level; time-dilation fields that age incoming attacks to dust in milliseconds; and concussive killing intent that physically fractures stone.
+- **True Feeling Toward Brian (Locked Canon Ruling):**
+  - **Fierce, Unspoken Protectiveness Disguised as Martial Brutality:** Ryo both envies and deeply reveres Brian's uncorrupted clear-water soul. Because Ryo's own innocence was ripped away in blood on the night his family was slaughtered, he refuses to coddle Brian. He pushes Brian to his absolute limits in sparring with temporal fields and Killing Intent so that Brian will **never be helpless or broken** the way Ryo was.
 
 ### B. Cassian Thorne — Bearer of the Void Rune
 - **Homeworld:** **Umbergate** (World of twilight plateaus and silent boundaries).
@@ -57,12 +59,12 @@ When not in combat, the Six Sigils naturally gravitate into complementary dynami
 
 ---
 
-## 3. The Circle of Lieutenants (Mortal Retainers of the Sigils — Locked Lore Ruling)
+## 3. The Circle of Lieutenants (Mortal Retainers of the Sigils)
 
 Each Sigil's world is anchored by one trusted mortal lieutenant/confidant who manages regional security and civilian life while their Sigil watches the borders:
 
 1. **Warden Kaelen (Umbergate — Retainer to Cassian Thorne):**
-   - Chief threshold ranger of Umbergate's Silent Marches; tracks inter-dimensional seams and spatial fractures with slate tuning forks.
+   - Chief threshold ranger of Umbergate's Silent Marches; converses with Cassian almost entirely through **subtle hand-signals, slate tuning-fork acoustic resonance, and shared spatial glances** rather than spoken words.
 2. **First Oath-Bearer Theron (Vael — Retainer to Amyas Kell):**
    - High commander of the Resonant Citadel; Amyas's covenant brother who leads Vael's mortal garrison in communal defense oaths.
 3. **Archon Linnea (Ilmere — Retainer to Selwyn Vask):**
@@ -81,8 +83,10 @@ Each Sigil's world is anchored by one trusted mortal lieutenant/confidant who ma
 
 ### 1. Wren Castellan
 - **Identity & Background:** Brilliant Calderis University student and prodigy within the **Bureau of Measures' research division**.
-- **Role in the Narrative:** An unaligned mortal investigator whose custom-built spatial anomaly sensors in Meridian's Eastern District (Ch. 6, 15) accidentally detected the subtle dimensional seams and atmospheric friction created when **Ithar** crossed into Nova's western forest.
-- **Ongoing Forensic Probe (Book 5 Background):** Discovered microscopic energy residues in the Aldergrove Preserve limestone that match his Eastern District sensor spikes, deducing that the preserve crisis was an otherworldly dimensional breach.
+- **Custom Sensor Technology (Locked Canon Ruling):**
+  - Discovered that standard Bureau quartz-piezo sensors were blind to dimensional friction.
+  - Custom-modified his Eastern District sensors with **supercooled silver wiring and harmonic quartz lattices**, enabling him to detect the microscopic sub-atomic spatial friction left when **Ithar** crossed into Nova's western forest.
+- **Forensic Investigation:** Currently analyzing limestone core samples from the Aldergrove Preserve, piecing together that the crisis was an otherworldly breach while caught in the crossfire between Director Vance's weaponizers and the containment traditionalists.
 
 ### 2. Bureau of Measures Officials & Operators
 - Regional directors, sensor analysts, and drone operators in Meridian who monitored the Aldergrove Preserve crisis after Dawn erased three unmanned drones in Chapter 30.
