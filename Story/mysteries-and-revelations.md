@@ -26,6 +26,10 @@
 | **20. Purpose of the 4-Year Secrecy Lock** | Hobbs placed the cognitive secrecy lock on Brian to preserve an ordinary, unburdened youth on Harrow Street while concealing the White Rune's spiritual beacon from the Lord of Darkness until Brian had the maturity to survive awakening. | **Hobbs, Brian, Okehuang:** Known. | Ch. 67–70 |
 | **21. Okehuang & Ryo's Mutual Respect** | Ryo respects Okehuang as the sole mortal who held off the Darkness for 300 years without resets, viewing his choice to yield the Rune to Brian as the supreme wisdom of an elder warrior passing the torch. | **Ryo, Okehuang, Sigils:** Known. | Ch. 103, 108 |
 | **22. Ostrava's Anti-Jokin Doctrine** | Ostrava maintains military parity with Aurence via the *Kepel Vasha* doctrine: utilizing null-resonance silver weapons and meridian pressure points to detonate an opponent's unthrottled Jokin energy against themselves. | **Consul Rask, Mira, Binders:** Known. | Lore |
+| **23. Ilyria's Unaccepted Door to Elara** | Ilyria appeared spectrally to offer Elara a causal doorway to escape her dying world, but Elara chose mortal sacrifice for Rhae; Vit and Dawn revere Shanli as Ilyria's echo honoring that grace. | **Ilyria, Elara:** Past.<br/>**Vit, Dawn, Shanli:** Recognized in Book 5. | Ch. 49, 81, Lore |
+| **24. Combat Manifestation of The Unbounded** | The Unbounded folds space until distances collapse, folding atmospheres and borders into each other and viewing thresholds as cowards' prisons. | **Cassian, Hobbs, Sigils:** Known. | Lore, Book 7 |
+| **25. The True Form of the Lord of Darkness** | A sorrowful, towering sovereign draped in a mantle of extinguished stars, speaking with serene sorrow and snuffing out stellar light with a breath. | **Hobbs, Brian, Sigils:** Known. | Lore, Books 14–15 |
+| **26. Nova's Cosmic Destiny** | Nova undergoes organic diplomatic integration through Wren Castellan's sensor research and Brian's return, dismantling quarantine and joining the Concord of the Hearth as the Seventh Core Realm. | **Author Locked** for series conclusion. | Books 11–15+ |
 
 ---
 

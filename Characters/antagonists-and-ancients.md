@@ -50,6 +50,9 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 
 ### A. The Lord of Darkness (First Ancient — Opposite of White Rune)
 - **Domain:** Total entropy, the heat death of stars, decay of memory, and cessation.
+- **True Cosmic Appearance & Nature (Locked Canon Ruling):**
+  - Rather than a chaotic monstrosity, the Lord of Darkness manifests as a **sorrowful, towering sovereign draped in a sweeping mantle of extinguished stars and dead constellations**.
+  - Speaks with absolute, heartbreaking serenity. His ultimate presence is so quiet and absolute that he can snuff out the furnace of a star with a single exhalation, regarding the death of galaxies not as an act of conquest, but as tucking a weary child into bed.
 - **The Cosmic Weariness of Continuation:**
   - When the Lord of Darkness communicates with Hobbs and Brian, he does not speak in mindless malice. He views himself as the **compassionate, necessary sleep of an exhausted universe**.
   - **The Grievance Against Hobbs:** He argues that Hobbs's insistence on infinite reincarnation loops, continuous mortal struggles, and the White Rune's law of Continuation is a selfish, cruel refusal to let suffering souls finally rest in peaceful, eternal silence: *"You wake them only to watch them weep again, Hobbs. You force a dying universe to keep walking on broken legs because you cannot bear to sit in the dark alone."*
@@ -61,8 +64,11 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 - **Conflict:** Orchestrated the slaughter of Ryo's family in the Final Loop. Challenged by the Sigils in Book 5 in the Obsidian Pit.
 
 ### C. The Unbounded (Third Ancient — Opposite of Void)
-- **Domain:** The dissolution of thresholds, emptiness, unpartitioned infinity.
-- **Appearance:** An **eyeless spatial vortex** that looks like a tear in the sky where geometry collapses inward. It does not occupy space; space ceases to function around it, causing distances to invert and thresholds to collapse. Focus of **Book 7**.
+- **Domain:** The dissolution of thresholds, emptiness, unpartitioned infinity, borderless collapse.
+- **Appearance:** An **eyeless spatial vortex** that looks like a tear in the sky where geometry collapses inward. It does not occupy space; space ceases to function around it, causing distances to invert and thresholds to collapse.
+- **Combat Mechanics & Philosophy (Locked Canon Ruling):**
+  - **Spatial Inversion & Collapse of Distance:** The Unbounded folds and collapses spatial geometry until distance itself ceases to exist. It compresses thousands of leagues into an inch, collapsing planetary atmospheres and tectonic plates into each other and erasing defensive margins.
+  - **Grudge Against Cassian:** Despises Cassian's Void Rune, arguing that boundaries, doorways, and thresholds are artificial prisons invented by cowards to divide what was meant to be one infinite expanse. Focus of **Book 7 (*The Silent Threshold*)**.
 
 ### D. The Human (The Unscripted / Fourth Ancient — Opposite of Fate)
 - **Domain:** Mortal anomaly, defiance of prophecy, chaotic free will, absolute unscripted contingency.

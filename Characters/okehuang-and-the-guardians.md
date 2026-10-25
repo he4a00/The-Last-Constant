@@ -54,7 +54,10 @@
 ---
 
 ## 5. Fallen Historical Figures of Okehuang's World
-1. **Elara (The Third Guardian):** Daughter of Kael and Vess; raised by Okehuang. Master of healing and the flute. Gave her life force to purge Darkness poison from the dragon Rhae, witnessed spectrally by Ilyria Sorne.
+1. **Elara (The Third Guardian):**
+   - Daughter of Kael and Vess; raised by Okehuang alongside Vit and Dawn. Master of healing and the flute.
+   - **Ilyria Sorne's Unaccepted Door (Locked Canon Ruling):** In Chapter 49, as Elara prepared to sacrifice her life force to purge Darkness poison from the dragon Rhae and sustain the capital's array, **Ilyria Sorne (Bearer of the Fate Rune)** manifested spectrally behind her to offer a causal doorway to escape her dying realm. Elara consciously and gently declined the escape, choosing mortal sacrifice to save her family and world.
+   - **Vit & Dawn's Poignant Reverence Toward Shanli:** Because Shanli is the mortal soul-echo of Ilyria, whenever Vit and Dawn look upon Shanli holding her notebook, they feel a deep, bittersweet reverence—remembering the mysterious woman who tried to save their sister Elara, while honoring Elara's selfless grace.
 2. **Kael (Frontline Warrior) & Vess (Craftsman-Scholar):** Elara's parents who died defending the realm against the Darkness.
 3. **Rhae (Ancient Dragon):** A colossal, territorial female sovereign of the high dragon peaks who originally attacked Okehuang to defend her roost, but swore eternal friendship after Okehuang withstood her fire with `Reng` and healed her scarred wings. Fought beside Okehuang for three centuries before passing away in the world's final twilight.
 4. **Corven:** Aging veteran warrior who confirmed meeting another Sigil long ago.

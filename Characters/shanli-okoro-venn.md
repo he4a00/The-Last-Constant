@@ -20,6 +20,8 @@
 - **Dynamic with Dax Ferro (Locked Canon Ruling):**
   - **Unchanged Grounded Banter:** Despite learning that they carry the soul-echoes of ancient cosmic rulers (Ilyria and Amyas), Shanli and Dax fiercely refuse to let ancient titles change who they are. They still bicker over tea, messy lecture notes, and Dax's hot-headedness just as they did on Harrow Street.
   - **Flawless Combat Synergy:** In combat, their collegiate bickering transforms into instinctive battlefield perfection: while Shanli visualizes the **glowing silver causal corridors** to predict where demonic swarms will breach, Dax immediately anchors the **copper-gold Bond-Anchor tethers** to disperse concussive shockwaves across their allies.
+- **Dynamic with Vit and Dawn:**
+  - Vit and Dawn treat Shanli with a quiet, solemn reverence. Knowing she carries the soul-echo of Ilyria—the enigmatic being who offered their sister Elara an escape door before her sacrifice—the Guardians view Shanli as living proof that kindness and grace still endure across the universe.
 
 ---
 
