@@ -35,6 +35,7 @@
   - In his quiet hours in his room on Harrow Street, Brian keeps a private cloth-bound journal where he secretly writes **essays and fictional parables about ordinary stonemasons, carpenters, weavers, and farmers living peaceful lives without violence**.
   - **The Subconscious Mirror & Contrast to Hobbs:** While Hobbs secretly authored *The White King's War* as a sweeping, tragic epic to memorialize fallen kings, lost kingdoms, and mythic sorrow, Brian writes the **micro-history of the forgotten and ordinary**.
   - **Spiritual Influence on the White Rune:** This craft fundamentally shapes Brian's expression of Continuation. His White Rune does not merely preserve grand monuments or sovereign bloodlines; it carries the unique metaphysical capacity to **sustain and dignify the fragile, uncelebrated details of everyday mortal existence**, anchoring reality in humble human labor rather than cosmic majesty.
+  - **Hobbs's Silent Tears (Locked Canon Ruling):** Hobbs is fully aware of Brian's secret writing. Once on Harrow Street, while Brian was exhausted and sleeping at his desk, Hobbs gently glanced over the open pages. Reading Brian's quiet prose about ordinary carpenters and bakers living in peace moved the Absolute to silent, profound tears—realizing that without a single word of guidance, Brian's pure soul intuitively reflected Hobbs's own eternal longing for ordinary peace.
 
 ---
 

@@ -4,7 +4,9 @@
 
 The universe of ***The Last Constant*** consists of **countless, infinite worlds**—each a distinct physical plane and planet separated by inter-world spatial boundaries (`seams` / `valves` / the `dark between worlds`).
 
-- **Infinite Worlds, Alien Power Systems:** Every world operates under its own distinct, locally organic power system and metaphysical law. A native of one world does not naturally share the mechanics of another world's power system.
+- **Infinite Worlds, Alien Power Systems & Metaphysical Contamination Prevention (Locked Canon Ruling):**
+  - Every world operates under its own distinct, locally organic power system and metaphysical law. A native of one world does not naturally share the mechanics of another world's power system.
+  - **Why Systems Are Strictly Isolated:** Hobbs established rigid dimensional boundaries to prevent **Metaphysical Contamination**. Mixing incompatible metaphysical frameworks causes catastrophic 'systemic friction' along planetary faultlines—tearing open the cosmic seams and allowing the abyssal void to devour both realms.
   - **Nova** uses **Jokins** (genetic/soul-aligned elemental and structural manifestations awakened on **Seeding Night** 41 years ago).
   - **Umbergate** (Cassian Thorne's world) uses a threshold/concealment system where practitioners walk between physical spaces and erase their presence from memory and sight.
   - **Kethys** (Ilyria Sorne's world) uses a chronicle/scribe system where recorded history and spoken decrees carry literal causal weight.

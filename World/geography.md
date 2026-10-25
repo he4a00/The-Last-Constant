@@ -106,3 +106,14 @@ When a Sigil turns their consciousness inward, their Rune manifests as a boundle
 
 ### External Abyssal Realm: The Obsidian Pit
 - The scorched border-wasteland of black volcanic glass, clotted iron rivers, and jagged fortress bastions ruled by **The Undethroned (The Demon King)** and his Three Iron Tyrants.
+
+---
+
+## 4. Historical Realms: The Nameless World of King Okehuang (Vareth)
+
+- **Topography & Current Status (Locked Canon Ruling):**
+  - Following Okehuang's voluntary passing 41 years ago to send the Seventh Star to Nova, his physical realm did not disintegrate. It survives as a **drifting fossil world frozen in petrified, ash-covered twilight** in the cosmic margins.
+- **Physical Landmarks:**
+  - **The White Palace of Vareth:** The ancient capital carved from pale river-stone, now resting in undisturbed quiet under an unmoving, silver-frosted sky.
+  - **The High Dragon Peaks:** The soaring granite crags that were once the sovereign roost of the ancient dragon **Rhae**.
+  - **Cosmic Destiny:** The fossil world drifts quietly in the starry dark, awaiting the ultimate defeat of the Lord of Darkness when the White Rune's pure Continuation will thaw its petrified soil and restore life to its silent valleys.

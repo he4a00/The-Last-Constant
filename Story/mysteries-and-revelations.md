@@ -58,6 +58,10 @@
 | **52. Philosophy of the Blank Page (Caelum)** | Mortals follow The Human not out of malice, but in defiance of predetermined tragedy—refusing to accept that poverty, disease, or infant death were 'necessary scripts' for cosmic balance. | **Caelum, Ilyria, Brian:** Book 4. | Ch. 83–88 |
 | **53. Vit & Dawn's Respect for Dax** | Initial skepticism of Dax as a loud college brawler turns to deep warrior brotherhood after Dax deliberately anchors Valok's tectonic shockwaves to protect miners in the Iron Bastion. | **Vit, Dawn, Dax:** Ch. 115. | Ch. 113–115 |
 | **54. Absolute Finality of Dispersed Souls** | The White Rune regenerates catastrophic cellular trauma and severed limbs, but CANNOT resurrect the truly dead once the soul separates and crosses the cosmic seam; Continuation preserves life, it does not reverse soul departure. | **Okehuang, Brian, Sigils:** Known. | Lore, All Books |
+| **55. Hobbs's Silent Tears over Brian's Writing** | Hobbs discovered Brian's parables on Harrow Street while Brian was asleep; reading them moved the Absolute to tears, seeing that Brian's soul intuitively reflected his own hunger for ordinary peace. | **Hobbs:** Known. | Lore |
+| **56. Metaphysical Contamination Prevention** | Planetary power systems are strictly separated by cosmic boundaries because mixing incompatible frameworks causes systemic friction that rips seams and lets the abyss devour both worlds. | **Hobbs, Sigils:** Known. | Lore |
+| **57. The Fate of Vareth (Fossil World)** | Okehuang's nameless physical realm did not dissolve; it drifts as a petrified fossil world in twilight, awaiting the defeat of Darkness so the White Rune can thaw and restore its valleys. | **Okehuang, Brian:** Known. | Lore, Post-Book 5 |
+| **58. Fluid Continuation vs. Tectonic Force** | Brian slays Valok the Bone-Carver by allowing his fluid Continuation blade to flow like water around the edges of Valok's tectonic bone-cleavers, slipping into kinetic gaps to sever demonic sinews. | **Brian, Sigils:** Book 5 Act V. | Ch. 125 |
 
 ---
 
