@@ -50,7 +50,11 @@
    - The **Lord of Darkness** watched the descent from the outer margin, leaving a faint cosmic scar—a **"pulled stitch"** in the sky visible only to cosmic senses (seen by Hobbs in Ch. 9).
 2. **Institutionalization of Jokins (Years 1–41):**
    - Aurence established the **Bureau of Measures** to register and categorize Jokin tiers (Tier 1 to Tier 5). Calderis University integrated combat proving arenas alongside academic lectures.
-3. **Hobbs's Arrival on Nova & the Soul-Echoes:**
+3. **The Ashgate Incident (15 Years Ago — Locked Canon Ruling):**
+   - Fifteen years before the Calderis Arc, the **Lord of Darkness** sent a localized spatial probe testing Nova's quarantine boundary.
+   - An early, miniature seam-tear ripped open over the industrial borough of **Ashgate** outside Meridian, venting catastrophic abyssal cosmic cold that flash-froze and pulverized a four-block residential zone in seconds before the seam naturally collapsed and resealed.
+   - Among the casualties were the wife and child of a rising civic administrator—**Director Vance**. The event was publicly covered up as an unprecedented high-yield geothermal gas explosion, but Vance discovered the energetic anomalies, forging his burning obsession to weaponize dimensional rifts so humanity would never be at the mercy of otherworldly horrors.
+4. **Hobbs's Arrival on Nova & the Soul-Echoes:**
    - Hobbs took up residence in a modest third-floor boarding house on Harrow Street in Meridian to watch over **Brian** and give the soul-echoes of **Ilyria (Shanli)** and **Amyas (Dax)** an ordinary, peaceful life where their souls could rest.
 
 ---

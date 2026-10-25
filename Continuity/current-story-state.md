@@ -6,30 +6,35 @@
 
 ---
 
-## 1. Time, Weather, and Physical Location
+## 1. Time, Environment, and Physical Location
 
-- **Current Location:** The high **limestone ridge clearing** inside the **Aldergrove Preserve**, located north-northwest of the city of **Meridian** in the nation of **Aurence** on planet **Nova**.
-- **Time of Day:** Late night / pre-dawn hours following the fourth day of the current narrative sequence (Shanli began reading *The White King's War* at dusk in Ch. 31 and finished all 23 written chapters deep in the night in Ch. 53–54, followed by the unspoken final memories of Okehuang's world in Ch. 55–63).
-- **Immediate Environment:**
-  - Wind-swept pale limestone outcrops surrounded by dark pine and birch timberline.
-  - Physical scars on the limestone from the earlier clash between **Vit**, **Dawn**, and **Brian** (Ch. 18–25).
-  - Clear sky overhead where three unmanned **Bureau of Measures** reconnaissance drones were erased by Dawn hours earlier (Ch. 30), while the fourth manned medical aircraft was spared and retreated toward Meridian.
-  - **Western Horizon:** A suffocating, cold cosmic pressure (**Ithar**, in Astoth's body) is actively closing the distance through the western forest toward the ridge (first crossed the seam in Ch. 28; felt on the western horizon in Ch. 54).
+- **Current Location:** The **Convergence Door-World** (The Nexus of Infinite Thresholds).
+  - A boundless cosmic expanse of polished black star-stone floor that faintly mirrors the starlight overhead without clouds or weather.
+  - Ringed by seven monumental archways/doors of solid light, each leading to one of the seven Sigil homeworlds (Umbergate, Vael, Ilmere, Thessary, Kethys, The Red World of Chaos, and Nova/White Rune Sanctum).
+  - Sunken at the center lies the dormant **Primordial Crucible**.
+- **Current Scene / Gathering:**
+  - The Seven Sigils (**Hobbs**, **Brian**, **Ryo**, **Cassian**, **Ilyria**, **Selwyn**, **Amyas**, **Corvo**) alongside mortal companions (**Shanli**, **Dax**) and young **Sena** have finished sitting in an informal circle after sharing Sena's eight honeyed oat-cakes.
+  - The council has concluded discussions on the **Cosmic Balance Law** (why Hobbs cannot erase the Ancients directly with omnipotence) and Hobbs's emotional truth about four years at Calderis.
+  - **Ryo** has just announced that **The Undethroned (The Demon King)** has mobilized his vanguard within **The Obsidian Pit**, setting up the war council and Act I's closing character conversations.
 
 ---
 
 ## 2. Exact Status and Position of Every Present Character
 
-| Character | Physical Condition | Emotional & Tactical State at End of Ch. 63 |
+| Character | Location & Physical Condition | Emotional & Tactical State at End of Ch. 105 |
 | :--- | :--- | :--- |
-| **Hobbs (The Absolute)** | Unharmed, completely rested, wearing ordinary student clothes. | Calm, watchful, fully aware of **Ithar's** approach from the west and of Okehuang's complete history. Ready to shield the non-combatants subtly while allowing Brian's trial to unfold until intervention is required. |
-| **Brian Okafor-Lindqvist** | Bruised and fatigued from the Ch. 18–25 testing by Vit and Dawn, but standing firm. | Deeply moved by the story of Okehuang and Elara; resolved to prove he can carry the **Seventh Star (White Rune)** without losing his compassion. **Still unawakened** to the White Rune World and `Reng`. |
-| **Shanli Okoro-Venn** | Unharmed; voice slightly hoarse from reading 23 chapters aloud; holding her bound notebook. | Alert and analytical; has connected the manuscript's authorship and its unseen observer to Hobbs; senses the sudden tension as Vit, Dawn, and Hobbs look west. |
-| **Dax Ferro** | Minor scrapes from the earlier Proving and ridge scuffle; standing protectively near Shanli and Hobbs. | Moved by the tragedy of Okehuang's Guardians; tense and ready to brawl despite being outscaled by cosmic threats. |
-| **Mira Kessler & Corwin Mercer** | Unharmed (minor fatigue); positioned near the perimeter of the student group. | Shaken by the reality of otherworldly beings and Dawn's drone erasure, but maintaining disciplined support for Brian and Dax. |
-| **Vit** | Physically at full Guardian strength; seated/standing near the shattered White Stone on the ridge. | Heavy with fresh grief after hearing Elara's sacrifice read aloud; inclined to give Brian a fair chance, but immediately on guard as he senses the ancient enemy (**Ithar**) approaching from the west. |
-| **Dawn** | Physically at full Guardian strength; hand resting on his blade. | Emotionally raw beneath his cold exterior after reliving Elara's death; his execution of Brian has been stayed by Shanli's reading, and his lethal senses are now locked onto the western horizon. |
-| **Ithar** *(Approach Vector)* | Inhabiting the preserved corpse of the mage **Astoth** (wearing the pointed hat and carrying the staff). | Closing in rapidly from the western timberline toward the limestone ridge, carrying **black spears of Darkness corruption** to enslave Vit and Dawn and annihilate the White Rune vessel (Brian). |
+| **Hobbs (The Absolute)** | Convergence Door-World; eternal regalia (black-and-gold cloak, unmasked, dark mask resting at his collar). | Quietly fond, weary yet grounded. Teased about his C-plus on Prof. Farrow's midterm. Watching his seven companions and mortal friends unite as sovereign peers. |
+| **Brian Okafor-Lindqvist** | Convergence Door-World; awakened Seventh Sigil; clear-water soul. | Grounded, calm, carrying Okehuang inside his White Rune. Receptive to the other Runes' natures without ego; preparing for the Primordial Crucible and sparring. |
+| **Shanli Okoro-Venn** | Convergence Door-World; holding her archival notebook; soul-echo of Ilyria Sorne (Fate). | Intellectually sharp, humbled yet validated after Hobbs explained why four years at Calderis mattered; observing the cosmic geometry of the Sigils with Sena. |
+| **Dax Ferro** | Convergence Door-World; wearing student clothes; soul-echo of Amyas Kell (Bond). | Processed the shock of having threatened the Absolute over breakfast porridge; standing near Amyas by the western balustrade; preparing for their 1-on-1 talk in Ch. 106. |
+| **Ryo** | Convergence Door-World; Bearer of Destruction Rune; unyielding cosmic vanguard. | Stern, hyper-focused, watching the cosmic margin. Has called the council to arms over The Undethroned's mobilization in The Obsidian Pit. |
+| **Amyas Kell** | Convergence Door-World; Bearer of Bond Rune; colossal red quartz tower shield nearby. | Warm, boisterous, deeply fond of Dax; preparing to give Dax the magnetic red-quartz thumb ring on the western balustrade in Ch. 106. |
+| **Cassian Thorne** | Convergence Door-World; Bearer of Void Rune; *The Hollow Edge* slate sheath. | Silent, watchful, in reverent awe of Brian's clear-water soul; standing near Corvo, preparing to speak with Brian about Hobbs's past grief. |
+| **Corvo Ashwake** | Convergence Door-World; Bearer of Form Rune; shifting liquid-metal halberd *Proteus*. | Energetic, highly kinetic; impressed by Brian's fluid hand-to-hand balance in Ch. 104; ready for combat deployment. |
+| **Ilyria Sorne** | Convergence Door-World; Bearer of Fate Rune; *The Scribe's Stylus*. | Solemn, unbending; watching Shanli with dry maternal familiarity; tracking the causal threads linking the group to The Obsidian Pit. |
+| **Selwyn Vask** | Convergence Door-World; Bearer of Mind Rune; orbiting prisms of *The Lexicon*. | Calm, dispassionate; verified Brian's Peaceful Loop clear-water soul in Ch. 104; calculating battle probability vectors against The Undethroned's vanguard. |
+| **Sena** | Convergence Door-World; twelve-year-old apprentice archivist from Kethys. | Proud that everyone finished her eight honeyed oat-cakes; standing near Shanli taking quiet notes. |
+| **The Three Guardians (Vit, Dawn, Astoth)** | Convergence Door-World (White Wing Sanctum); fully purged of corruption. | Undergoing physical conditioning and sparring with First Oath-Bearer Theron (Vael) and Warden Kaelen (Umbergate) to prepare as Brian's vanguard. |
 
 ---
 

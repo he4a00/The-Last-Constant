@@ -22,7 +22,10 @@
 - **Origin:** A starving street orphan taken in by Okehuang and raised alongside Dawn and Elara.
 - **Appearance:** Tall, heavily muscled, battle-scarred warrior with fierce eyes and archaic martial robes.
 - **Abilities:** Grandmaster of **`Reng`**—earth-splitting kinetic shockwaves, kinetic compression, and joint **Spirit Cloak (`Lok`)** projection with Dawn.
-- **Current State (Book 5):** Purged of Ithar's black corruption spears by Brian on the Aldergrove ridge (Ch. 74); currently healing and resting inside the White Rune World alongside Dawn and Astoth. Ready to deploy on the Iron Bastion rescue mission under Dax's Bond-Anchor.
+- **Current State (Book 5 — Locked Canon Ruling):**
+  - Purged of Ithar's black corruption spears by Brian on the Aldergrove ridge (Ch. 74).
+  - Currently stationed in the **restored White Wing of the Convergence Door-World**, undergoing physical recovery and conditioning alongside Dawn.
+  - Actively sparring with the Sigil retainers—particularly **First Oath-Bearer Theron** (Vael) to study kinetic anchor dispersal, and exchanging silent tactical stances with **Warden Kaelen** (Umbergate)—preparing to serve as the hardened mortal vanguard for Brian.
 
 ---
 
@@ -33,15 +36,18 @@
   - **Non-Visual Cosmic Perception:** Reads spatial tension, structural seams, and soul signatures.
   - **Spatial Severance:** Erases targets along cut lines without explosion.
   - Joint **Spirit Cloak (`Lok`)** projection with Vit.
-- **Redemption & Loyalty:** Humbled when Brian defeated him and severed Ithar's corruption without lethal retaliation (Ch. 74). In Chapter 77, Dawn and Vit used their remaining strength to raise a joint Spirit Cloak across Brian's blind side against Ithar's black arrows before collapsing. Deeply respects Brian as Okehuang's worthy successor.
+- **Redemption & Loyalty:** Humbled when Brian defeated him and severed Ithar's corruption without lethal retaliation (Ch. 74). In Chapter 77, Dawn and Vit used their remaining strength to raise a joint Spirit Cloak across Brian's blind side against Ithar's black arrows before collapsing. Deeply respects Brian as Okehuang's worthy successor. Stationed alongside Vit in the White Wing of the Convergence Door-World.
 
 ---
 
 ## 4. Astoth (Arch-Mage of Vareth / Healed Guardian)
 - **Origin:** High Mage and scholar of Vareth during Okehuang's era. Infiltrated, poisoned, and hijacked by **Ithar** to slaughter his kingdom and unleash the Darkness siege.
+- **Varethian Sorcery Mechanics — Archaic World-Weaving (Locked Canon Ruling):**
+  - Astoth's magic is fundamentally different from Nova's internal biological Jokins. It operates as **Archaic World-Weaving**—an ancient discipline of environmental negotiation.
+  - By speaking forgotten archaic dialects and channeling intent through inscribed staves and ritual floor geometries, Astoth commands ambient atmospheric elements, bedrock, wind-shear, and heat, weaving external barriers and kinetic nullification fields from the living fabric of the environment itself.
 - **Purification (Ch. 79–80):** Hobbs erased Ithar while keeping Astoth's body intact. Brian and Okehuang welcomed Astoth into the White Rune World to heal his spirit.
 - **Role in Book 5 (Act III, Ch. 113–117):**
-  - Works through heavy survivor's guilt with the support of Vit, Dawn, Brian, and Okehuang.
+  - Resides alongside Vit and Dawn in the Convergence Door-World's White Wing, working through heavy survivor's guilt with the support of Vit, Dawn, Brian, and Okehuang.
   - Deploys as tactical rear-guard caster alongside Vit and Dawn during the **Iron Bastion** rescue mission, using ancient Vareth barrier spells while tethered by Dax's Bond-Anchor.
 
 ---

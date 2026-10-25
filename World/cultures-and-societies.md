@@ -57,7 +57,10 @@ Each Sigil's personality, philosophy, and Spirit Weapon directly mirror the deep
 
 ### C. Ilmere (Selwyn Vask — Mind Rune)
 - **The Ethos of the Clear Horizon:** Ilmere society values clarity, archival precision, and intellectual tranquility above all else. Emotional outbursts are treated with clinical gentleness, like temporary fevers to be cooled through meditative logic.
-- **The Shared Ledger:** The planetary population connects periodically to the Sea of Echoes to pool mathematical solutions, agricultural forecasting, and historical archives. Privacy is protected by strict personal mental wards called Prism Gates.
+- **The Shared Ledger & Voluntary Prism Wards (Locked Canon Ruling):**
+  - The planetary population connects periodically to the **Sea of Echoes** to pool mathematical solutions, agricultural forecasting, astronomical calculations, and historical ledgers.
+  - **The Safeguard Against The Undivided (Hive Horror):** Ilmere is the direct ideological opposite of its Ancient, The Undivided (which devours individual ego into a horrific hive). To prevent psychic pollution or loss of selfhood, **citizens never surrender their private thoughts, personal emotions, or domestic memories**.
+  - All participation is mediated by **Voluntary Prism Wards**—faceted psychic crystals that project only specific, dispassionate calculation models into the public silver lake while keeping the citizen's core individuality permanently locked and sovereign.
 - **Attitude Toward Selwyn:** Selwyn is seen as the "Grand Archon of Logic." His people respect his icy detachment, knowing his mind computes millions of causal probabilities per second to ensure their civilization never suffers catastrophic collapse.
 
 ### D. Thessary (Corvo Ashwake — Form Rune)
