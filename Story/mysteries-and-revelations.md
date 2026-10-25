@@ -34,6 +34,10 @@
 | **28. Cutting by Absence (*The Hollow Edge*)** | Cassian's spirit weapon is an empty slate sheath that cuts by what is absent; unsheathing it unleashes a vacuum edge of deleted space, severing because coordinate reality was removed between two points. | **Cassian, Sigils:** Known. | Lore, Book 5 |
 | **29. Rhae's Preserved Draconic Ember** | Okehuang preserved Rhae's living heart-ember inside the White Rune, capable of being rekindled in future campaigns to bestow sacred dragon-fire and draconic flight upon the vanguard. | **Okehuang, Brian:** Known. | Lore, Post-Book 5 |
 | **30. Campus Allies' Retained Memories** | Corwin Mercer, Mira Kessler, and Idris Achebe retained their full memories of the Aldergrove ridge battle under a sworn oath of silence to Hobbs, serving as quiet guardian eyes over Meridian. | **Hobbs, Corwin, Mira, Idris:** Known. | Ch. 82, Lore |
+| **31. Permeable Soul-Sanctuaries** | Inner Rune Worlds are physical-spiritual domains where Sigils can willingly invite companions for healing and communion, while uninvited intruders are crushed by the Rune's concept. | **Sigils, Brian, Guardians:** Known. | Ch. 68, 80, Lore |
+| **32. Corvo's Cherished Mortal Baseline** | Despite infinite shape-shifting, Corvo always returns to his pre-loop mortal form—a sun-freckled youth with ink-stained fingers—honoring his human roots before eternity. | **Corvo, Hobbs, Sigils:** Known. | Lore |
+| **33. Calderis Faculty Sovereignty Cold War** | Dean Marchetti and Prof. Farrow actively block Director Vance's Bureau agents from running covert Jokin screenings or recruitment sweeps on campus, fiercely protecting student liberties. | **Marchetti, Farrow, Vance:** Known. | Lore |
+| **34. Hobbs's Agonizing Razor's Edge** | Hobbs's restraint is not cold detachment, but an agonizing vigilance born from Ryo's family tragedy: intervening too early steals mortal triumph; intervening a second too late brings catastrophic loss. | **Hobbs, Readers:** Known. | Lore, All Books |
 
 ---
 

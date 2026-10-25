@@ -55,6 +55,8 @@ When not in combat, the Six Sigils naturally gravitate into complementary dynami
 ### F. Corvo Ashwake — Bearer of the Form Rune
 - **Homeworld:** **Thessary** (World of shifting brass rivers and living glass).
 - **Opposite Ancient:** **The Unmoved** (*Observer*).
+- **True Mortal Baseline Appearance (Locked Canon Ruling):**
+  - Despite mastering infinite biological and elemental transmutations, Corvo always returns to a single, cherished baseline form when resting among his companions: a **lanky, sun-freckled youth with ink-stained fingers and unruly hazel hair**—his exact mortal appearance from the pre-loop village. He maintains this form as an unbreakable anchor to his human origins, honoring who he was before eternity.
 - **Spirit Weapon:** ***Proteus*** (Amorphous liquid-metal halberd that shifts continuously).
 - **Visceral Combat Manifestation:** Shifts weapon density from feather-light to supermassive neutronium at the millisecond of impact; liquefies flesh and bone into quicksilver or mist to evade fatal blows; and transmutes battlefield air and bedrock dynamically.
 

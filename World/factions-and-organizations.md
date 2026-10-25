@@ -63,8 +63,11 @@ Meridian's governmental agency responsible for registering Jokin tiers, monitori
   2. **The Containment Traditionalists:** Senior field inspectors and security directors who demand total quarantine and strict suppression of anomalous dimensional phenomena under standard civic law.
 - **Wren Castellan in the Crossfire:** Brilliant student prodigy within the Bureau's research division whose forensic discovery of otherworldly limestone residues places him directly between Vance's weaponizers and the traditionalists.
 
-### B. Calderis University
+### B. Calderis University & Institutional Cold War with the Bureau (Locked Canon Ruling)
 - **The North & South Quadrangles:** Primary academic campus in Meridian.
 - **The Proving Commission:** Oversees collegiate combat Jokin tournaments (**The Calderis Proving**).
 - **The Library (Third Floor):** Site of the wooden box where Hobbs anonymously placed chapters of *The White King's War* for four years.
-- **Faculty:** Professor Farrow (history lecturer) and Dean Marchetti.
+- **Faculty & Leadership:** Professor Farrow (history lecturer) and Dean Marchetti.
+- **Tense Cold War with Director Vance's Bureau:**
+  - Dean Marchetti and the senior faculty fiercely uphold academic sovereignty and student civil liberties.
+  - They actively oppose and block Director Vance's operatives from conducting covert Jokin genetic screenings, forced recruitment sweeps, or classified dimensional experiments on campus grounds, viewing the Bureau's escalating weaponization drive as an authoritarian threat to civilian education.

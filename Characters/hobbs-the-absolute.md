@@ -43,8 +43,10 @@
 ## 4. Motivations, Fears, and Cosmological Limits
 
 - **The Cosmic Balance Law:** Hobbs possesses raw omnipotence to obliterate the Seven Ancients, but doing so would collapse the metaphysical symmetry of existence, leaving the Sigils without opposites and dissolving all mortal worlds. The Sigils are the necessary 1:1 mortal-scaled scalpels.
-- **Rule of Restraint:** Refuses to rob Brian of his necessary growth; stepped in on the Aldergrove ridge (Ch. 78–79) only when Ithar's summoned Dark World exceeded mortal capability.
-- **Deepest Vulnerability:** Eternal grief from the loops, and his fierce desire to protect the fragile human warmth shared with Brian, Shanli, and Dax.
+- **Rule of Restraint & The Guilt of Hesitation (Locked Canon Ruling):**
+  - Refuses to rob mortals of their necessary growth; stepped in on the Aldergrove ridge (Ch. 78–79) only when Ithar's summoned Dark World exceeded mortal capability.
+  - **The Terrifying Razor's Edge:** Hobbs carries the searing memory of Ryo's slaughtered family every single second. His restraint is not cold philosophical detachment; it is an agonizing, unceasing burden. Hobbs knows that stepping in too early turns mortals into dependent, fragile pets and robs them of true triumph, while stepping in a fraction of a second too late brings irreversible catastrophe. He walks this razor's edge with silent, terrifying vigilance.
+- **Deepest Vulnerability:** Eternal grief from the loops, the lingering ache of Ryo's broken youth, and his fierce desire to protect the fragile human warmth shared with Brian, Shanli, and Dax.
 
 ---
 

@@ -14,7 +14,7 @@
 
 ## 2. Mechanics of the Seven Runes (`Sigils`)
 
-### A. Inner Rune Worlds & Inter-World Gate Travel
+### A. Inner Rune Worlds & Permeable Soul-Sanctuaries (Locked Canon Ruling)
 - All Seven Runes contain an **Inner World** reflecting their concept:
   - **White Rune:** Mirror-water floor beneath a silver-ringed sky.
   - **Destruction Rune:** Jagged obsidian crags and crimson plasma storms.
@@ -23,6 +23,10 @@
   - **Mind Rune:** An intricate cathedral of polished quartz prisms refracting calculation matrices.
   - **Bond Rune:** A warm golden hearth-hall lit by eternal campfire embers with resonant bells.
   - **Form Rune:** A wildly shifting biome of living clay, quicksilver falls, and aurora trees.
+- **Permeable Soul-Sanctuaries:**
+  - An Inner Rune World is not merely a psychological metaphor; it is a living metaphysical pocket realm.
+  - A Sigil can **willingly welcome trusted mortal souls inside** for sanctuary, healing, and direct spiritual communion—as Brian did with Vit, Dawn, and Astoth (Ch. 80).
+  - Conversely, an uninvited intruder or foreign spiritual probe attempting to force entry is instantly repelled and crushed by the overwhelming conceptual weight of the host Rune's primordial law.
 - **Inter-World Gate Law:** Sigils can open spatial gates through their Runes, but cannot cross into another Sigil's realm without permission from that world's ruler (overridden only by Hobbs).
 
 ### B. The Tri-Fold Root Words of Cosmic Combat (First Tongue)
