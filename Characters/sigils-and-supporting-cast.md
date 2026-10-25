@@ -88,8 +88,11 @@ Each Sigil's world is anchored by one trusted mortal lieutenant/confidant who ma
   - Custom-modified his Eastern District sensors with **supercooled silver wiring and harmonic quartz lattices**, enabling him to detect the microscopic sub-atomic spatial friction left when **Ithar** crossed into Nova's western forest.
 - **Forensic Investigation:** Currently analyzing limestone core samples from the Aldergrove Preserve, piecing together that the crisis was an otherworldly breach while caught in the crossfire between Director Vance's weaponizers and the containment traditionalists.
 
-### 2. Bureau of Measures Officials & Operators
-- Regional directors, sensor analysts, and drone operators in Meridian who monitored the Aldergrove Preserve crisis after Dawn erased three unmanned drones in Chapter 30.
+### 2. Bureau of Measures Officials & Leadership
+- **Director Vance (Executive Leadership & Rift Weaponizers Head):**
+  - **Tragic Origin:** A survivor of the devastating **Ashgate Incident**, where he lost his wife and young child to catastrophic, uncontrolled spatial/spiritual anomalies.
+  - **Hardline Philosophy:** Rejects reliance on 'miraculous beings,' university theorists, or benevolent gods as deadly complacency. He believes humanity must achieve sovereign, industrial mortal defense against cosmic anomalies at any cost, driving the secret project to weaponize the spatial rifts detected at Aldergrove.
+- **Containment Traditionalists & Operators:** Senior field inspectors, sensor analysts, and drone operators in Meridian who advocate strict quarantine and standard civic containment after Dawn erased three unmanned drones in Chapter 30.
 
 ### 3. Calderis University Faculty
 - **Professor Farrow:** History lecturer whose midterm Hobbs passed with a modest C-plus; noticed Brian's empty seventh chair on the morning after the Aldergrove crisis (Ch. 73, 82).

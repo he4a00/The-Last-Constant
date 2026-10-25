@@ -44,8 +44,9 @@ Across the continent, two opposing national philosophies dictate how mortals int
 Each Sigil's personality, philosophy, and Spirit Weapon directly mirror the deep cultural ethos of their home realm:
 
 ### A. Umbergate (Cassian Thorne — Void Rune)
-- **The Ethos of the Unspoken:** Umbergate culture treats overt display, boastful speech, and architectural ornamentation as vulgar weakness. True mastery is demonstrated by how little footprint one leaves upon the world.
-- **The Threshold Guilds:** Society is structured around guilds that oversee the maintenance of spatial thresholds. Scribes and sentinels communicate through subtle finger-signals and spatial resonance rather than spoken words.
+- **The Ethos of the Unspoken & Meditative Stoicism:** Umbergate culture treats overt display, loud speech, and excessive architectural ornamentation as vulgar weakness. True mastery is demonstrated by absolute stillness and mental quietude. Cities are carved directly into pitch-black acoustic stone that naturally absorbs ambient noise.
+- **Acoustic Slate & Resonant Communication:** Spoken speech is reserved strictly for formal civic debates, treaty ratifications, or sacred oath-swearing. Daily life, commerce, and civic management are conducted almost entirely through **slate tuning plates** and delicate resonant chimes that send tactile micro-frequencies through stone floors and handheld plates.
+- **The Threshold Guilds & Seam Voyagers:** Society is organized around guilds that maintain the spatial thresholds and build specialized **Void-dredge vessels** with Void Slate keels to navigate the dangerous **Seam Currents** between worlds.
 - **Attitude Toward Cassian:** Cassian is revered not as an aloof monarch, but as the "Silent Warden." His people know he walks among them unseen, stepping out of empty doorways only when an outer tear threatens the quiet.
 
 ### B. Vael (Amyas Kell — Bond Rune)

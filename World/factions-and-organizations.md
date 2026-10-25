@@ -54,8 +54,9 @@ Each Sigil's world is anchored by a trusted mortal second-in-command:
 
 ### A. The Bureau of Measures & Internal Schism
 Meridian's governmental agency responsible for registering Jokin tiers, monitoring spatial anomalies, and enforcing public safety.
-- **The Internal Rift:** The Bureau is secretly fracturing into two hostile ideological factions:
-  1. **The Rift Weaponizers (Led by Director Vance):** A clandestine faction within executive leadership seeking to harness and weaponize the residual inter-dimensional rift energy detected at the Aldergrove Preserve to industrialize Aurence beyond ordinary Jokin limits.
+- **The Internal Rift & Director Vance's Origin:** The Bureau is secretly fracturing into two hostile ideological factions:
+  1. **The Rift Weaponizers (Led by Director Vance):** A clandestine faction within executive leadership seeking to harness and weaponize the residual inter-dimensional rift energy detected at the Aldergrove Preserve to create sovereign mortal defense systems that can withstand cosmic beings.
+     - **Vance's Origin & Motivation:** Vance is a tragic survivor of the **Ashgate Incident**, where he lost his wife and young child when uncontrollable spatial/spiritual anomalies flared. He firmly believes that trusting 'miraculous beings,' university theorists, or benevolent gods is suicidal complacency. He will achieve absolute, autonomous mortal defense for Aurence at any moral or material cost.
   2. **The Containment Traditionalists:** Senior field inspectors and security directors who demand total quarantine and strict suppression of anomalous dimensional phenomena under standard civic law.
 - **Wren Castellan in the Crossfire:** Brilliant student prodigy within the Bureau's research division whose forensic discovery of otherworldly limestone residues places him directly between Vance's weaponizers and the traditionalists.
 

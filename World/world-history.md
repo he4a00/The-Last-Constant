@@ -44,10 +44,10 @@
 
 ## 3. Epoch III: Modern Nova & Seeding Night (41 Years Before Book One)
 
-1. **Seeding Night (Year 0 of the Jokin Era — 41 Years Ago):**
-   - Forty-one years ago, the **Seventh Star (the White Rune)** entered Nova's sky.
+1. **Seeding Night & Deliberate Planetary Quarantine (Year 0 of the Jokin Era — 41 Years Ago):**
+   - Forty-one years ago, Hobbs deliberately chose Nova as an unaligned, low-significance backwater realm. He initiated a **Deliberate Planetary Quarantine**, anchoring the dormant **Seventh Star (the White Rune)** deep within Nova's molten tectonic core to keep it entirely hidden from the Seven Ancients until the right mortal soul (Brian Okafor-Lindqvist) could naturally manifest.
    - **The Prism Catalyst:** Its boundless radiation of pure Continuation acted as a spiritual prism, unlocking and refracting each mortal's dormant potential into diverse individual traits (**Jokins**).
-   - The **Lord of Darkness** watched the descent, leaving a faint cosmic scar—a **"pulled stitch"** in the sky visible only to cosmic senses (seen by Hobbs in Ch. 9).
+   - The **Lord of Darkness** watched the descent from the outer margin, leaving a faint cosmic scar—a **"pulled stitch"** in the sky visible only to cosmic senses (seen by Hobbs in Ch. 9).
 2. **Institutionalization of Jokins (Years 1–41):**
    - Aurence established the **Bureau of Measures** to register and categorize Jokin tiers (Tier 1 to Tier 5). Calderis University integrated combat proving arenas alongside academic lectures.
 3. **Hobbs's Arrival on Nova & the Soul-Echoes:**

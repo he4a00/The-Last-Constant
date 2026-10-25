@@ -51,7 +51,13 @@ A vast, restricted woodland and limestone highland reserve located north-northwe
 
 ### B. Umbergate (Homeworld of Cassian Thorne — Void Rune)
 - **Topography & Atmosphere:** A perpetual twilight world devoid of harsh sunlight or deep blackness. The landscape is composed of tiered slate plateaus, mist-filled chasms, and silent architectural colonnades built over bottomless spatial thresholds.
-- **Physical Landmarks:** The Threshold Citadels (monolithic towers with no exterior doors) and the Silent Marches (vast ash-grey moss plateaus where sound dissipates).
+- **Physical Landmarks & Architecture:** The Threshold Citadels (monolithic towers carved from pitch-black acoustic stone with no exterior doors, entered via threshold shifts) and the Silent Marches (vast ash-grey moss plateaus where sound naturally dissipates).
+
+---
+
+### Inter-World Void: The Seam Currents (Locked Canon Ruling)
+- **The Seam Currents:** Beyond planetary atmospheres lies the dark between worlds—the Void. Silent, crushing gravitational tides called **Seam Currents** flow between world boundaries.
+- **Navigation:** Normal matter disintegrates under cosmic shear without proper stabilization. Only specialized **Void-dredge vessels** constructed with dense **Void Slate keels** (quarried on Umbergate) and tuned Rune-resonators can sail along these currents to cross the inter-world void safely without relying on direct Absolute intervention.
 
 ### C. Vael (Homeworld of Amyas Kell — Bond Rune)
 - **Topography & Atmosphere:** A sun-drenched, rugged world of golden savannas, iron-veined canyons, and colossal stone amphitheaters called Covenant Rings.
