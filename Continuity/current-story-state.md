@@ -1,8 +1,8 @@
-# Current Story State (End of Chapter 103 / Start of Chapter 104)
+# Current Story State (End of Chapter 104 / Start of Chapter 105)
 
 > [!IMPORTANT]
 > **Baseline for All Future Writing:**
-> This document records the **exact confirmed narrative state at the end of Chapter 103**, which serves as the immediate starting point for **Chapter 104**.
+> This document records the **exact confirmed narrative state at the end of Chapter 104**, which serves as the immediate starting point for **Chapter 105**.
 
 ---
 
@@ -69,6 +69,8 @@
 - [x] **Chapter 86 (*An Uninvited Gate* — Ryo Arrives):** After Vaelen warns them that the ledger-chimes from the regional town of **Veris** have been silent for two days and Hobbs puts Vaelen into a sheltered sleep at their wayside camp, Hobbs snaps his fingers to open an unpermitted gate for **Ryo (Bearer of the Destruction Rune)**—causing **Ilyria** in the capital to murmur in frustration as a second Sigil steps onto her world without asking, and introducing Ryo (red hair in place, firing a violent red beam at Hobbs that Hobbs stops casually while joking about wrinkles) before Hobbs steps back so Ryo can give Brian his first lesson.
 
 - [x] **Chapter 103 (*The Seven Doors* — Book 5 Opening):** In the **Convergence Door-World**, **Hobbs's** student clothes dissolve as he takes the eternal form of **The Absolute** in his black-and-gold cloak and unmasked face. **Amyas Kell** catches **Dax** in a bear hug (feeling the **Bond-Anchor**); **Cassian Thorne (Void)** marvels at **Brian's** clear-water presence ("morning air over open water"); **Corvo Ashwake (Form)** tests Brian's balance; inside Brian's chest, **King Okehuang** is moved seeing his companions after 41 years; and the godlike Sigils sit cross-legged in an informal circle to eat **Sena's eight honeyed oat-cakes** and tease Hobbs about his C-plus on **Professor Farrow's** history midterm, before **Ryo** turns the room toward the darkness waking at the borders.
+
+- [x] **Chapter 104 (*The Prisms of the Unspun*):** **Selwyn Vask** projects his diamond prism over **Amyas Kell** (revealing the scorched, knotted cords of thousands of past deaths in the loops) and then over **Brian**, where the light refracts into smooth, unspun clear water with zero knots of trauma—leaving **Cassian**, **Amyas**, and **Corvo** in reverent awe of the **Peaceful Loop**. **Corvo** tests Brian in fluid hand-to-hand sparring on the star-stone floor, marveling as Brian's clear-water soul flows around basalt, quicksilver, and volcanic glass without resistance before **Ryo** steps forward to begin the council.
 
 ### Events That Have NOT Happened Yet (Book 5: *The Convergence & The Undethroned* — Chapters 104–132)
 - [ ] **Book 5 ([Book-05-Plan.md](../Plans/Book-05-Plan.md), Chapters 103–132):**
