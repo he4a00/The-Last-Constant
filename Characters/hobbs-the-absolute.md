@@ -67,6 +67,10 @@
   - Refuses to rob mortals of their necessary growth; stepped in on the Aldergrove ridge (Ch. 78–79) only when Ithar's summoned Dark World exceeded mortal capability.
   - **The Terrifying Razor's Edge:** Hobbs carries the searing memory of Ryo's slaughtered family every single second. His restraint is not cold philosophical detachment; it is an agonizing, unceasing burden. Hobbs knows that stepping in too early turns mortals into dependent, fragile pets and robs them of true triumph, while stepping in a fraction of a second too late brings irreversible catastrophe. He walks this razor's edge with silent, terrifying vigilance.
 - **Deepest Vulnerability:** Eternal grief from the loops, the lingering ache of Ryo's broken youth, and his fierce desire to protect the fragile human warmth shared with Brian, Shanli, and Dax.
+- **Late-Series Climax Catalyst — The Breaking of the Absolute (Locked Narrative Seed):**
+  - In the late-series endgame, the Ancients will commit the ultimate transgression: **they will cross the line and kill someone or something deeply, irrevocably precious to Hobbs**.
+  - This catastrophic loss breaks Hobbs's eternal endurance. Overwhelmed by unbearable apocalyptic grief and concluding that the Rune system and existence itself are merely engines of endless suffering, Hobbs resolves to **peacefully dissolve the system and reality into total, permanent rest**.
+  - This forces the **Seven Sigils**—who revere and love Hobbs more than life itself—into the heartbreaking, tragic dilemma of having to unite and stand against their beloved creator to stop universal erasure and prove that the universe he bled to build is worth keeping.
 
 ---
 

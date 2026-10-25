@@ -42,6 +42,10 @@
 | **36. The Crushing Din of Omnipotence** | Channeling Absolute power is physically effortless, but ontologically deafening—hearing the simultaneous roar of all cosmic life and death, making mundane mortal quietude Hobbs's greatest luxury. | **Hobbs:** Known. | Lore |
 | **37. The Vault of Ordinary Relics** | Hobbs maintains a secret chamber in the Door-World filled with humble mortal keepsakes (pressed ginkgo leaves, cracked teacups, train tickets), memorializing fragile human moments. | **Hobbs:** Known. | Lore |
 | **38. Hobbs's Ultimate Longing** | Hobbs does not seek eternal cosmic godhood; his ultimate dream is to seal his omnipotence forever and live a single, undisturbed mortal life from youth to a peaceful natural death. | **Hobbs:** Known. | Lore, Series Finale |
+| **39. The Ancients' Erase Paradox** | The Ancients fully know Hobbs has the power to erase them, but boldly fight him because they know he is chained by his own love: erasing them collapses cosmic symmetry and destroys the mortal worlds he loves. | **Ancients, Hobbs, Sigils:** Known. | Lore, All Books |
+| **40. The Ancients' Creator Grievances** | As involuntary offspring of Hobbs's Rune separation, the Ancients harbor diverse grievances (Darkness: denying sleep; Human: lost humanity; Undethroned: patricidal rage at exile; Unmoved: noisy flaw). | **Ancients, Hobbs:** Known. | Lore, All Books |
+| **41. Ontological Authority (Reality-As-Thought)** | Hobbs does not manipulate mana or particles; existence is an extension of his mind, rewriting physical laws instantly without energetic translation. | **Hobbs:** Known. | Lore |
+| **42. The Endgame Climax Seed (The Breaking of the Absolute)** | The Ancients will cross the ultimate line and kill someone precious to Hobbs, pushing him into apocalyptic grief to erase existence; the Seven Sigils must unite to stop their creator and protect the universe. | **Author Locked** for series endgame. | Books 14–15+ |
 
 ---
 

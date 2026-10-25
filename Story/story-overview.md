@@ -28,6 +28,7 @@
 >   - **Book 10:** *The Living Crucible* (Thessary, Corvo Ashwake, and the petrified stagnation of The Unmoved).
 >   - **Books 11–15+:** *The Final Boundary & Beyond* (The direct confrontation and philosophical parley with The Lord of Darkness, the return to Nova's post-war civic aftermath, and the ultimate cosmic reconciliation).
 >     - **Nova's Cosmic Destiny (Locked Canon Ruling):** Through **Wren Castellan's** sensor research and **Brian's** eventual return, Nova's government gradually uncovers the cosmic reality of the Infinite Worlds. Rather than remaining an artificial quarantine or falling to conquest, Nova undergoes **organic diplomatic integration**, formally dismantling its secrecy barrier and joining the **Concord of the Hearth as the Seventh Core Realm**.
+>     - **The Endgame Climax Seed — The Breaking of the Absolute (Locked Narrative Seed):** In the ultimate climax of the series, the Ancients will cross the final boundary and slay something or someone infinitely precious to Hobbs. The unbearable loss breaks Hobbs's eternal endurance, convincing him that existence and the Rune system must be permanently dissolved into rest. The Seven Sigils are forced into the tragic, heartbreaking final trial of having to battle their beloved creator to stop universal erasure and defend the existence he gave them.
 
 ---
 

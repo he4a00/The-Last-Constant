@@ -36,13 +36,24 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 
 ---
 
-## 3. The Nature of the Ancients: Diplomacy, Dialogue, and Multi-Book Scope (15+ Books)
+## 3. The Nature of the Ancients: Diplomacy, Awareness of Hobbs, and Creator Grievances (15+ Books)
 
 > [!IMPORTANT]
 > **Locked Author Mandate on Narrative Structure:**
 > - **The Story is NOT Just Endless War:** The conflict between the Sigils, the Ancients, and Hobbs is **a novel first, an action story second**.
 > - **Sentient Counterweights:** The Seven Ancients are not mindless monsters or simple videogame bosses to be slain sequentially. They are ancient, sentient, highly articulate cosmic entities who understand their role in the Cosmic Balance.
 > - **Diplomacy, Contact, and Treaties:** Across the grand **15+ book horizon**, there will be significant periods of **direct contact, parleys, philosophical debate, and boundary negotiations** between individual Ancients and Sigils—and even between Ancients and **Hobbs**.
+
+### A. The Ancients' Awareness of Hobbs & The Erase Paradox (Locked Canon Ruling)
+- **Do the Ancients know what Hobbs is?** Yes. The Seven Ancients fully understand that Hobbs is the Absolute, and they are acutely aware that he possesses the raw, unvarnished omnipotence to erase them from existence with a single word or swing of Niang.
+- **Why They Dare Oppose Him (Chained by Love):** The Ancients weaponize the **Cosmic Balance Law**. They know that erasing an Ancient directly with omnipotent erasure collapses the cosmic symmetry of that concept, leaving their paired Sigil without an opposite and dissolving the mortal worlds anchored to it. They boldly maneuver and challenge him because **they know Hobbs is chained by his own love**—he will never willingly obliterate them if the collateral consequence is the annihilation of the mortal universe and the companions he bled eternity to protect.
+
+### B. Existential Grievances Toward Hobbs as 'Accidental Creator' (Locked Canon Ruling)
+Because the Seven Ancients were involuntarily generated the moment Hobbs separated the Seven Runes from his omnipotence, they are essentially the unintentional cosmic reflections of his system:
+1. **The Lord of Darkness:** Views Hobbs as a stubborn, selfish child who refuses to let an exhausted universe finally rest in peaceful, quiet sleep.
+2. **The Human:** Sees Hobbs as an old comrade who broke mortal causality, mourning the mortal life and humanity Hobbs had to burn away to become a god.
+3. **The Undethroned:** Burningly resents being born as an 'unwanted shadow' exiled to the outer abyss while the Sigils received radiant worlds and worship; driven by a furious urge toward cosmic patricide—to overthrow and kill his accidental creator.
+4. **The Unmoved:** Views Hobbs's active, evolving Rune system as an unnatural, noisy flaw in primordial silence, aiming to freeze Hobbs's reality into unmoving stone.
 
 ---
 

@@ -2,7 +2,9 @@
 
 ## 1. Mechanics of the Absolute (`Hobbs`)
 
-- **Ontological Authority:** Hobbs does not channel external energy; his will directly edits existence.
+- **Ontological Authority (Reality-As-Thought — Locked Canon Ruling):**
+  - Hobbs does not channel mana, manipulate external spiritual particles, or invoke leylines; existence itself is an extension of his consciousness.
+  - When Hobbs speaks a verdict or exercises intent, reality instantly rewrites its fundamental physical laws, coordinate structures, and causal relationships to accommodate his statement without any "translation gap" or energetic expenditure.
 - **Demonstrated & Planned Mechanics:**
   - **Seamless Ontological Stillness (Presence Filter):** Hobbs casts no spells and projects no illusions; because he is the Absolute, reality itself accepts his presence as natural ground state—mortal minds simply perceive him as an unassuming student because the universe naturally accommodates his quiet desire to be ordinary.
   - **Temporal Stasis (`Time Stop`):** Freezing an entire battlefield—including high-tier cosmic beings like Ithar and corrupted Guardians—while allowing chosen consciousnesses to converse with him.
