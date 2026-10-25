@@ -117,6 +117,7 @@ Because the Seven Ancients were involuntarily generated the moment Hobbs separat
 - **Psychological & Combat Mechanics — The Hive Lullaby (Locked Canon Ruling):**
   - **The Hive Lullaby:** Emits an insidious, pervasive psionic carrier frequency that harmonizes with mortal brainwaves across entire cities and continents.
   - Rather than attacking with brute psychic force, it projects an overwhelming sensation of peaceful, blissful belonging—quietly dissolving the concept of 'I', personal ambition, and private grief, replacing individual thought with seamless collective coordination until entire populations become willing instruments of its singular will. Focus of **Book 8 (*The Sea of Echoes*)**.
+  - **Defeat via The Symphony of the Imperfect (Book 8 — Locked Canon Ruling):** In the climax of Book 8, Selwyn, Brian, and Shanli defeat The Undivided by broadcasting the raw, unedited, dissonant memories of all living mortals—every messy failure, crying child, stubborn argument, and imperfect love—directly into its synchronized hive mind. The overwhelming beauty and cognitive noise of individual free thought shatters the Hive Lullaby, forcing The Undivided to fracture and retreat into the deep void to escape the blinding noise of free minds.
 
 ### F. The Amalgam (Sixth Ancient — Opposite of Bond)
 - **Domain:** Grotesque fusion, forced cohesion, dissolution of identity, perversion of covenants.

@@ -83,6 +83,11 @@
 | **77. Dax's Dimensional Braces** | An evolution of the Bond-Anchor where Dax projects massive copper-gold tethers across miles of open void to physically lock drifting floating terraces together against spatial collapse. | **Dax, Cassian, Astoth:** Book 7 Act III. | Book 7 |
 | **78. Brian's Spatial Flow** | Brian learns to channel his fluid Continuation light through folded and compressed dimensions without friction or vertigo by treating space like rushing water currents. | **Brian, Cassian:** Book 7 Act II. | Book 7 |
 | **79. Umbergate's Acoustic Tea Ceremony** | The quiet ritual shared between Cassian Thorne and Warden Kaelen on foggy cantilevered balconies, showcasing Umbergate's contemplative acoustic culture before war. | **Cassian, Kaelen:** Book 7 Act I. | Book 7 |
+| **80. The Symphony of the Imperfect (Defeat of The Undivided)** | Selwyn, Brian, and Shanli defeat The Undivided by broadcasting the raw, unedited, dissonant memories of all living mortals directly into the hive mind—overwhelming its synchronized harmony with the blinding noise of free thought. | **Selwyn, Brian, Shanli:** Book 8 Act IV. | Book 8 |
+| **81. Brian's Pristine Cognitive Flow** | Brian's Peaceful Loop soul proves completely immune to psionic assimilation because it contains zero unaddressed existential traumas or repressed bitterness for the Hive Lullaby to exploit. | **Brian, Selwyn:** Book 8 Act II. | Book 8 |
+| **82. Shanli's Mnemonic Anchors** | Physical, tangible artifacts of messy mortal life (handwritten diaries, ink-smudged letters, childhood toys) used by Shanli to snap citizens awake from the Hive's psionic trance. | **Shanli, Linnea:** Book 8 Act II. | Book 8 |
+| **83. Hobbs's Hive Temptation** | Hobbs admitted to Selwyn across a crystal chessboard that in his earliest, most painful loops, he was tempted to merge all mortal minds into one hive so no one would ever have to weep alone in an empty room. | **Hobbs, Selwyn:** Book 8 Act I. | Book 8 |
+| **84. Dax's Static Neural Firewall** | Dax evolves his Bond-Anchor into an electromagnetic neural barrier that shields unconscious and vulnerable hospital patients from psionic carrier frequencies. | **Dax, Selwyn:** Book 8 Act II. | Book 8 |
 
 ---
 
