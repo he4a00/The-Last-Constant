@@ -11,7 +11,7 @@
 
 ## 1. The Tri-Fold Root Words of the First Tongue (Locked Canon Ruling)
 
-The three ancient primordial root syllables from the very first epoch before the loops, representing the three foundational pillars of cosmic combat:
+- **Linguistic & Mortal Origin (Locked Canon Ruling):** The root syllables of the First Tongue (Niang, Reng, Lok) were not complex deific spells or acoustic celestial vibrations. They were **simple colloquial words from the rustic mortal dialect of the first village** where Hobbs and his six childhood companions lived before the reincarnation loops began. When Hobbs awakened as the Absolute, his profound mortal love for that lost origin immortalized those humble village words into universal cosmic laws of combat:
 
 | Term | Root Meaning | Cosmic Function & Bearers |
 | :--- | :--- | :--- |

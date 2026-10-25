@@ -20,6 +20,9 @@
 - **The Soul-Splitting Dilution Mechanic:**
   - An Ancient can only carve off **three to four true 'Fragments'** or empower a handful of 'Apostles' at any given time.
   - Each fragment carved off temporarily **dilutes and reduces the Ancient's core metaphysical density** until the fragment is reabsorbed or permanently erased.
+- **Infiltration Strategy — Insidious Humanitarian Cults (Locked Canon Ruling):**
+  - Rather than invading with open planetary armies, the Apostle orders subvert mortal worlds from within by posing as **benevolent mutual-aid guilds, healing sanctuaries, free medical dispensaries, or austere monastic orders**.
+  - They prey on the desperate, sick, and economically disillusioned, quietly swaying public sentiment against regional rulers and Sigils before secretly corrupting planetary leylines and tectonic anchors.
 - **The Specialized Apostle Orders:** Across mortal realms, Ancients cultivate rare, insidious Apostle orders:
   1. **Apostles of the Shroud (The Lord of Darkness):** Infiltrators carrying black corruption spears to extinguish planetary light.
   2. **The Slagged Brood / Iron Apostles (The Undethroned):** Demonic forge-masters and tyrants who construct subjugation engines.

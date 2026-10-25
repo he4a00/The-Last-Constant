@@ -50,6 +50,10 @@
 | **44. Hobbs's Private Dynamic with Cassian & Selwyn** | Cassian is Hobbs's quiet shadow-confidant (shared unspoken understanding); Selwyn is his weary philosophical conscience (clinical risk calculation). | **Hobbs, Cassian, Selwyn:** Known. | Lore |
 | **45. The Uncanny Stillness of the Presence Filter** | Rather than detecting magical energy, extreme sensory masters (Dawn, Wren's silver quartz) detect a zero-friction void where reality is 'too quiet' and holds its breath around Hobbs. | **Dawn, Wren:** Perceived. | Ch. 6, 74, Lore |
 | **46. Endgame Target Possibilities** | Kept open: could be a beloved mortal anchor (Dax, Shanli, Sena), a mortal sanctuary (Harrow Street, original village), or an ancient companion. | **Author Open** for future development. | Books 14–15+ |
+| **47. Linguistic Origin of the First Tongue** | Niang, Reng, and Lok were rustic colloquial words from Hobbs's first mortal village, immortalized into cosmic laws of combat when Hobbs awakened. | **Hobbs, Sigils:** Known. | Lore |
+| **48. Meridian Eastern District Spatial Friction** | Caused by dual resonance: Ithar's seam breach was amplified because the Eastern District sits directly above the tectonic anchor where Hobbs planted the White Rune 41 years ago. | **Wren Castellan:** Deduced. | Ch. 6, 15, Lore |
+| **49. Sigils' Elder Sibling Devotion to Brian** | Cassian, Amyas, and Ilyria revere Brian's peaceful clear-water soul as living proof that their eternal suffering was not in vain, treating him with tender protective devotion. | **Sigils, Brian:** Ch. 104+. | Ch. 104–106 |
+| **50. Apostle Orders' Infiltration Method** | Apostles infiltrate mortal realms disguised as benevolent mutual-aid guilds, medical clinics, and monastic sanctuaries, swaying the vulnerable before corrupting leylines. | **Ancients, Sigils:** Known. | Lore, Books 4–10 |
 
 ---
 

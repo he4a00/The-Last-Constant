@@ -15,6 +15,10 @@ When not in combat, the Six Sigils naturally gravitate into complementary dynami
 2. **Selwyn & Ilyria (The Archival Architects):** The intellectual keystones. Selwyn's dry, hyper-rational mathematical probabilities clash and harmonize with Ilyria's solemn, unbending causal decrees. They debate cosmic logistics over tea, both exhausted by Hobbs's habit of taking unnecessary risks for the sake of mortal warmth.
 3. **Amyas & Corvo (The Boisterous Kinetic Brothers):** The lively, kinetic heartbeat of the group. Amyas's unshakeable, stone-like loyalty and warm laughter perfectly complement Corvo's restless, metamorphic curiosity. They tease Hobbs relentlessly about his mundane collegiate midterm grades and argue over who cooks breakfast.
 
+### C. Collective Attitude Toward Brian's Peaceful Loop Soul (Locked Canon Ruling)
+- When **Selwyn**, **Cassian**, **Amyas**, and **Ilyria** beheld Brian's unblemished, unspun soul in Chapter 104, their reaction was one of **reverent, protective elder sibling devotion**.
+- To these ancient warriors who died thousands of agonizing deaths across the loops, Brian is living proof that their eternal suffering was not in vain. Looking upon his clear-water soul proves to them that an uncorrupted, peaceful human soul can genuinely exist in this universe. Far from envying him, they treat Brian with profound, gentle tenderness, fiercely determined that he will never have to endure the scarring they suffered.
+
 ---
 
 ## 2. Visceral Combat Manifestations of the Six Sigils
@@ -92,7 +96,9 @@ Each Sigil's world is anchored by one trusted mortal lieutenant/confidant who ma
 - **Custom Sensor Technology (Locked Canon Ruling):**
   - Discovered that standard Bureau quartz-piezo sensors were blind to dimensional friction.
   - Custom-modified his Eastern District sensors with **supercooled silver wiring and harmonic quartz lattices**, enabling him to detect the microscopic sub-atomic spatial friction left when **Ithar** crossed into Nova's western forest.
-- **Forensic Investigation:** Currently analyzing limestone core samples from the Aldergrove Preserve, piecing together that the crisis was an otherworldly breach while caught in the crossfire between Director Vance's weaponizers and the containment traditionalists.
+- **Forensic Investigation & Eastern District Friction (Locked Canon Ruling):**
+  - **The Dual Resonance:** Wren's supercooled quartz sensors specifically detected sub-atomic spatial friction in Meridian's **Eastern District** due to a dual resonance: while **Ithar** breached the western forest seam in Ch. 28, that tear sympathetically resonated with the deep tectonic anchor beneath the Eastern District where **Hobbs planted the White Rune 41 years ago**.
+  - Currently analyzing limestone core samples from the Aldergrove Preserve, piecing together that the crisis was an otherworldly breach while caught in the crossfire between Director Vance's weaponizers and the containment traditionalists.
 
 ### 2. Bureau of Measures Officials & Leadership
 - **Director Vance (Executive Leadership & Rift Weaponizers Head):**
