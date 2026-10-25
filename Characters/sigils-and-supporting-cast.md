@@ -1,69 +1,66 @@
 # Character Profiles: The Other Six Sigils & Supporting Cast
 
-> [!CAUTION]
-> **On-Page Appearance Lock:**
-> By explicit canon rule (*Story Bible v1*), **Ryo** and the **five off-world Sigils** (**Cassian Thorne**, **Ilyria Sorne**, **Selwyn Vask**, **Amyas Kell**, **Corvo Ashwake**) must remain **completely absent and unmentioned by name on-page** until after **Ithar** is defeated on Nova.
-
----
-
 ## 1. Ryo (Bearer of the Destruction Rune)
 
 - **Cosmic Identity:** Living human **Bearer of the Destruction Rune** (Erasure, judgment, finality)—one of the **Seven Sigils** alongside Brian, Ilyria, Amyas, Cassian, Selwyn, and Corvo.
-- **Physical Appearance & Demeanor (Outline Ch. 17–20):** Red hair kept meticulously in place, balanced build, measured, painfully honest, and fiercely precise. His **Spirit Weapon** has no fixed physical form—it is raw, unstable Destruction energy shaped directly from his Rune.
-- **Distinct from `Niang` (CRITICAL LOCK):** **Ryo is NOT inside `Niang`.** `Niang` is strictly **Hobbs's (the Absolute's)** personal Sword of Destruction, forged from the foundational concept of the Destruction Rune. Ryo is a living Sigil who walks, speaks, and rules his own realm (the Red World of Chaos / his domain).
-- **Deep History (*Book Three — The Last Loop* & Outline Ch. 20–21):**
+- **Physical Appearance & Demeanor:** Red hair kept meticulously in place, balanced martial build, measured, painfully honest, and fiercely precise. Radiates a cold, clinical pressure when entering battle.
+- **Distinct from `Niang` (CRITICAL LOCK):** **Ryo is NOT inside `Niang`.** `Niang` is strictly **Hobbs's (the Absolute's)** personal Sword of Destruction, forged from the foundational concept of the Destruction Rune. Ryo is a living Sigil who walks, speaks, and rules his own realm (The Red World of Chaos).
+- **Deep History & The Final Loop:**
   - Across every reincarnation loop, Ryo was **Hobbs's closest childhood friend**.
-  - In the final loop, while Ryo and Hobbs fought to protect their people, demons serving the Ancient (**The Undethroned / Demon King**) infiltrated their home and brutally tortured and murdered **Ryo's mother and little sister**.
-  - Finding their mutilated bodies shattered Ryo's mind and soul, catalyzing **Hobbs's awakening as the Absolute** and the creation of the World Ruler / Sigil system, in which Hobbs entrusted the **Rune of Destruction** to Ryo—the only person in existence capable of handling its unstable nature without destroying himself.
+  - In the final loop, while Ryo fought desperately on the outer walls, demons serving **The Undethroned (The Demon King)** slaughtered **Ryo's mother and little sister** in their home. Finding their bodies broke Ryo's spirit and catalyzed Hobbs's awakening as the Absolute.
+  - In Book 5 Act IV (Ch. 121–124), Ryo confronts this trauma when Gorgoroth manifests horrific apparitions of his family in the Obsidian Pit, leading Brian to purify the phantoms and Ryo to obliterate Gorgoroth.
 
 ---
 
 ## 2. The Five Off-World Sigils (`World Rulers`)
 
-In the original `Outline/` (Ch. 15–24), these five were unnamed placeholders ("the other five Sigils"). *Story Bible v1* establishes their canonical identities, homeworlds, and personalities:
-
 ### A. Cassian Thorne — Bearer of the Void Rune
-- **Homeworld:** **Umbergate** (a world with a threshold-walking and perceptual-concealment power system).
-- **Domain:** Boundaries, absence, spatial thresholds, and concealment.
-- **Personality & Presence:** Relaxed, unhurried posture that masks lethal readiness—described as feeling *"like an undrawn blade."* Speaks softly and steps through spatial boundaries as naturally as walking through an open doorway.
+- **Homeworld:** **Umbergate** (world of thresholds, twilight slate plateaus, and silent boundaries).
+- **Domain:** Boundaries, absence, spatial thresholds, and perceptual concealment.
+- **Personality & Presence:** Relaxed, unhurried posture that masks lethal readiness ("undrawn blade"). Speaks softly and steps through spatial thresholds effortlessly.
 - **Opposite Ancient:** **The Unbounded** (*Nothingness*).
 
 ### B. Ilyria Sorne — Bearer of the Fate Rune
-- **Homeworld:** **Kethys** (a world with a chronicle/scribe causal power system).
-- **Domain:** Causal threads, inevitability, history, and prophecy.
-- **Personality & Presence:** Stands with her **arms crossed** in composed, unshakable certainty. Ambiguous, difficult to read, and carries an ancient exhaustion toward Hobbs's habit of orchestrating cosmic trials.
-- **Connection to Nova:** **Shanli Okoro-Venn** is Ilyria's unempowered **soul-echo** on Nova.
-- **Prior Cameo (Ch. 49):** Ilyria was the unnamed spectral woman who appeared silently behind **Elara** in Chapter 49 right before Elara sacrificed her life for the dragon Rhae.
-- **Locked Climax Appearance (End of Book 3: *Awakening*, Ch. 86–87):** Right after **Ithar** is erased by **Hobbs**, while time is still stopped on the Aldergrove ridge, Ilyria steps uninvited into the frozen moment, confronts Hobbs in front of Brian (*"Making a crisis like this... just for one? I thought you changed, Hobbs, but yeah... I am still of my own opinion: this universe doesn't need you"*), and physically takes **Shanli** and **Dax** (the two soul-echoes) off Nova with her so they are sheltered from Hobbs's cosmic game.
-- **Opposite Ancient:** **The Human**.
+- **Homeworld:** **Kethys** (world of limestone steppes, Milestone Pillars, and the Grand Scriptorium).
+- **Domain:** Causal threads, inevitability, conditions (`IF`) and verdicts (`THEN`).
+- **Personality & Presence:** Stands with **arms crossed** in composed, unshakable certainty. Weary of Hobbs's endless cosmic gambits; acts as protective mentor to Shanli and Dax.
+- **Connection to Nova:** **Shanli Okoro-Venn** is Ilyria's mortal **soul-echo**—one of the two vital anchors needed to awaken Brian's soul.
+- **Opposite Ancient:** **The Human** (*The Unscripted*).
 
 ### C. Selwyn Vask — Bearer of the Mind Rune
-- **Homeworld:** **Ilmere** (a world linked by a shared-consciousness mental network).
-- **Domain:** Will, thought, memory architecture, and cognitive dominion.
-- **Personality & Presence:** Detached, dryly bored, and clinical; treats most crises as noisy calculations he has already solved three steps ago.
+- **Homeworld:** **Ilmere** (world of crystalline plateaus, Sea of Echoes, and cerebral networks).
+- **Domain:** Will, thought, memory architecture, calculation matrices, and cognitive dominion.
+- **Personality & Presence:** Detached, dryly bored, clinical; adjusts silver spectacles; treats galactic crises as arithmetic equations already solved three moves in advance. Analyzed Brian's Peaceful Loop clear-water soul with prisms in Ch. 104.
 - **Opposite Ancient:** **The Undivided** (*Insect Lord*).
 
 ### D. Amyas Kell — Bearer of the Bond Rune
-- **Homeworld:** **Vael** (a world powered by empathic resonance and sworn oaths).
-- **Domain:** Connection, resonance, shared strength, and sacrifice.
-- **Personality & Presence:** Warm, easily amused, boisterous, and fiercely protective of his companions—the emotional heart of the off-world Sigils.
-- **Connection to Nova:** **Dax Ferro** is Amyas's unempowered **soul-echo** on Nova.
+- **Homeworld:** **Vael** (world of red quartz citadels, sunlit savannas, and sworn covenants).
+- **Domain:** Connection, resonance, shared sacrifice, and unbreakable life-tethers.
+- **Personality & Presence:** Warm, boisterous, laughing, fiercely protective; the emotional heartbeat of the Sigils. Welcomed Dax in Ch. 103 with a bear hug; mentors Dax in the **Bond-Anchor** (Ch. 106+).
+- **Connection to Nova:** **Dax Ferro** is Amyas's mortal **soul-echo**—the second vital anchor of human warmth that grounded Brian.
 - **Opposite Ancient:** **The Amalgam** (*Slime*).
 
 ### E. Corvo Ashwake — Bearer of the Form Rune
-- **Homeworld:** **Thessary** (a world of perpetual biological and material metamorphosis).
-- **Domain:** Transmutation, growth, decay, and physical alteration.
-- **Personality & Presence:** Restless, kinetic, and volatile; his power hums with constant metamorphic instability, always shifting at the edges.
+- **Homeworld:** **Thessary** (world of metamorphic ecology, shifting brass rivers, and living glass).
+- **Domain:** Transmutation, physical growth, decay, and kinetic matter shaping.
+- **Personality & Presence:** Restless, kinetic, volatile warrior; loves testing boundaries; sparred playfully with Brian in Ch. 104 to analyze his fluid clear-water instincts.
 - **Opposite Ancient:** **The Unmoved** (*Observer*).
 
 ---
 
 ## 3. Supporting Cast on Planet Nova
 
-1. **Wren Castellan:**
-   - An observant, sharp-witted student/contact at Calderis University whose inquiries intersect with the unexplained **spatial break-ins in Meridian's Eastern District**.
-   - **Status:** Active open plot thread designated by the author for the post-Aldergrove Nova aftermath later in Book One.
-2. **Bureau of Measures Officials & Operators:**
-   - Regional directors, sensor analysts, and drone operators in Meridian monitoring the **Aldergrove Preserve** anomaly after three unmanned reconnaissance drones vanished instantly from their screens in Chapter 30 (while the fourth manned medical tilt-rotor returned safely).
-3. **Calderis University Faculty & Proving Referees:**
-   - Instructors and tournament arbiters who oversaw the **Calderis Proving** matches in Chapters 1–17 before the student group departed for the Aldergrove Preserve.
+### 1. Wren Castellan
+- **Identity & Background (Locked Lore Ruling):** A brilliant Calderis University student and prodigy within the **Bureau of Measures' research division**.
+- **Role in the Narrative:** An unaligned mortal investigator whose custom-built spatial anomaly sensors in Meridian's Eastern District (Ch. 6, 15) accidentally detected the subtle dimensional seams and atmospheric friction created when **Ithar** crossed into Nova's western forest.
+- **Future Integration:** Positioned as an essential mortal ally and forensic liaison when the story returns to Nova's aftermath.
+
+### 2. Bureau of Measures Officials & Operators
+- Regional directors, sensor analysts, and drone operators in Meridian who monitored the Aldergrove Preserve crisis after Dawn erased three unmanned drones in Chapter 30.
+
+### 3. Calderis University Faculty
+- **Professor Farrow:** History lecturer whose midterm Hobbs passed with a modest C-plus; noticed Brian's empty seventh chair on the morning after the Aldergrove crisis (Ch. 73, 82).
+- **Dean Marchetti & Proving Referees:** Administrators who oversaw the Calderis tournament brackets.
+
+### 4. Brian's Family in Meridian
+- **Adaeze Okafor-Lindqvist (Mother) & Kesi (Sister):** Living on Harrow Street in Meridian; experienced a warm wave of peace during Brian's awakening on the mountain; Hobbs's gentle memory-cushion left them believing Brian, Shanli, and Dax are safely studying abroad on an international academic fellowship.

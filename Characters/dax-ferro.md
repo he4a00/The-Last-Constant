@@ -3,9 +3,9 @@
 ## 1. Identity & Cosmic Role
 - **Full Name:** Dax Ferro
 - **Role on Nova:** Third-year combat student at Calderis University; close-quarters vanguard of the core friend group.
-- **Cosmic Identity:** **Unempowered Soul-Echo of Amyas Kell (Bearer of the Bond Rune)**.
-  - Like Shanli, Dax carries the mortal soul-echo of one of Hobbs's six recurring childhood companions from the reincarnation loops (**Amyas**, who died in every cycle).
-  - While **Amyas Kell** actively bears the **Bond Rune** on the world of **Vael**, Hobbs ensured that **Dax** could live on Nova as an ordinary, unempowered human student, free from cosmic slaughter.
+- **Cosmic Identity:** **Mortal Soul-Echo of Amyas Kell (Bearer of the Bond Rune)**.
+  - Carries the mortal soul-echo of **Amyas Kell**, one of Hobbs's six ancient companions from the reincarnation loops.
+  - One of the **Two Vital Anchors**: Fate (Shanli) and Bond (Dax) were specifically necessary to awaken Brian's dormant clear-water soul.
 - **Age:** ~20 years old.
 
 ---
@@ -13,27 +13,31 @@
 ## 2. Appearance & Personality
 - **Physical Appearance:** Broad-shouldered, kinetic, restless energy; scarred knuckles from Proving spars; expressive face that shifts instantly from boisterous grinning to protective ferocity.
 - **Personality & Behavioral Patterns:**
-  - **Ride-or-Die Loyalty:** Unconsciously mirroring the **Bond** principle of Amyas Kell, Dax's defining trait is absolute, unhesitating loyalty to his friends ("The Closet Four"). Whether facing campus rivals in the Calderis Proving or standing against cosmic titans like Vit and Dawn on the Aldergrove ridge, Dax plants his feet in front of Shanli and Hobbs without a second thought.
-  - **Humorous Deflection:** Uses loud banter, complaints about food, and teasing callbacks to the freshman coat closet to cut through tension and keep the group grounded.
-  - **Emotional Honesty:** During Shanli's reading of *The White King's War* on the ridge (Ch. 31–53), Dax is visibly moved by young Vit's starvation, Elara's kindness, and the tragedy of Okehuang's court.
+  - **Ride-or-Die Loyalty:** Mirroring the **Bond** principle of Amyas Kell, Dax's defining trait is absolute, unhesitating loyalty to his friends ("The Closet Four").
+  - **Humorous Deflection:** Banter, complaints about breakfast porridge and cafeteria salt, teasing callbacks to Harrow Street and the freshman coat closet.
+  - **The Porridge Epiphany (Ch. 105):** Realizing that every time he threatened to put hot pepper sauce in Hobbs's porridge on Harrow Street, he was threatening the supreme sovereign of the multiverse.
+  - **Identity Crisis (Ch. 106):** In Chapter 106, Dax confronts Amyas on the western balustrade of the Door-World, fearing he is merely a borrowed carbon copy. Amyas reassures him with the core truth: two distinct blossoms growing from the same cosmic soil, each with their own unique fragrance and choices.
 
 ---
 
-## 3. Abilities & Limitations
-- **Nova Jokin (Close-Quarters Kinetic Brawler):**
-  - Possesses a solid collegiate-tier physical/kinetic enhancement Jokin suited for arena combat at the **Calderis Proving**.
-- **Soul-Echo Resonance:**
-  - Possesses **no Rune** and **no cosmic authority**.
-  - However, in Chapter 30, **Vit** and **Dawn** detect the same faint *"note... from the same water"* around Dax that they sense around Shanli—the unmistakable echo of the **Bond** companion's soul.
-- **Limitations:** Completely outclassed in raw power by Guardian- and Ancient-tier beings; relies on courage, positioning, and Brian/Hobbs's protection when cosmic battles erupt.
+## 3. Abilities & Power Evolution (The Bond-Anchor)
+
+### A. Nova Combat Jokin (Original Tier 2 Blue Static)
+- Originally possessed a crackling blue kinetic/static brawler Jokin suited for close-quarters arena spars in the Calderis Proving.
+
+### B. The Bond-Anchor Evolution (Book 5 Locked Mechanics)
+Under the mentorship of **Amyas Kell**, Dax's blue static evolves into the cosmic resonance of the **Bond-Anchor**:
+- **Visual Design:** Glowing copper-gold braided light arcs that link at the sternum of his allies.
+- **Combat Mechanics:**
+  - **Kinetic Dispersion:** When an ally within the tether network is struck, the concussive and kinetic shockwave is distributed evenly across the entire linked group, preventing any single fighter from suffering a fatal, crushing blow.
+  - **The Central Grounding Rod:** Dax acts as the central anchor and conduit. Through sheer grit, physical conditioning, and his Bond resonance, Dax channels excess shockwaves safely into the ground beneath his boots.
+  - **Demonstrated Feats:** Protects Vit, Dawn, Astoth, and mortal miners during the demonic ambush on the **Iron Bastion** (Ch. 115), and absorbs Valok the Bone-Carver's tectonic cleaves in the **Obsidian Pit** (Ch. 125).
 
 ---
 
-## 4. Knowledge State (End of Chapter 63)
-- **What Dax Knows:**
-  - Knows that Vit and Dawn are real warriors from Okehuang's world and that Brian carries Okehuang's power (the Seventh Star).
-  - Heard the entire chronicle of *The White King's War* read aloud on the ridge (Ch. 31–53) and feels the ominous pressure approaching from the western forest (Ch. 54/63).
-- **What Dax Does NOT Know:**
-  - Does **not** know Hobbs is the Absolute or the author of *The White King's War*.
-  - Does **not** know he is the soul-echo of Amyas Kell (the Bond Rune bearer).
-- **Planned Fate at the End of Book 3 (Ch. 86–87):** Taken off Nova alongside **Shanli** by **Ilyria Sorne (the Fate Rune bearer)** during the time-stop following Ithar's defeat, so that the two soul-echoes are removed from Hobbs's cosmic board.
+## 4. Current Knowledge State (Book 5)
+- **Fully Aware:**
+  - Knows Hobbs is the Absolute and the author of *The White King's War*.
+  - Knows he is the soul-echo of Amyas Kell, and shares a deep brotherly bond with Amyas.
+  - Knows Brian holds the White Rune and possesses an unspun soul from the Peaceful Loop.
+  - Aware of the Cosmic Balance Law and the encroaching war against The Undethroned.

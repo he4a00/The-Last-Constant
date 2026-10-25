@@ -25,14 +25,39 @@
   - **Elara's Path:** Compassion, preservation of life, and self-sacrifice.
   - **Vit's Path:** Steadfast martial honor, fidelity to Okehuang's gentle heart, and refusal to slaughter innocents.
   - **Dawn's Path:** Trauma-born absolutism—convinced that Okehuang's kindness and Elara's sacrifice were exploited by a cruel cosmos, leading Dawn to vow that he will personally become the ruthless blade that cuts down every threat before it can touch his king.
+  - **Astoth's Burden:** Scholar-mage who sought knowledge to fortify Vareth, fell prey to Ithar's insidious infiltration, and carried centuries of survivor's agony after his body was hijacked.
 
 ---
 
-## 3. Cultural Contrasts Across the Five Sigil Worlds
+## 3. Cultural Depth Across the Seven Sigils' Homeworlds
 
-When the narrative eventually expands beyond Nova (post-Ithar), each Sigil's personality reflects their homeworld's culture:
-- **Umbergate (Cassian Thorne):** Understated, observant, speaking from half-shadow; values economy of motion and unspoken boundaries.
-- **Kethys (Ilyria Sorne):** Formal, precise, judicial; treats words as binding contracts with reality.
-- **Ilmere (Selwyn Vask):** Hyper-rational, unsentimental, slightly fatigued by the noise of unshielded individual minds.
-- **Vael (Amyas Kell):** Boisterous, communal, tactile; measures worth by loyalty and shared hardship.
-- **Thessary (Corvo Ashwake):** Mercurial, adaptive, restless; views stagnation as death and transformation as the only constant.
+Each Sigil's personality, philosophy, and Spirit Weapon directly mirror the deep cultural ethos of their home realm:
+
+### A. Umbergate (Cassian Thorne — Void Rune)
+- **The Ethos of the Unspoken:** Umbergate culture treats overt display, boastful speech, and architectural ornamentation as vulgar weakness. True mastery is demonstrated by how little footprint one leaves upon the world.
+- **The Threshold Guilds:** Society is structured around guilds that oversee the maintenance of spatial thresholds. Scribes and sentinels communicate through subtle finger-signals and spatial resonance rather than spoken words.
+- **Attitude Toward Cassian:** Cassian is revered not as an aloof monarch, but as the "Silent Warden." His people know he walks among them unseen, stepping out of empty doorways only when an outer tear threatens the quiet.
+
+### B. Vael (Amyas Kell — Bond Rune)
+- **The Ethos of Shared Weight:** On Vael, individualism is considered a tragic sickness. A meal eaten alone brings misfortune; a sorrow borne without companions is considered unendurable. Everything from architecture to martial training is built on pairs and communal rings.
+- **The Blood-Covenant Tradition:** Warriors and scholars bond their vitality through reciprocal oaths. When one falls ill or is struck in battle, their covenant partner absorbs half the physical strain.
+- **Attitude Toward Amyas:** Amyas is the boisterous elder brother of the entire world. In Vael's great taverns and stone amphitheaters, mortals casually pull up benches beside him, clasp his forearm, and share flagons of spiced cider while recounting the day's labor.
+
+### C. Ilmere (Selwyn Vask — Mind Rune)
+- **The Ethos of the Clear Horizon:** Ilmere society values clarity, archival precision, and intellectual tranquility above all else. Emotional outbursts are treated with clinical gentleness, like temporary fevers to be cooled through meditative logic.
+- **The Shared Ledger:** The planetary population connects periodically to the Sea of Echoes to pool mathematical solutions, agricultural forecasting, and historical archives. Privacy is protected by strict personal mental wards called Prism Gates.
+- **Attitude Toward Selwyn:** Selwyn is seen as the "Grand Archon of Logic." His people respect his icy detachment, knowing his mind computes millions of causal probabilities per second to ensure their civilization never suffers catastrophic collapse.
+
+### D. Thessary (Corvo Ashwake — Form Rune)
+- **The Ethos of Constant Flow:** In a world where geography shifts weekly, the people of Thessary have no concept of permanent property or rigid traditions. Their art consists of kinetic sculptures made of living clay, ice, and liquid bronze that transform with the tides.
+- **The Metamorphic Guilds:** Artisans and fighters train to adapt their flesh and tools instantaneously. A warrior's spear might become a climbing hook or a shield within the span of a single heartbeat.
+- **Attitude Toward Corvo:** Corvo is hailed as the "Living Crucible." His unpredictable, kinetic energy is celebrated in seasonal festivals where mortals compete to see who can improvise the most ingenious physical adaptation.
+
+### E. Kethys (Ilyria Sorne — Fate Rune)
+- **The Ethos of the Inscribed Word:** Kethys is governed by the sacred weight of language. A promise spoken on Kethys carries the physical gravity of a stone dropped from a tower. Arbiters and scribes spend decades learning to formulate Inscribed Decrees.
+- **The Archival Order:** Society revolves around the Grand Scriptorium, where mortal lives, historic treaties, and planetary laws are recorded in silver-black ink.
+- **Attitude Toward Ilyria:** Ilyria is viewed with profound, solemn awe as the "Lady of the Inscribed Page." Even the highest arbiters approach her with crossed arms and bowed heads, knowing she sees the ending of every paragraph before it is begun.
+
+### F. The Red World of Chaos (Ryo — Destruction Rune)
+- **The Ethos of Absolute Finality:** Ryo's realm has no ordinary mortal civilian population. It is a cosmic martial bastion where Ryo constantly refines his temporal and kinetic focus.
+- **The Philosophy of Destruction:** Destruction is not viewed as malice or cruelty, but as the necessary fire that purges stagnation, corruption, and decayed realities so that true Continuation can endure.
