@@ -1,18 +1,28 @@
 # Cultures and Societies
 
-## 1. Everyday Life in Aurence (Planet Nova)
+## 1. Everyday Life on Planet Nova
 
 ### A. Post-Seeding Night Modernity
 - Society on **Nova** blends contemporary urban realism with the 41-year-old reality of **Jokins**.
 - Because Jokins only appeared a single generation ago on **Seeding Night**, older citizens still remember (or heard firsthand from parents about) the world before abilities existed. Consequently, Nova's culture treats Jokins not as ancient myth, but as a regulated civic utility and public-safety concern.
 - **Bureaucratic Integration:** Every citizen's Jokin status is tested and logged on municipal ID cards. Low-tier Jokins are used in construction, craftsmanship, medicine, and logistics, while high-tier combat Jokins require licensing under the **Bureau of Measures**.
 
-### B. Academic & Youth Culture at Calderis University
-- **The Proving Culture:** At Calderis University, student prestige often revolves around the **Calderis Proving** tournament. Students analyze match brackets, tier matchups, and combat form with the enthusiasm of collegiate sports fans.
+### B. The Philosophical Schism: Aurence vs. Ostrava (Locked Canon Ruling)
+Across the continent, two opposing national philosophies dictate how mortals interact with their awakened abilities:
+1. **Aurence (The Industrial Engine & Output Scale):**
+   - Aurence views Jokins through a strictly utilitarian, economic, and scientific lens. Jokins are an industrial resource to be measured, taxed, patented, and channeled into infrastructure, manufacturing, and collegiate combat leagues (**The Calderis Proving**).
+   - Citizens are classified by the **Bureau of Measures** strictly on energetic output and functional category (Tier 1 utility to Tier 5 strategic impact).
+2. **Ostrava (Spiritual Suppression & The Five Bands — Kepel Vasha):**
+   - In stark contrast, the nation of **Ostrava** treats Jokins as an unstable, dangerous spiritual corruption—an unnatural fever inflicted upon mortal souls on Seeding Night.
+   - Under the ancient dogma of the *Kepel Vasha*, abilities are strictly throttled, bound, and suppressed through the **Five-Band system**. Practitioners wear literal or spiritual inhibitor bands, believing that uninhibited Jokin expression leads to madness and physical decay.
+   - **Mira Kessler's Defiance:** As an Ostravan Free-Band air controller studying at Calderis, Mira broke away from her homeland's restrictive orthodoxy, seeking the freedom of Aurencian academic expression while maintaining Ostravan precision and discipline.
+
+### C. Academic & Youth Culture at Calderis University
+- **The Proving Culture:** At Calderis University, student prestige revolves around the **Calderis Proving** tournament. Students analyze match brackets, tier matchups, and combat form with the enthusiasm of collegiate sports fans.
 - **The "Closet Four" Counter-Culture:** Against this competitive backdrop, **Hobbs**, **Brian**, **Shanli**, and **Dax** prioritize mundane warmth—sharing cheap campus pastries, arguing over study notes in the library, cramming for exams, and teasing each other about the freshman coat-closet incident.
   - This ordinary warmth is the emotional core of Book One: for **Hobbs**, it is the fragile peace he has spent eternity trying to protect; for **Shanli** and **Dax**, it is the quiet rest their souls were denied across countless loops.
 
-### C. Literary & Mythic Subculture (*The White King's War*)
+### D. Literary & Mythic Subculture (*The White King's War*)
 - Because Nova has no ancient magical history of its own prior to 41 years ago, when **Shanli** discovered the anonymous cream-paper chapters of ***The White King's War*** in the third-floor library box four years ago, she initially treated it as an extraordinary piece of underground literary worldbuilding—until the arrival of **Vit** and **Dawn** proved that the manuscript is a literal historical chronicle of another world.
 
 ---
