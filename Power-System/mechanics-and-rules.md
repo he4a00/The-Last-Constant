@@ -8,7 +8,7 @@
   - **Temporal Stasis (`Time Stop`):** Freezing an entire battlefield—including high-tier cosmic beings like Ithar and corrupted Guardians—while allowing a single chosen consciousness (such as Brian) to perceive and converse with him.
   - **Absolute Erasure (`"Disappear"`):** By speaking a single word of judgment or swinging `Niang` (Hobbs's personal Sword of Destruction, forged from the foundational power of the Destruction Rune), Hobbs erases targets from existence entirely—bypassing regeneration, spatial defenses, and immortality.
   - **Life/Mind Restoration:** Instantly healing fatal wounds, purging Ancient corruption (such as Ithar's black spears from Vit and Dawn), and selectively editing or sealing mortal memories to preserve their peace.
-  - **Self-Imposed Restraint:** Hobbs's primary rule in Book One is **non-intervention unless an existential line is crossed** or Brian's awakening requires a final safeguard. He refuses to casually solve every struggle for Brian because Brian must genuinely awaken and claim the White Rune himself.
+  - **The Cosmic Balance Law (Restraint):** Hobbs possesses the raw omnipotence to obliterate the Seven Ancients whenever he wishes. However, doing so directly with Absolute power would collapse the metaphysical symmetry of existence, leaving the Sigils without opposites and dissolving all mortal worlds. The Sigils are the necessary 1:1 mortal-scaled scalpels.
 
 ---
 
@@ -16,25 +16,24 @@
 
 ### A. Inner Rune Worlds & Inter-World Gate Travel
 - At least the primary Runes contain an **Inner World**—a metaphysical plane accessible to the bearer's soul:
-  - **The White Rune World:** A vast, tranquil expanse of white light where the consciousness of **Okehuang ("White")** abides (along with the resting spirits of **Astoth**, **Vit**, and **Dawn** after Ch. 80). Time flows differently inside the Rune World; when **Brian** is pushed to the threshold of death on the physical plane, his consciousness can be drawn into the White Rune World to train under "White" and unlock the Rune's true inheritance.
+  - **The White Rune World:** A vast, tranquil expanse of mirror-water floor beneath a silver-ringed sky where the consciousness of **Okehuang ("White")** abides (along with the resting spirits of **Astoth**, **Vit**, and **Dawn**). Time flows differently inside the Rune World.
   - **The Red World of Chaos (Destruction Rune):** A tempestuous crimson realm of pure erasure belonging to the Destruction Rune, whose living human bearer is **Ryo** (one of the Seven Sigils).
 - **Inter-World Gate Law (`World Ruler Sovereignty`):**
   - All **Seven Sigils** can travel across the universe to any world by opening a spatial **gate made from their own Rune**.
   - **Permission Rule:** If the destination is another **Rune Bearer's (Sigil's) world**, a Sigil cannot cross into it unless the **Ruler of that world grants permission**.
-  - **The Absolute's Override:** Because **Hobbs** is the Absolute and source of all Runes, he (and any Sigil he summons, such as calling **Ryo** onto **Kethys**) can bypass a World Ruler's border lock without asking permission—much to the frustration of rulers like **Ilyria Sorne**.
+  - **The Absolute's Override:** Because **Hobbs** is the Absolute and source of all Runes, he can bypass a World Ruler's border lock without asking permission.
 
 ### B. The White Rune (Okehuang $\rightarrow$ Brian)
 - **Domain:** Life, purity, continuation, structural protection, and radiant force.
-- **Dual Aspect:**
-  1. **Preservation & Healing:** Can restore shattered bodies, purge toxins/corruption, erect impenetrable white barriers, and sustain life across centuries without food, sleep, or aging.
-  2. **Radiant Annihilation & `Reng` Integration:** When turned toward combat, the White Rune amplifies physical strikes and white-gold radiance to vaporize armies and clash directly with Ancient fragments like **Ithar**.
-- **Dormant vs. Awakened State in Brian:**
-  - In Chapters 1–63, Brian's White Rune is **mostly dormant**, mistaken by Nova's Bureau registries and Calderis faculty for a uniquely resilient defensive/reinforcement **Jokin**.
-  - Under extreme mortal peril (and pressure from Vit, Dawn, and Ithar), the seal thins, allowing Okehuang ("White") to pull Brian inward and awaken the full **Seventh Star**.
+- **True Spirit Weapon (Book 5):** A shifting blade of fluid white light embodying pure Continuation without rigid fixed geometry—transitioning seamlessly between an unbreakable solid edge and fluid liquid radiance.
+- **The Clear-Water Soul:** Because Brian originates from the **Peaceful Loop** (*Book Four: An Ordinary Peace*), his soul is free of tragic knots or ego friction, allowing him to perceive and understand foreign Rune mechanics without suffering cognitive fracture.
 
 ### C. Soul-Echo Resonance (Shanli & Dax)
-- **Rule:** **Shanli Okoro-Venn** (echo of Ilyria Sorne / Fate) and **Dax Ferro** (echo of Amyas Kell / Bond) **do not possess Runes**. Their actual Runes are currently held by Ilyria on Kethys and Amyas on Vael.
-- **Sensory Signature:** Because their souls are echoes of two of the original six companions who stood beside the White Rune in past loops, cosmic beings from the old era (**Vit** and **Dawn** in Ch. 30) can faintly sense a familiar *"note... from the same water"* around Shanli and Dax, even though both are ordinary humans/students on Nova.
+- **Rule:** **Shanli Okoro-Venn** (echo of Ilyria Sorne / Fate) and **Dax Ferro** (echo of Amyas Kell / Bond) **do not possess Runes**.
+- **Twin Anchors:** Fate and Bond were specifically necessary to awaken Brian's dormant clear-water soul.
+- **Powers Developed in Book 5:**
+  - **Shanli:** **Tactical Causal Navigation** via Ilyria's silver bookmark and her notebook, reading glowing causal corridors.
+  - **Dax:** **The Bond-Anchor** via Amyas's mentorship, projecting glowing copper-gold braided tethers that disperse kinetic trauma across linked allies.
 
 ---
 
@@ -43,33 +42,30 @@
 ### A. `Reng` (Okehuang & Vit)
 - **Definition:** An apex martial and internal-force discipline developed by Okehuang and passed to **Vit**.
 - **Mechanics:**
-  - Aligns breath, bone, and planetary/atmospheric pressure into a single devastating kinetic release.
+  - Aligns breath, bone, and atmospheric pressure into a single devastating kinetic release.
   - At basic levels, a single step or palm strike cracks limestone ridges and collapses shockwaves.
-  - At its pinnacle (as used by Okehuang against Ithar/Astoth in Ch. 62–63, and by Vit at full output), `Reng` compresses space itself into a concussive white impact capable of shattering an Ancient fragment's vessel.
+  - At its pinnacle, `Reng` compresses space itself into a concussive white impact capable of shattering an Ancient fragment's vessel.
 
 ### B. Dawn's Spatial Severance & Erasure
-- **Definition:** Unlike Vit, who mastered Okehuang's `Reng`, the blind Guardian **Dawn** forged his own lethal art out of trauma and ruthless necessity.
-- **Mechanics:**
-  - **Sensory Perception:** Though physically blind, Dawn perceives structural tension, life-force, intent, and spatial seams with terrifying precision.
-  - **Line/Space Deletion:** With a flick of his blade or fingers, Dawn severs the spatial coordinates occupied by an object—causing three unmanned Bureau reconnaissance drones above the Aldergrove Preserve (Ch. 30) to simply **cease to exist** mid-air without explosion or debris.
+- **Sensory Perception:** Though physically blind, Dawn perceives structural tension, life-force, intent, and spatial seams with terrifying precision.
+- **Line/Space Deletion:** With a flick of his blade or fingers, Dawn severs the spatial coordinates occupied by an object, causing targets to cease to exist without explosion or debris.
 
 ---
 
-## 4. Mechanics of the Ancients & `Ithar` (Darkness Corruption)
+## 4. Mechanics of the Ancients & Corruption
 
-- **Fragment Vessel Possession:** Because an Ancient's full body rarely crosses into a mortal world all at once, **Ithar** (a fragment of the **Lord of Darkness**) inhabits the preserved corpse of the arch-mage **Astoth** (retaining Astoth's pointed hat and staff).
-- **The Black Spears of Corruption:**
-  - Ithar can condense pure Darkness/Entropy into physical **black spears**.
-  - When a black spear pierces a warrior's chest (specifically planned for **Vit** and **Dawn** in the upcoming Aldergrove battle), it does not merely wound the flesh—it **rewrites their allegiance and floods their mind with berserk Darkness**, turning them into ruthless puppets under Ithar's command until the spear's corruption is purged by awakened White Rune light or the Absolute.
+- **Cosmic Origin:** Generated as an automatic, involuntary cosmic recoil the instant Hobbs separated the Seven Runes from his omnipotence at the end of the loops.
+- **Fragment Possession:** Because an Ancient's full titan body cannot easily cross mortal thresholds all at once, fragments like **Ithar** hijack preserved vessels (like Astoth's corpse).
+- **The Black Spears of Corruption:** Condensed Darkness/Entropy spears that rewrite the victim's allegiance and flood their mind with berserk malice, turning them into puppets until cleansed by awakened White Rune light.
 
 ---
 
 ## 5. Mechanics of Nova's Indigenous System: `Jokins`
 
-- **Origin:** Awakened across Nova 41 years ago on **Seeding Night**.
-- **Classification & Tiers:**
-  - Regulated by the **Bureau of Measures** from **Tier 1** (minor everyday utility) to **Tier 5** (strategic combat/city-scale impact).
-  - Categories include kinetic/physical reinforcement (like **Dax Ferro's** close-combat brawling enhancement), sensory/analytical perception, elemental projection, and barrier/warding arrays.
-- **Hard Ceiling Rule:**
-  - Standard Nova Jokins are bound by physical stamina, metabolic exhaustion, and localized range.
-  - When confronted with otherworldly entities like **Vit** and **Dawn** (Ch. 18–30), even elite Calderis students and Bureau protective barriers are overwhelmed almost effortlessly—establishing the stark existential gap between a local planet's power system and the cosmic tier of Runes, Guardians, and Ancients.
+### A. The White Rune as a Universal Cosmic Catalyst (Locked Canon Ruling)
+- **Origin on Seeding Night (41 Years Ago):** When the Seventh Star (the White Rune) entered Nova's sky and settled onto the planet, its boundless cosmic radiation acted as a **spiritual prism**.
+- **The Prism Principle:** The White Rune embodies the universal concept of pure **Continuation and Vitality**. Rather than forcing all human beings into an identical mold of white light or healing, its cosmic radiation unlocked and refracted each mortal's dormant spiritual and genetic potential into diverse, individualized expressions—manifesting as kinetic, elemental, sensory, and derivative abilities across Nova's population.
+
+### B. Classification & Operational Ceiling
+- **Bureau of Measures Scale:** Categorized from Tier 1 (minor utility) to Tier 5 (strategic combat impact).
+- **Hard Existential Ceiling:** Standard Jokins burn metabolic stamina and cannot breach cosmic boundaries without ascending to the level of Spirit Cloaks, World Alignment, or Rune resonance.

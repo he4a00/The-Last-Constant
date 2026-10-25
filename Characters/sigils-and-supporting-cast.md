@@ -1,6 +1,17 @@
 # Character Profiles: The Other Six Sigils & Supporting Cast
 
-## 1. Ryo (Bearer of the Destruction Rune)
+## 1. Cosmological Bonds: The Six Sigils & The Loop Memories
+
+### Memory Architecture of the Loops (The Filtering Principle — Locked Canon Ruling)
+- Across thousands of reincarnation loops before Hobbs awakened as the Absolute, the Six Sigils (**Ryo**, **Cassian**, **Ilyria**, **Selwyn**, **Amyas**, **Corvo**) lived, fought, and died alongside Hobbs in every cycle.
+- **Why They Do Not Suffer Madness:** The cosmic architecture of their Runes and Hobbs's boundary laws naturally filter the memories of the loops into a deep, foundational instinct and unbreakable camaraderie.
+- **What is Retained vs. Blurred:**
+  - **Retained with Sharp Clarity:** Their mortal childhood origins, their profound eternal love and trust in Hobbs, and the searing, apocalyptic agony of the **Final Loop** where the Runes were forged.
+  - **Blurred into Quiet Instinct:** The chaotic, soul-crushing noise of thousands of repetitive intermediate deaths and resets is softened into an ocean of intuitive familiarity—ensuring they retain their individual sanity, humor, and mortal humanity without being crushed by the weight of eternity.
+
+---
+
+## 2. Ryo (Bearer of the Destruction Rune)
 
 - **Cosmic Identity:** Living human **Bearer of the Destruction Rune** (Erasure, judgment, finality)—one of the **Seven Sigils** alongside Brian, Ilyria, Amyas, Cassian, Selwyn, and Corvo.
 - **Physical Appearance & Demeanor:** Red hair kept meticulously in place, balanced martial build, measured, painfully honest, and fiercely precise. Radiates a cold, clinical pressure when entering battle.
@@ -13,7 +24,7 @@
 
 ---
 
-## 2. The Five Off-World Sigils (`World Rulers`)
+## 3. The Five Off-World Sigils (`World Rulers`)
 
 ### A. Cassian Thorne — Bearer of the Void Rune
 - **Homeworld:** **Umbergate** (world of thresholds, twilight slate plateaus, and silent boundaries).
@@ -54,7 +65,7 @@
 
 ---
 
-## 3. Supporting Cast on Planet Nova
+## 4. Supporting Cast on Planet Nova
 
 ### 1. Wren Castellan
 - **Identity & Background (Locked Lore Ruling):** A brilliant Calderis University student and prodigy within the **Bureau of Measures' research division**.

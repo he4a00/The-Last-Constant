@@ -49,5 +49,8 @@
    - Daughter of **Kael** and **Vess**; raised by Okehuang. Master of healing and the flute.
    - **Sacrifice (Ch. 49):** Gave her life force to purge Darkness poison from the dragon **Rhae**, witnessed spectrally by **Ilyria Sorne**.
 2. **Kael (Frontline Warrior) & Vess (Craftsman-Scholar):** Elara's parents who died defending the realm against the Darkness.
-3. **Rhae (Ancient Dragon):** Female mountain dragon allied with Okehuang; saved by Elara before dying in the world's final twilight.
+3. **Rhae (Ancient Dragon — Locked Lore Ruling):**
+   - A colossal, territorial female sovereign of the high dragon peaks who originally attacked Okehuang to defend her roost.
+   - When Okehuang gently withstood her dragon-fire with `Reng` and healed her scarred wings rather than striking her down, she recognized his boundless life-light and swore eternal friendship.
+   - Fought beside Okehuang's court for three centuries; saved from Darkness poison by Elara's sacrifice before passing away in the world's final twilight.
 4. **Corven:** Aging veteran warrior who confirmed meeting another Sigil long ago.

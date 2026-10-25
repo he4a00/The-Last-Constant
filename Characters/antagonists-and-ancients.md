@@ -27,7 +27,7 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 | Ancient Name | Working / Historical Alias | Opposite Rune & Bearer | Cosmic Domain & Known Role |
 | :--- | :--- | :--- | :--- |
 | **1. The Lord of Darkness** | *Entropy / The End* | **White Rune** (**Brian** / formerly **Okehuang**) | Embodies absolute cessation, decay of light, and entropy. Watched Nova for 41 years since Seeding Night (leaving the **"pulled stitch"** in Nova's sky seen by Hobbs in Ch. 9) and sent his fragment **Ithar** to Nova. |
-| **2. The Undethroned** | *Dragon King* / *Demon King* | **Destruction Rune** (**Ryo** / `Niang`) | Embodies tyrannical dominion and indestructible malice. In the final reincarnation loop, his demons tortured and murdered Ryo's mother and young sister, triggering Ryo's collapse and Hobbs's awakening as the Absolute. Currently mobilizing legions in **The Obsidian Pit** (Book 5). |
+| **2. The Undethroned** | *Dragon King* / *Demon King* | **Destruction Rune** (**Ryo** / `Niang`) | Embodies tyrannical dominion and indestructible malice. In the final reincarnation loop, his demons slaughtered Ryo's mother and sister, triggering Hobbs's awakening. Currently mobilizing legions in **The Obsidian Pit** (Book 5). |
 | **3. The Unbounded** | *Nothingness* | **Void Rune** (**Cassian Thorne** of Umbergate) | Embodies the erasure of all boundaries, thresholds, and distinctions—consuming space rather than partitioning it. |
 | **4. The Human** | *The Unscripted / Defiance of Fate* | **Fate Rune** (**Ilyria Sorne** of Kethys; echo: **Shanli**) | Embodies chaotic, unreckonable mortal anomaly that tears through causal threads and prophecy. Repelled in Book 4 on Kethys. |
 | **5. The Undivided** | *Insect Lord* | **Mind Rune** (**Selwyn Vask** of Ilmere) | Embodies a devouring hive-instinct that strips away individual thought, memory, and selfhood. |
@@ -36,14 +36,22 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 
 ---
 
-## 3. The Undethroned (The Demon King / Second Ancient)
+## 3. Profiles of Core Awakened Ancients
 
+### A. The Undethroned (The Demon King / Second Ancient)
 - **Cosmic Domain:** Absolute tyrannical subjugation, unbreakable dominion, and malice. Generated as the dark antithesis to the **Rune of Destruction**.
 - **Visual Design & Regalia (Locked Canon Ruling):**
   - **Physical Form:** An imposing, horned sovereign clad in flayed black iron armor that bleeds cold smoke from jagged seams.
   - **The Crown of Iron and Blood:** A jagged circlet forged from the crushed molten cores of dead mortal worlds, burning with dull crimson embers.
   - **The Obsidian Scepter:** A cracked, volcanic staff topped with a blackened dragon claw that forces all mortal and demonic life to bow beneath crushing gravitational malice.
-- **The Grudge of the Final Loop:** The orchestrator of the demonic slaughter of Ryo's mother and sister. When his colossal avatar descends upon the **Obsidian Pit** in Chapter 128–130, Ryo unleashes the absolute majesty of Destruction to sunder his avatar and avenge his family.
+- **The Grudge of the Final Loop:** Orchestrator of the demonic slaughter of Ryo's mother and sister. When his colossal avatar descends upon the **Obsidian Pit** in Chapter 128–130, Ryo unleashes the absolute majesty of Destruction to sunder his avatar.
+
+### B. The Human (The Unscripted / Fourth Ancient — Locked Canon Ruling)
+- **Cosmic Domain:** The antithesis to **Ilyria Sorne's Fate Rune**. Embodies absolute anomaly, mortal defiance, and the shattering of predetermined causal law.
+- **Visual Design & Conceptual Form:**
+  - Appears as a **ragged wanderer woven from broken timelines**—a threadbare traveler walking in a heavy coat patched from the unspun, frayed threads of shattered worlds.
+  - Carries no visible divine weapons, wears no crown, and radiates zero celestial aura.
+  - **The Unscripted Presence:** His mere existence causes prophecies, causal scripts, and predetermined conditions (`IF` / `THEN` verdicts) to shatter, fray, and dissolve into pure mortal chaos, making him immune to standard fate-weaving.
 
 ---
 
