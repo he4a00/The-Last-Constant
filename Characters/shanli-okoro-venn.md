@@ -41,6 +41,10 @@ Mentored by **Ilyria Sorne** and **Selwyn Vask** in the Grand Scriptorium (Book 
 - Unlike many who encounter godlike beings, Shanli harbors **zero desire for an awakened Rune, deific authority, or cosmic immortality**.
 - She takes fierce, unbending pride in her human mortality and analytical intellect. Shanli firmly believes that observing, documenting truth, and preserving uncorrupted mortal memory without cosmic warping is her highest sacred calling. While the Seven Sigils rewrite reality with overwhelming power, Shanli proudly remains the unyielding mortal witness who records the human cost of every paragraph.
 
+### D. The Sovereign Mortal Bridge & The Unscripted Thread (Book 6 Progression — Locked Canon Ruling)
+- **The Diplomatic Bridge:** In Book 6 (*The Unscripted Thread*), Shanli's proud mortal stance allows her to empathize directly with The Human's philosophical defiance of Fate. She bridges the gap between Ilyria's protective order and The Human's chaotic free will, drafting the historic **Concord of the Unscripted Margin** across the campfire with Ilyria's silver ink and The Human's quill.
+- **The Unscripted Thread (Mortal Keepsake):** The Human gifts Shanli a single silver-and-blue thread snipped from his patched traveler's coat. Kept safely between the pages of her journal, this thread embodies pure contingency—an eternal reminder that mortal destiny is never pre-written.
+
 ---
 
 ## 4. Current Knowledge State (Book 5)

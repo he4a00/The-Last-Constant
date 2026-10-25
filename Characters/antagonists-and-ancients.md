@@ -98,6 +98,17 @@ Because the Seven Ancients were involuntarily generated the moment Hobbs separat
 - **Vocal Cadence & Attitude Toward Hobbs (Book 6 Parley — Locked Canon Ruling):**
   - **A Weary, Equal Peer:** When The Human speaks with Hobbs, he uses zero divine titles, honorifics, or bowing. He speaks like an old, tired acquaintance sitting across a dying campfire, using a dry, grounded mortal cadence.
   - **Shared Grief of Lost Timelines:** Addresses Hobbs with quiet melancholy rather than fury: *"Neither of us belongs to this sky, Hobbs. We are the only two left who remember the names of the worlds you burned to build this one."*
+- **The Campfire Parley & Sena's Bread (Book 6 — Locked Canon Ruling):**
+  - In Book 6 (*The Unscripted Thread*), The Human camps at the Crossroads of the Unreckoned in the Frayed Margins.
+  - When Hobbs approaches, Hobbs sits in the dirt and shares a loaf of caraway brown bread baked by Sena, disarming ancient cosmic enmity with rustic mortal warmth. The Human recognizes the taste with quiet nostalgia.
+- **The Patched Coat of Lost Timelines (Locked Canon Ruling):**
+  - The Human's heavy coat is patched with actual physical remnants of timelines Hobbs overwrote (including the 412th loop coastal village). The Human preserved these threads so that the mortals Hobbs had to leave behind would never be truly forgotten.
+- **The Concord of the Unscripted Margin (Locked Canon Ruling):**
+  - Rather than being destroyed or driven off, The Human enters into a solemn diplomatic treaty with Hobbs and Ilyria: **The Concord of the Unscripted Margin**, formally establishing an expanse of reality exempt from Fate threads and causal scripts, proving cosmic order can coexist with pure mortal free will.
+- **Dynamic with Shanli & Parting Keepsake:**
+  - Empathizes deeply with Shanli's proud mortal sovereignty. Upon parting, he gifts her a single silver-and-blue thread from his coat, reminding her that every next second is unwritten.
+- **Parting Warning Regarding Darkness and The Unmoved:**
+  - Before vanishing into the void, The Human warns Hobbs that while he will abide by the treaty, **The Lord of Darkness** and **The Unmoved** are coordinating an existential strike against Hobbs's mortal anchors that will push Hobbs's endurance to the breaking point.
 
 ### E. The Undivided (Fifth Ancient — Opposite of Mind)
 - **Domain:** Assimilation, erasure of ego, the hive mind, forced synchronization.
