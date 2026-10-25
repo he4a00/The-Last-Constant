@@ -58,6 +58,7 @@
   - Shanli asks Hobbs why he spent four years hiding in Calderis. Hobbs confesses that after endless loops of worship and blood, having three friends who scolded him for being late was the only thing that kept him human.
 - **Chapter 106 — Two Branches, One Soil:**
   - Dax's private conversation with Amyas Kell on the western balustrade: Dax questions whether his personality and feelings are merely borrowed from Amyas. Amyas reassures him with the truth of two flowers growing from the same soil.
+  - Amyas gifts Dax the sovereign red-quartz thumb ring (*The Gift of Unburdened Empathy*), explaining that Dax's anchor is purer and more resilient because Dax fights for living friends, warm tea, and ordinary laughter, whereas Amyas was hardened by thousands of ancient wars.
   - Cassian and Corvo sit with Brian, describing the day Hobbs gave them their Runes—not as a triumphant creator, but as a weeping boy who had just buried an entire universe with his bare hands.
 - **Chapter 107 — The Shadow on the Second Door:**
   - The council gathers before the crimson monolith of the Destruction Rune.
@@ -159,7 +160,7 @@
   - Astoth raises multi-layered protective wards, while Vit and Dawn fight side-by-side with lethal synergy, holding the rear breach against overwhelming demon swarms.
 - **Chapter 127 — Shattering the Bone-Carver:**
   - Brian clashes head-on with Valok the Bone-Carver.
-  - Utilizing his newly forged Spirit Weapon of Continuation, Brian dances through Valok's mountain-shattering blows, aligning his light along the seams of Valok's armor and severing the titan's core cleanly.
+  - Utilizing his newly forged Spirit Weapon of Continuation, Brian dances through Valok's tectonic cleaves, his fluid light flowing effortlessly around brute force like living water, aligning along the structural seams of Valok's fortress armor and severing the titan's core cleanly.
 - **Chapter 128 — The Death of the Undying:**
   - Malakor the Unending regenerates endlessly, laughing as conventional attacks fail to close his wounds.
   - Ryo steps forward. Demonstrating the true cosmic meaning of **Destruction**, Ryo erases Malakor's concept of regeneration at the root—leaving nothing behind to reform.

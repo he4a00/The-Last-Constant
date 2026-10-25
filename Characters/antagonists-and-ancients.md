@@ -48,7 +48,12 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 - **Do the Ancients know what Hobbs is?** Yes. The Seven Ancients fully understand that Hobbs is the Absolute, and they are acutely aware that he possesses the raw, unvarnished omnipotence to erase them from existence with a single word or swing of Niang.
 - **Why They Dare Oppose Him (Chained by Love):** The Ancients weaponize the **Cosmic Balance Law**. They know that erasing an Ancient directly with omnipotent erasure collapses the cosmic symmetry of that concept, leaving their paired Sigil without an opposite and dissolving the mortal worlds anchored to it. They boldly maneuver and challenge him because **they know Hobbs is chained by his own love**—he will never willingly obliterate them if the collateral consequence is the annihilation of the mortal universe and the companions he bled eternity to protect.
 
-### B. Existential Grievances Toward Hobbs as 'Accidental Creator' (Locked Canon Ruling)
+### B. Severe Cosmic Shear & The Avatar Constraint (Locked Canon Ruling)
+- **Why Ancients Must Use Avatars or Vessels:** The Outer Margin boundary and inter-world seams exert colossal metaphysical shear pressure on true cosmic entities.
+- If an Ancient attempted to force their full, unpartitioned cosmic body into a mortal core realm, the immense dimensional shear would disperse and destabilize their core metaphysical density.
+- Consequently, Ancients are ontologically forced to project **condensed avatars** (such as The Undethroned in the Obsidian Pit) or possess **carefully prepared mortal/undead vessels** (such as Ithar inhabiting Astoth's corpse).
+
+### C. Existential Grievances Toward Hobbs as 'Accidental Creator' (Locked Canon Ruling)
 Because the Seven Ancients were involuntarily generated the moment Hobbs separated the Seven Runes from his omnipotence, they are essentially the unintentional cosmic reflections of his system:
 1. **The Lord of Darkness:** Views Hobbs as a stubborn, selfish child who refuses to let an exhausted universe finally rest in peaceful, quiet sleep.
 2. **The Human:** Sees Hobbs as an old comrade who broke mortal causality, mourning the mortal life and humanity Hobbs had to burn away to become a god.

@@ -70,6 +70,9 @@
 | **64. Hazards of the Inter-World Void** | The Seam Currents are haunted by mindless, drifting Abyssal Leviathans (coagulated spatial debris) and razor-sharp gravitational drift-spikes capable of snapping keels in half. | **Void-Navigators, Sigils:** Known. | Lore |
 | **65. Amyas's Wisdom to Dax (Ch. 106)** | Amyas explains that Dax's Bond-Anchor is purer and more resilient because Dax fights for living friends, warm tea, and ordinary laughter, whereas Amyas was hardened by thousands of ancient wars. | **Amyas, Dax:** Ch. 106. | Ch. 106 |
 | **66. Triumph of Mortal Dialogue (Peaceful Loop)** | The Peaceful Loop had no war because mortals across the provinces resolved grievances through patient diplomacy and compromise, proving that peace is an active mortal choice rather than a divine gift. | **Hobbs, Brian:** Known. | Lore, Book 4 |
+| **67. Dark Mask Shadow Storage** | The dark mask is not a physical object left on a nightstand; it dissolves seamlessly as a shadow-infused ontological seal beneath Hobbs's collar or left collarbone, passively maintaining 99% suppression until summoned. | **Hobbs:** Known. | Lore |
+| **68. Severe Cosmic Shear (Avatar Constraint)** | The Outer Margin boundary exerts massive shear pressure on cosmic entities; Ancients cannot enter core realms in their true unpartitioned bodies without dispersing core density, forcing them to use avatars or possessed vessels. | **Ancients, Hobbs:** Known. | Lore |
+| **69. Lieutenants' Disarmed Reverence for Hobbs** | Initial deific terror melts into quiet, devoted loyalty as Hobbs casually eats plain bread on the floor, asks about local wheat crops, and speaks in an ordinary village cadence. | **Lieutenants, Sena, Hobbs:** Active. | Lore, Book 5 |
 
 ---
 

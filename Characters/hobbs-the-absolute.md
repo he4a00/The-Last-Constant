@@ -21,7 +21,7 @@
 - Despite his absolute majesty, he casually sits cross-legged on the star-stone floor to share Sena's honeyed oat-cakes and tease his friends about breakfast porridge.
 
 ### C. The Dark Mask (The Seal of Divine Restraint — Locked Canon Ruling)
-- **True Purpose:** The dark mask is not a disguise of vanity or theatrics. It is a **metaphysical damper** that suppresses 99% of Hobbs's overwhelming omnipotence. Without this seal, Hobbs's unvarnished existential gravity and raw presence would unintentionally disintegrate mortal fabrics and shatter the minds of nearby beings.
+- **True Purpose & Shadow Storage (Locked Canon Ruling):** The dark mask is not a disguise of vanity or theatrics. It is a **metaphysical damper** that suppresses 99% of Hobbs's overwhelming omnipotence. When not worn on his face, it is not a physical object left on a table; it dissolves seamlessly as a **shadow-infused ontological seal** beneath his collar or over his left collarbone, passively maintaining its suppression until summoned to his face. Without this seal, Hobbs's unvarnished existential gravity and raw presence would unintentionally disintegrate mortal fabrics and shatter the minds of nearby beings.
 - **The Single Exposed Eye:** The left side of the mask exposes a single eye with a **black iris and vertical red pupil**. This eye embodies the unblinking truth of the **Final Loop** and the foundational power of the **Destruction Rune** that anchors his primordial blade, **`Niang`**. When Hobbs looks upon a target through this eye and speaks judgment (`"I have decided. Disappear"`), absolute erasure is enacted across all causal planes.
 
 
