@@ -30,6 +30,10 @@
 | **24. Combat Manifestation of The Unbounded** | The Unbounded folds space until distances collapse, folding atmospheres and borders into each other and viewing thresholds as cowards' prisons. | **Cassian, Hobbs, Sigils:** Known. | Lore, Book 7 |
 | **25. The True Form of the Lord of Darkness** | A sorrowful, towering sovereign draped in a mantle of extinguished stars, speaking with serene sorrow and snuffing out stellar light with a breath. | **Hobbs, Brian, Sigils:** Known. | Lore, Books 14–15 |
 | **26. Nova's Cosmic Destiny** | Nova undergoes organic diplomatic integration through Wren Castellan's sensor research and Brian's return, dismantling quarantine and joining the Concord of the Hearth as the Seventh Core Realm. | **Author Locked** for series conclusion. | Books 11–15+ |
+| **27. The Undivided's Hive Lullaby** | Emits an insidious psionic carrier frequency that synchronizes neurological brainwaves, quietly dissolving the concept of 'I' and replacing it with a peaceful, blissful collective consciousness. | **Selwyn, Hobbs, Sigils:** Known. | Lore, Book 8 |
+| **28. Cutting by Absence (*The Hollow Edge*)** | Cassian's spirit weapon is an empty slate sheath that cuts by what is absent; unsheathing it unleashes a vacuum edge of deleted space, severing because coordinate reality was removed between two points. | **Cassian, Sigils:** Known. | Lore, Book 5 |
+| **29. Rhae's Preserved Draconic Ember** | Okehuang preserved Rhae's living heart-ember inside the White Rune, capable of being rekindled in future campaigns to bestow sacred dragon-fire and draconic flight upon the vanguard. | **Okehuang, Brian:** Known. | Lore, Post-Book 5 |
+| **30. Campus Allies' Retained Memories** | Corwin Mercer, Mira Kessler, and Idris Achebe retained their full memories of the Aldergrove ridge battle under a sworn oath of silence to Hobbs, serving as quiet guardian eyes over Meridian. | **Hobbs, Corwin, Mira, Idris:** Known. | Ch. 82, Lore |
 
 ---
 

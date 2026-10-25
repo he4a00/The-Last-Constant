@@ -31,6 +31,7 @@ When not in combat, the Six Sigils naturally gravitate into complementary dynami
 - **Homeworld:** **Umbergate** (World of twilight plateaus and silent boundaries).
 - **Opposite Ancient:** **The Unbounded** (*Nothingness*).
 - **Spirit Weapon:** ***The Hollow Edge*** (An empty twilight sheath of Umbergate slate).
+  - **Mechanics of Cutting by Absence (Locked Canon Ruling):** The weapon possesses no physical metallic blade inside. It cuts by what is **absent**—unsheathing the empty slate releases a razor-thin vacuum edge of deleted space. The severed wound exists not from concussive force or heat, but because the physical coordinate reality between two points was completely removed from existence.
 - **Visceral Combat Manifestation:** Zero-pressure spatial vacuums that swallow heat, sound, and momentum; coordinate severance that deletes the dimensional space an enemy occupies; and stepping into the neurological blindspots of entire armies.
 
 ### C. Ilyria Sorne — Bearer of the Fate Rune
@@ -104,3 +105,8 @@ Each Sigil's world is anchored by one trusted mortal lieutenant/confidant who ma
 ### 4. Brian's Family in Meridian
 - **Adaeze Okafor-Lindqvist (Mother) & Kesi (Sister):** Living on Harrow Street in Meridian; shielded by Hobbs's memory-cushion.
 - **Father (Deceased):** Ordinary mortal craftsman/engineer who passed away when Brian was twelve; gave Brian his patient humility and moral grounding.
+
+### 5. Calderis Student Allies (Corwin Mercer, Mira Kessler, & Idris Achebe)
+- **Retained Memories & Sworn Silence (Locked Canon Ruling):**
+  - Unlike the general population of Nova and Brian's family whose memories were gently cushioned, Hobbs **permitted Corwin Mercer, Mira Kessler, and Idris Achebe to retain their full memories** of the battle on the Aldergrove Preserve ridge.
+  - Bound by a solemn, unspoken oath of trust and silence with Hobbs, they maintain their collegiate routines at Calderis while acting as vigilant guardian eyes over Meridian, keeping watch for secondary disturbances while Brian, Shanli, and Dax are away.

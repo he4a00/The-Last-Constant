@@ -81,8 +81,11 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
   - **Shared Grief of Lost Timelines:** Addresses Hobbs with quiet melancholy rather than fury: *"Neither of us belongs to this sky, Hobbs. We are the only two left who remember the names of the worlds you burned to build this one."*
 
 ### E. The Undivided (Fifth Ancient — Opposite of Mind)
-- **Domain:** Assimilation, erasure of ego, the hive mind.
-- **Appearance:** An **iridescent, chittering hive-sovereign** adorned with crystalline compound eyes that reflect millions of unblinking thoughts. Speaks in a harmonic polyphony of swallowed civilizations, seeking to quiet the agony of individuality by absorbing all minds into one silence. Focus of **Book 8**.
+- **Domain:** Assimilation, erasure of ego, the hive mind, forced synchronization.
+- **Appearance:** An **iridescent, chittering hive-sovereign** adorned with crystalline compound eyes that reflect millions of unblinking thoughts. Speaks in a harmonic polyphony of swallowed civilizations, seeking to quiet the agony of individuality by absorbing all minds into one silence.
+- **Psychological & Combat Mechanics — The Hive Lullaby (Locked Canon Ruling):**
+  - **The Hive Lullaby:** Emits an insidious, pervasive psionic carrier frequency that harmonizes with mortal brainwaves across entire cities and continents.
+  - Rather than attacking with brute psychic force, it projects an overwhelming sensation of peaceful, blissful belonging—quietly dissolving the concept of 'I', personal ambition, and private grief, replacing individual thought with seamless collective coordination until entire populations become willing instruments of its singular will. Focus of **Book 8 (*The Sea of Echoes*)**.
 
 ### F. The Amalgam (Sixth Ancient — Opposite of Bond)
 - **Domain:** Grotesque fusion, forced cohesion, dissolution of identity, perversion of covenants.

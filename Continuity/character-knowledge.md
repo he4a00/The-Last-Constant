@@ -33,9 +33,10 @@
 - **What they know:** Hobbs is the Absolute; they are soul-echoes of Ilyria and Amyas; Hobbs lived in Calderis to keep his humanity intact across eternity; Dax holds Amyas's Bond-Anchor; Shanli holds Ilyria's silver bookmark; and the Demon King is mobilizing.
 - **What they do NOT know yet:** Dax does not yet know the full extent of the Bond Rune's collective defense abilities (trains in Act II/III); Shanli does not yet know the full causal layout of the Demon King's territory.
 
-### C. Vit, Dawn, & Astoth (Inside White Rune World)
-- **Current status:** Resting in the tranquil White Rune World since Chapter 80. Astoth's body is purified of Ithar's corruption.
-- **Pending transition:** Will step out into the physical plane of the Door-World in Chapter 113. Astoth still carries deep survivor's guilt over being used by Ithar.
+### C. Vit, Dawn, & Astoth (Convergence White Wing Sanctum)
+- **Current status:** Residing in the restored White Wing of the Convergence Door-World since being welcomed across the starry threshold. Fully purged of corruption; conditioning and sparring with Theron (Vael) and Kaelen (Umbergate). Astoth still carries deep survivor's guilt over being used by Ithar.
+- **Pending transition:** Ready to deploy as Brian's hardened mortal vanguard for the Iron Bastion rescue in Act III.
 
-### D. Nova Cast (Adaeze, Kesi, Prof. Farrow, Consul Rask, Mira, Corwin)
-- **Current status:** Under Hobbs's altered perception filter, they believe Brian, Shanli, and Dax were selected for an exclusive international research fellowship overseas. They do not know about the cosmic war, the Seven Runes, or Hobbs's true identity.
+### D. Nova Cast & Campus Allies
+- **Adaeze, Kesi, Prof. Farrow, & General Public:** Under Hobbs's altered perception filter, they believe Brian, Shanli, and Dax were selected for an exclusive international research fellowship overseas. They do not know about the cosmic war or Hobbs's true identity.
+- **Corwin Mercer, Mira Kessler, & Idris Achebe (Locked Canon Ruling):** Retained their full memories of the Aldergrove Preserve ridge battle under a solemn, sworn oath of silence to Hobbs. They know Brian awakened a transcendent white power, Vit and Dawn were otherworldly warriors, and an otherworldly monster was destroyed. They watch over Meridian as vigilant, discreet guardians while keeping their collegiate routines.
