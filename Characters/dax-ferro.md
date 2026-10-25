@@ -16,7 +16,10 @@
   - **Ride-or-Die Loyalty:** Mirroring the **Bond** principle of Amyas Kell, Dax's defining trait is absolute, unhesitating loyalty to his friends ("The Closet Four").
   - **Humorous Deflection:** Banter, complaints about breakfast porridge and cafeteria salt, teasing callbacks to Harrow Street and the freshman coat closet.
   - **The Porridge Epiphany (Ch. 105):** Realizing that every time he threatened to put hot pepper sauce in Hobbs's porridge on Harrow Street, he was threatening the supreme sovereign of the multiverse.
-  - **Identity Crisis (Ch. 106):** In Chapter 106, Dax confronts Amyas on the western balustrade of the Door-World, fearing he is merely a borrowed carbon copy. Amyas reassures him with the core truth: two distinct blossoms growing from the same cosmic soil, each with their own unique fragrance and choices.
+  - **Identity Crisis & The Gift of Unburdened Empathy (Ch. 106 — Locked Canon Ruling):**
+    - In Chapter 106, Dax confronts Amyas on the western balustrade of the Door-World, struggling with the fear that he is merely a hollow mortal shadow of an ancient cosmic giant.
+    - Gifting Dax the magnetic red-quartz thumb ring, Amyas offers profound wisdom: while Amyas's own heart has been scarred and hardened by thousands of brutal wars across eternity, Dax grew up sharing ordinary college laughter, burnt breakfast porridge, and warm tea.
+    - Amyas explains that **Dax's Bond-Anchor is purer and more resilient because Dax fights for living, breathing friends in the present, not ancient tragic ghosts**. They are two separate blossoms rooted in the same soil, each carrying their own fragrance.
 
 ---
 

@@ -63,6 +63,9 @@ A vast, restricted woodland and limestone highland reserve located north-northwe
 ### Inter-World Void: The Seam Currents (Locked Canon Ruling)
 - **The Seam Currents:** Beyond planetary atmospheres lies the dark between worlds—the Void. Silent, crushing gravitational tides called **Seam Currents** flow between world boundaries.
 - **Navigation:** Normal matter disintegrates under cosmic shear without proper stabilization. Only specialized **Void-dredge vessels** constructed with dense **Void Slate keels** (quarried on Umbergate) and tuned Rune-resonators can sail along these currents to cross the inter-world void safely without relying on direct Absolute intervention.
+- **Cosmic Hazards & Abyssal Entities (Locked Canon Ruling):**
+  - **Gravitational Drift-Spikes:** Sudden, razor-sharp shear anomalies that can snap an unwarded vessel's keel in half within a microsecond without a skilled Umbergate navigator reading the slate chimes.
+  - **Abyssal Leviathans:** Mindless, colossal entities of coagulated spatial debris and cold entropy that drift along the currents, passively feeding on raw kinetic momentum and spiritual heat.
 
 ### C. Vael (Homeworld of Amyas Kell — Bond Rune)
 - **Topography & Atmosphere:** A sun-drenched, rugged world of golden savannas, iron-veined canyons, and colossal stone amphitheaters called Covenant Rings.

@@ -66,6 +66,10 @@
 | **60. Inter-Realm Commerce & Slate Scrip** | Trade between Sigil realms is conducted via barter of raw sovereign elements (red quartz, meteoric iron, slate) and acoustic slate scrip backed by the Concord of the Hearth. | **Lieutenants, Sigils:** Known. | Lore |
 | **61. Brian's Letters to Harrow Street** | Brian maintains connection with Adaeze and Kesi through anonymous handwritten letters and modest cash stipends hand-delivered by Hobbs to Harrow Street without exposing them to Ancients. | **Brian, Hobbs:** Active. | Lore, Post-Ch. 82 |
 | **62. The Undethroned's Deep Origin** | An ancient primordial malignancy born as the direct cosmic recoil to the Destruction Rune, deliberately targeting Ryo's family in the Final Loop to break mortal will at the root. | **Ryo, Hobbs, Sigils:** Known. | Lore, Books 3 & 5 |
+| **63. Shanli's Proud Mortal Sovereignty** | Shanli harbors zero desire for divine Runes or godhood; she takes fierce pride in her mortal intellect, believing that documenting truth and preserving human memory without cosmic warping is her highest sacred calling. | **Shanli, Ilyria, Sena:** Known. | Lore |
+| **64. Hazards of the Inter-World Void** | The Seam Currents are haunted by mindless, drifting Abyssal Leviathans (coagulated spatial debris) and razor-sharp gravitational drift-spikes capable of snapping keels in half. | **Void-Navigators, Sigils:** Known. | Lore |
+| **65. Amyas's Wisdom to Dax (Ch. 106)** | Amyas explains that Dax's Bond-Anchor is purer and more resilient because Dax fights for living friends, warm tea, and ordinary laughter, whereas Amyas was hardened by thousands of ancient wars. | **Amyas, Dax:** Ch. 106. | Ch. 106 |
+| **66. Triumph of Mortal Dialogue (Peaceful Loop)** | The Peaceful Loop had no war because mortals across the provinces resolved grievances through patient diplomacy and compromise, proving that peace is an active mortal choice rather than a divine gift. | **Hobbs, Brian:** Known. | Lore, Book 4 |
 
 ---
 

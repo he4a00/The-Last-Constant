@@ -37,6 +37,10 @@ Mentored by **Ilyria Sorne** and **Selwyn Vask** in the Grand Scriptorium (Book 
 - **Deciphering Invasion Corridors:** In Chapter 116, Shanli decodes the ancient abyssal sigils carved into the Iron Bastion, unmasking The Undethroned's grand conduit to siphon mortal anguish into the Crown of Iron and Blood.
 - **Mentorship of Sena:** In the Grand Scriptorium and Door-World, Shanli serves as role model and mentor to twelve-year-old **Sena**, training her in archival methods.
 
+### C. Proud Mortal Sovereignty (Philosophy Toward Cosmic Power — Locked Canon Ruling)
+- Unlike many who encounter godlike beings, Shanli harbors **zero desire for an awakened Rune, deific authority, or cosmic immortality**.
+- She takes fierce, unbending pride in her human mortality and analytical intellect. Shanli firmly believes that observing, documenting truth, and preserving uncorrupted mortal memory without cosmic warping is her highest sacred calling. While the Seven Sigils rewrite reality with overwhelming power, Shanli proudly remains the unyielding mortal witness who records the human cost of every paragraph.
+
 ---
 
 ## 4. Current Knowledge State (Book 5)
