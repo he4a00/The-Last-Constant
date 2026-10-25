@@ -20,7 +20,15 @@
 
 ---
 
-## 3. Abilities & Power Evolution (The Bond-Anchor)
+## 3. Dynamic with Shanli Okoro-Venn (Locked Canon Ruling)
+
+- **Unchanged Grounded Banter:** Despite learning that they carry the soul-echoes of ancient cosmic rulers (Amyas and Ilyria), Dax and Shanli fiercely refuse to let ancient titles change who they are. They still bicker over tea, messy lecture notes, and Dax's hot-headedness just as they did on Harrow Street.
+- **Flawless Combat Synergy:** In combat, their four years of collegiate bickering transforms into instinctive battlefield perfection:
+  - While Shanli visualizes the **glowing silver causal corridors** to predict where demonic swarms will breach, Dax immediately anchors the **copper-gold Bond-Anchor tethers** to disperse concussive shockwaves across their allies.
+
+---
+
+## 4. Abilities & Power Evolution (The Bond-Anchor)
 
 ### A. Nova Combat Jokin (Original Tier 2 Blue Static)
 - Originally possessed a crackling blue kinetic/static brawler Jokin suited for close-quarters arena spars in the Calderis Proving.
@@ -35,7 +43,7 @@ Under the mentorship of **Amyas Kell**, Dax's blue static evolves into the cosmi
 
 ---
 
-## 4. Current Knowledge State (Book 5)
+## 5. Current Knowledge State (Book 5)
 - **Fully Aware:**
   - Knows Hobbs is the Absolute and the author of *The White King's War*.
   - Knows he is the soul-echo of Amyas Kell, and shares a deep brotherly bond with Amyas.

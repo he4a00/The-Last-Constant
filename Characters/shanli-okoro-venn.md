@@ -10,12 +10,16 @@
 
 ---
 
-## 2. Appearance & Personality
+## 2. Appearance, Personality & Dynamics
+
 - **Physical Appearance:** Sharp, attentive dark eyes; carries a leather satchel packed with color-coded notebooks, fountain pens, and her bound manuscript of *The White King's War*; habitually crosses her arms when analyzing inconsistencies (an unconscious physical echo of Ilyria Sorne's signature posture).
 - **Personality & Behavioral Patterns:**
   - **Relentless Investigator:** Incapable of leaving a contradiction unresolved. Cataloged paper grain, drying ink, and drop intervals for four years to deduce Hobbs's authorship.
   - **Poised & Articulate:** Held the line on the Aldergrove ridge by reading 23 chapters aloud to stay Dawn's blade (Ch. 31–53).
   - **The Socratic Anchor:** In Chapter 105, Shanli asked Hobbs the foundational question—why spend four years living in a third-floor boarding house on Harrow Street and grading midterms if he was the Absolute—drawing out Hobbs's confession about ordinary friendship keeping him human.
+- **Dynamic with Dax Ferro (Locked Canon Ruling):**
+  - **Unchanged Grounded Banter:** Despite learning that they carry the soul-echoes of ancient cosmic rulers (Ilyria and Amyas), Shanli and Dax fiercely refuse to let ancient titles change who they are. They still bicker over tea, messy lecture notes, and Dax's hot-headedness just as they did on Harrow Street.
+  - **Flawless Combat Synergy:** In combat, their collegiate bickering transforms into instinctive battlefield perfection: while Shanli visualizes the **glowing silver causal corridors** to predict where demonic swarms will breach, Dax immediately anchors the **copper-gold Bond-Anchor tethers** to disperse concussive shockwaves across their allies.
 
 ---
 
@@ -29,6 +33,7 @@ Mentored by **Ilyria Sorne** and **Selwyn Vask** in the Grand Scriptorium (Book 
 - **The Silver Bookmark & Living Notebook:** Using the enchanted silver bookmark given to her by Ilyria, Shanli channels faint causal refraction through her bound notebook.
 - **Causal Corridors:** Shanli does not fight with raw destructive spells; instead, she **visualizes glowing silver causal corridors** unfolding across the battlefield. She perceives where demonic swarms will breach, calculates enemy trajectories seconds before they manifest, and directs Brian, Dax, Vit, Dawn, and Astoth with surgical precision.
 - **Deciphering Invasion Corridors:** In Chapter 116, Shanli decodes the ancient abyssal sigils carved into the Iron Bastion, unmasking The Undethroned's grand conduit to siphon mortal anguish into the Crown of Iron and Blood.
+- **Mentorship of Sena:** In the Grand Scriptorium and Door-World, Shanli serves as role model and mentor to twelve-year-old **Sena**, training her in archival methods.
 
 ---
 
