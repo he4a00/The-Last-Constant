@@ -36,9 +36,20 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 
 ---
 
-## 3. The Three Iron Tyrants (The Undethroned's Vanguard Commanders in Book 5)
+## 3. The Undethroned (The Demon King / Second Ancient)
 
-Operating directly under **The Undethroned (The Demon King)** within **The Obsidian Pit**, the Three Iron Tyrants are grotesque living siege engines, each commanding specialized demonic battalions:
+- **Cosmic Domain:** Absolute tyrannical subjugation, unbreakable dominion, and malice. Generated as the dark antithesis to the **Rune of Destruction**.
+- **Visual Design & Regalia (Locked Canon Ruling):**
+  - **Physical Form:** An imposing, horned sovereign clad in flayed black iron armor that bleeds cold smoke from jagged seams.
+  - **The Crown of Iron and Blood:** A jagged circlet forged from the crushed molten cores of dead mortal worlds, burning with dull crimson embers.
+  - **The Obsidian Scepter:** A cracked, volcanic staff topped with a blackened dragon claw that forces all mortal and demonic life to bow beneath crushing gravitational malice.
+- **The Grudge of the Final Loop:** The orchestrator of the demonic slaughter of Ryo's mother and sister. When his colossal avatar descends upon the **Obsidian Pit** in Chapter 128–130, Ryo unleashes the absolute majesty of Destruction to sunder his avatar and avenge his family.
+
+---
+
+## 4. The Three Iron Tyrants (The Undethroned's Vanguard Commanders in Book 5)
+
+Operating directly under **The Undethroned (The Demon King)** within **The Obsidian Pit**, the Three Iron Tyrants are grotesque living siege engines:
 
 ### A. Malakor the Unending
 - **Visual Design:** An undulating, towering colossus of layered regenerative iron-carapace and boiling, clotted demon blood. Lacks distinct internal organs; severed limbs and shattered armor reform within seconds from boiling marrow rivers.
@@ -53,4 +64,4 @@ Operating directly under **The Undethroned (The Demon King)** within **The Obsid
 ### C. Valok the Bone-Carver
 - **Visual Design:** A massive four-armed obsidian juggernaut clad in melted fortress walls, slagged iron plate, and spiked vertebrae. Carries twin colossal siege cleavers forged from the condensed bones of fallen cities.
 - **Combat Mechanics:** Devastating concussive and tectonic force. Every strike fractures planar bedrock and sends shockwaves that crush mortal bone even through armor.
-- **Narrative Fate:** Defeated and cleaved in half by **Brian Okafor-Lindqvist** wielding his newly awakened shifting Spirit Weapon of pure Continuation in Chapter 125, while **Dax's** Bond-Anchor disperses Valok's shockwaves across the team.
+- **Narrative Fate:** Cleaved in half by **Brian Okafor-Lindqvist** wielding his newly awakened shifting Spirit Weapon of pure Continuation in Chapter 125, while **Dax's** Bond-Anchor disperses Valok's shockwaves across the team.

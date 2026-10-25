@@ -1,50 +1,49 @@
 # Character Profile: Hobbs (The Absolute)
 
-## 1. Identity & Aliases
-- **Common Name on Nova:** Hobbs (registered at Calderis University as an orphan with no extended family).
+## 1. Identity & Cosmic Status
+- **Common Name on Nova:** Hobbs (registered at Calderis University as an orphan with no family).
 - **True Cosmic Identity:** **The Absolute** (Never referred to as `"god"` in narration or dialogue).
-- **Hidden Role:** Anonymous author of ***The White King's War***; creator of the **World Ruler system** and source of all **Seven Runes**; wielder of the blade **`Niang`**.
-- **Apparent Age on Nova:** ~20 years old (Third-year student at Calderis University; 4 years into his friendship with Brian, Shanli, and Dax).
-- **True Age:** Eternal (spanning countless reincarnation loops prior to his awakening, plus epochs as the Absolute).
+- **Hidden Role:** Anonymous author of ***The White King's War***; creator of the **World Ruler / Sigil system** and sovereign source of the **Seven Runes**; wielder of the primordial blade **`Niang`**.
+- **Apparent Age on Nova:** ~20 years old (Third-year student at Calderis University; four years of friendship with Brian, Shanli, and Dax).
+- **True Age:** Primordial and eternal (spanning infinite reincarnation loops before his awakening).
 
 ---
 
 ## 2. Appearance & Demeanor
-- **Physical Appearance:** Unremarkable by design on campus—dark, slightly untidy hair, calm dark eyes that rarely blink when startled, average height, wearing plain, well-worn student jackets and shirts.
-- **Transformation / True Aspect (Planned in Outline Ch. 14+):** When he steps into his full authority as the Absolute to execute a judgment, a mask conceals his face and he summons his own ancient, terrifying blade **`Niang`** (the Sword of Destruction, forged from the foundational power of the Destruction Rune—while **Ryo** is the living human Sigil who bears the Destruction Rune itself).
-- **Behavioral Patterns:**
-  - Speaks in brief, unhurried, deadpan sentences.
-  - Always sits slightly at the edge of a group where he can watch all three of his friends (Brian, Shanli, Dax) at once.
-  - Displays zero physiological startle response to lethal shockwaves, spatial tears, or Guardian-level killing intent—often steadying a teacup or checking a watch while the air cracks around him.
+
+### A. On Campus (Calderis / Harrow Street)
+- Unremarkable by design—dark, slightly untidy hair, calm dark eyes that rarely blink when startled, wearing worn student jackets and carrying history notebooks.
+- Relished ordinary student life: living in a modest boarding house on Harrow Street, eating cold street pastries, letting the landlady complain about radiators, and taking a C-plus on Professor Farrow's midterm.
+
+### B. Sovereign Aspect (The Convergence Door-World, Ch. 103+)
+- In Chapter 103, his student clothes dissolved into his true eternal regalia: a majestic **black cloak embroidered with flowing golden edges** that moves like deep space.
+- Unmasked before his companions: calm, ageless, carrying eyes that have witnessed the birth and death of countless galaxies.
+- Despite his absolute majesty, he casually sits cross-legged on the star-stone floor to share Sena's honeyed oat-cakes and tease his friends about breakfast porridge.
 
 ---
 
 ## 3. Background & Deep History
-1. **The Reincarnation Loops (*Book Three — The Last Loop*):**
-   - For countless lifetimes across worlds, Hobbs was reborn alongside his six childhood friends (Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo). In every single loop, he failed to prevent their deaths.
-   - In the final loop, after the Demon King's forces tortured and murdered Ryo's mother and little sister and drove Ryo to ruin, Hobbs shattered the cycle and awakened as **the Absolute**.
+
+1. **The Reincarnation Loops & The Hesitation on the Broken Hill (*Book Three — The Last Loop*):**
+   - For countless lifetimes, Hobbs was reborn alongside his six childhood companions (Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo). In every cycle, they perished against the encroaching horrors.
+   - **The Hesitation on the Broken Hill (Locked Canon Ruling):** In the Final Loop, Hobbs deliberately withheld his omnipotence out of a tragic, desperate hope that mortals could stand on their own feet and triumph through their own strength without breaking the universe with divine resets. But demonic butchers serving **The Undethroned** breached the flank into Ryo's cottage, slaughtering Ryo's mother and little sister. Hobbs arrived too late, finding Ryo weeping in their blood. The horror broke Ryo's spirit and shattered Hobbs's restraint, forcing him to awaken as the Absolute, end the loops, and forge the Seven Runes—entrusting Destruction to Ryo.
 2. **The Peaceful Loop (*Book Four — An Ordinary Peace*):**
-   - Before the final loop, there was one anomalous cycle with a completely different cast where no one died and Hobbs experienced genuine peace for the first time—centered on the soul that is now **Brian Okafor-Lindqvist**.
+   - An anomalous cycle where no tragedy occurred, centered on the soul that is now **Brian Okafor-Lindqvist** (the **clear-water soul**).
 3. **Okehuang's Era (*Book Two — The White King*):**
-   - When the White Rune walked its nameless world as **Okehuang**, Hobbs watched over him from afar, lent Okehuang the **black cloak embroidered with golden edges**, and spoke through it: *"Rest assured, Okehuang... Wait for the purest soul that will ever exist."*
-4. **Four Years at Calderis University:**
-   - Settled on Nova to watch over Brian (carrying the Seventh Star / White Rune) and to stay beside **Shanli** (soul-echo of Ilyria) and **Dax** (soul-echo of Amyas) so their souls could enjoy an ordinary, peaceful life.
-   - Secretly held the student-union coat closet latch shut during freshman orientation week four years ago so the four of them would become friends.
-   - Bought unwatermarked cream paper in Meridian's Old Quarter for four years and placed handwritten chapters of ***The White King's War*** in the third-floor library box for Shanli to find.
+   - Watched over King Okehuang, lent him the black-and-gold cloak, and spoke through it: *"Wait for the purest soul that will ever exist."*
+4. **Calderis University & The Sanity Sanctuary (Ch. 105):**
+   - As confessed to Shanli and Dax in Chapter 105: having three friends who scolded him for being late, argued over midterms, and shared hot rolls was the only sanctuary across an eternity of blood and worship that kept Hobbs from turning into a numb, hollow stone statue.
 
 ---
 
-## 4. Motivations, Fears, and Internal Conflicts
-- **Primary Objective:** Protect the ordinary peace of his friends on Nova while guiding **Brian** to awaken the White Rune on his own feet so Brian can survive the coming cosmic convergence.
-- **Deepest Grief / Fear:** The memory of every loop where his companions died, and the quiet ache of knowing that cosmic forces (the Seven Ancients) are once again encroaching on the peaceful life he built for Brian, Shanli, and Dax.
-- **Rule of Restraint:** Hobbs refuses to rob Brian of his agency by trivially erasing every obstacle before Brian can grow—intervening only subtly to protect bystanders, or decisively when an opponent (like **Ithar** at the climax of the ridge battle) exceeds what a newly awakened Rune bearer can survive.
+## 4. Motivations, Fears, and Cosmological Limits
+
+- **The Cosmic Balance Law:** Hobbs possesses raw omnipotence to obliterate the Seven Ancients, but doing so would collapse the metaphysical symmetry of existence, leaving the Sigils without opposites and dissolving all mortal worlds. The Sigils are the necessary 1:1 mortal-scaled scalpels.
+- **Rule of Restraint:** Refuses to rob Brian of his necessary growth; stepped in on the Aldergrove ridge (Ch. 78–79) only when Ithar's summoned Dark World exceeded mortal capability.
+- **Deepest Vulnerability:** Eternal grief from the loops, and his fierce desire to protect the fragile human warmth shared with Brian, Shanli, and Dax.
 
 ---
 
-## 5. Knowledge State (End of Chapter 63)
-- **What Hobbs Knows:**
-  - Everything about the cosmology, the Seven Runes, the Seven Ancients, the Lord of Darkness's "pulled stitch" in Nova's sky (Ch. 9), Ithar's approach from the western forest (Ch. 28, Ch. 54), Okehuang's full untold history (Ch. 56–63), Brian's identity as the White Rune bearer, and Shanli and Dax's nature as soul-echoes.
-- **What Others Know About Hobbs (End of Ch. 63):**
-  - **Brian, Dax, Mira, Corwin:** Still believe Hobbs is an ordinary, unusually calm friend with little or no combat Jokin.
-  - **Shanli:** Strongly suspects Hobbs is connected to the anonymous authorship of *The White King's War* (having noticed the cream paper, his phrasing, and his quiet reactions in Ch. 7–8, 30, 54), though Hobbs has never confessed aloud and never will formally.
-  - **Vit & Dawn:** Sense an inexplicable, bottomless stillness in Hobbs that makes even Dawn hesitate to strike him directly, though they do not yet know he is the Absolute who gave Okehuang the black-and-gold cloak.
+## 5. Current Knowledge State (Book 5)
+- Fully unmasked to Brian (Ch. 78), Shanli and Dax (Ch. 103, 105), and re-united with all Seven Sigils.
+- Directing the cosmic defense against The Undethroned's mobilization in the Obsidian Pit while overseeing Brian's training in the Primordial Crucible.
