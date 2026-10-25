@@ -48,6 +48,7 @@
    - Forty-one years ago, Hobbs deliberately chose Nova as an unaligned, low-significance backwater realm. He initiated a **Deliberate Planetary Quarantine**, anchoring the dormant **Seventh Star (the White Rune)** deep within Nova's molten tectonic core to keep it entirely hidden from the Seven Ancients until the right mortal soul (Brian Okafor-Lindqvist) could naturally manifest.
    - **The Prism Catalyst:** Its boundless radiation of pure Continuation acted as a spiritual prism, unlocking and refracting each mortal's dormant potential into diverse individual traits (**Jokins**).
    - The **Lord of Darkness** watched the descent from the outer margin, leaving a faint cosmic scar—a **"pulled stitch"** in the sky visible only to cosmic senses (seen by Hobbs in Ch. 9).
+      - **Metaphysical Function (Locked Canon Ruling):** This pulled stitch was an infinitesimal dimensional pinhole where Darkness anchored a microscopic sensory gaze into Nova's quarantined atmosphere; 41 years later, **Ithar** utilized this exact pre-thinned coordinate to pry open the seam and step into the Aldergrove Preserve (Ch. 28).
 2. **Institutionalization of Jokins (Years 1–41):**
    - Aurence established the **Bureau of Measures** to register and categorize Jokin tiers (Tier 1 to Tier 5). Calderis University integrated combat proving arenas alongside academic lectures.
 3. **The Ashgate Incident (15 Years Ago — Locked Canon Ruling):**

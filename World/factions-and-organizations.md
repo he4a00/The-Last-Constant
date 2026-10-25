@@ -44,6 +44,7 @@ Each Sigil's world is anchored by a trusted mortal second-in-command:
 - **The Concord of the Hearth (Mortal Governance Nexus):**
   - Rather than isolating themselves within their home realms, the mortal lieutenants maintain an informal diplomatic council called **The Concord of the Hearth**.
   - Convening periodically in the quiet outer cloisters of the Convergence Door-World, they share grain supplies, coordinate Void-dredge refugee corridors, and manage inter-realm trade and early-warning seam patrols—quietly resolving mortal crises without burdening their cosmic Sigils with mundane administrative friction.
+  - **Inter-Realm Commerce & Currency (Locked Canon Ruling):** Trade across the Sigil worlds is facilitated through the barter of sovereign raw elements (such as Vael's magnetic red-quartz, Thessary's mutable meteoric iron, and Umbergate's acoustic slate) alongside standardized **acoustic slate scrip** minted in Umbergate and backed by the collective grain reserves of the Concord.
 
 ---
 

@@ -21,6 +21,7 @@
 - **Younger Sister (Kesi Okafor-Lindqvist):**
   - Spirited younger sister studying in Meridian; shared warm meals and laughter with Brian, Hobbs, Shanli, and Dax when they visited.
 - **Hobbs's Memory Cushion (Ch. 82):** Following the Aldergrove crisis, Hobbs gently shielded Adaeze and Kesi with a memory-cushion, leaving them believing Brian, Shanli, and Dax are safely studying abroad on an elite international academic fellowship.
+- **Handwritten Letters & Quiet Stipends (Locked Canon Ruling):** While physical visits are strictly barred to prevent the Apostles of the Shroud or other Ancients from tracking Brian's family, Brian writes gentle, anonymous handwritten letters updating his family on his 'fellowship'. Hobbs quietly hand-delivers these letters alongside modest cash stipends directly into Adaeze's postbox on Harrow Street, ensuring his mother and sister live in quiet warmth and financial peace.
 
 ---
 

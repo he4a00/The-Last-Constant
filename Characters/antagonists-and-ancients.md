@@ -71,8 +71,11 @@ Because the Seven Ancients were involuntarily generated the moment Hobbs separat
 
 ### B. The Undethroned (The Demon King / Second Ancient — Opposite of Destruction)
 - **Domain:** Tyrannical subjugation, indestructible malice, iron dominion.
+- **Deep Primordial Origin (Locked Canon Ruling):**
+  - The Undethroned is an **ancient primordial malignancy born as the immediate, involuntary cosmic recoil to the Destruction Rune**.
+  - As the absolute antithesis of Destruction's pure, surgical finality, The Undethroned embodies perpetual, agonizing enslavement and tyrannical iron dominion. He deliberately orchestrated the slaughter of Ryo's mother and sister in the Final Loop not out of random bloodlust, but as a calculated strike to crush mortal will and break Ryo's spirit before the Runes could be fully mastered.
 - **Regalia & Appearance:** Horned sovereign clad in flayed black iron armor that bleeds cold smoke; wears the **Crown of Iron and Blood** (forged from crushed planetary cores) and wields the **Obsidian Scepter** to crush souls with gravitational malice.
-- **Conflict:** Orchestrated the slaughter of Ryo's family in the Final Loop. Challenged by the Sigils in Book 5 in the Obsidian Pit.
+- **Conflict:** Challenged by the Seven Sigils in Book 5 within the Obsidian Pit.
 
 ### C. The Unbounded (Third Ancient — Opposite of Void)
 - **Domain:** The dissolution of thresholds, emptiness, unpartitioned infinity, borderless collapse.

@@ -62,6 +62,10 @@
 | **56. Metaphysical Contamination Prevention** | Planetary power systems are strictly separated by cosmic boundaries because mixing incompatible frameworks causes systemic friction that rips seams and lets the abyss devour both worlds. | **Hobbs, Sigils:** Known. | Lore |
 | **57. The Fate of Vareth (Fossil World)** | Okehuang's nameless physical realm did not dissolve; it drifts as a petrified fossil world in twilight, awaiting the defeat of Darkness so the White Rune can thaw and restore its valleys. | **Okehuang, Brian:** Known. | Lore, Post-Book 5 |
 | **58. Fluid Continuation vs. Tectonic Force** | Brian slays Valok the Bone-Carver by allowing his fluid Continuation blade to flow like water around the edges of Valok's tectonic bone-cleavers, slipping into kinetic gaps to sever demonic sinews. | **Brian, Sigils:** Book 5 Act V. | Ch. 125 |
+| **59. The Pulled Stitch in Nova's Sky** | An infinitesimal pinhole where Darkness anchored a microscopic sensory gaze 41 years ago; later used by Ithar in Ch. 28 to pry open the seam into Aldergrove. | **Hobbs, Ithar:** Known. | Ch. 9, 28, Lore |
+| **60. Inter-Realm Commerce & Slate Scrip** | Trade between Sigil realms is conducted via barter of raw sovereign elements (red quartz, meteoric iron, slate) and acoustic slate scrip backed by the Concord of the Hearth. | **Lieutenants, Sigils:** Known. | Lore |
+| **61. Brian's Letters to Harrow Street** | Brian maintains connection with Adaeze and Kesi through anonymous handwritten letters and modest cash stipends hand-delivered by Hobbs to Harrow Street without exposing them to Ancients. | **Brian, Hobbs:** Active. | Lore, Post-Ch. 82 |
+| **62. The Undethroned's Deep Origin** | An ancient primordial malignancy born as the direct cosmic recoil to the Destruction Rune, deliberately targeting Ryo's family in the Final Loop to break mortal will at the root. | **Ryo, Hobbs, Sigils:** Known. | Lore, Books 3 & 5 |
 
 ---
 
