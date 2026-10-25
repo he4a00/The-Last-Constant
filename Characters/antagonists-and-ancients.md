@@ -87,8 +87,11 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
   - **Mockery of the Bond:** Forces involuntary sympathetic cords upon attackers, causing any kinetic strike directed at the Amalgam's central core to reflect back into the bodies of bonded allies. Focus of **Book 9 (*The Sworn Ring*)**.
 
 ### G. The Unmoved (Seventh Ancient — Opposite of Form)
-- **Domain:** Absolute stagnation, cosmic petrifaction, impassive observation.
-- **Appearance:** An **impassive, colossal monolith of petrified white marble draped in rusted chains**. It sits in eternal stillness, radiating a chilling paralysis that freezes matter, cell-division, and atomic vibration—serving as the dark mirror of Hobbs's own detachment. Focus of **Book 10**.
+- **Domain:** Absolute stagnation, cosmic petrifaction, impassive observation, negation of change.
+- **Appearance:** An **impassive, colossal monolith of petrified white marble draped in rusted chains**. It sits in eternal stillness, serving as the chilling, nihilistic **dark mirror of Hobbs's own detachment and restraint**.
+- **Combat Mechanics & Philosophical Horror (Locked Canon Ruling):**
+  - **Stasis of Absolute Zero:** The Unmoved radiates an inescapable ontological aura where all thermodynamic movement, atomic vibration, biological cell-division, and emotional flux physically petrify into immutable white mineral glass.
+  - **The Hatred of Form:** Believes that living change, evolution, and metamorphosis (the principles of Corvo's Form Rune) are a grotesque disease of perpetual rot and decay. Its ultimate goal is to freeze the entire multiverse into an unchanging, silent marble gallery where nothing can ever bleed, change, or die again. Focus of **Book 10 (*The Living Crucible*)**.
 
 ---
 

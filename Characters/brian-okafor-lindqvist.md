@@ -41,6 +41,9 @@
 ## 4. Abilities & Progression State (Book 5)
 
 ### A. The White Rune & World Alignment
+- **The Four-Year Secrecy Lock (Locked Canon Ruling):**
+  - When Hobbs first imparted the White Rune into Brian four years prior to Book One, he placed a cognitive **Secrecy Lock** preventing Brian from consciously remembering or speaking of the encounter.
+  - **The Dual Purpose:** Hobbs designed the lock as a dual shield: (1) to preserve Brian's unburdened, ordinary mortal adolescence on Harrow Street without the crushing existential dread of cosmic destiny, and (2) to completely damp the White Rune's spiritual beacon from the celestial gaze of the **Lord of Darkness** until Brian developed the emotional maturity and physical resilience required to survive full awakening.
 - **Awakened Bearer:** Manifests the True Form of the Bearer (radiant white mantle, crown of light, rapid cellular regeneration).
 - **World Alignment:** Aligns foreign dimensional distortions like iron filings settling toward true north. Dissolved Scribe-Arbiter Vaelen's three Inscribed Milestone Clauses on Kethys without anger (Ch. 85).
 

@@ -15,6 +15,9 @@ Across the continent, two opposing national philosophies dictate how mortals int
 2. **Ostrava (Spiritual Suppression & The Five Bands — Kepel Vasha):**
    - In stark contrast, the nation of **Ostrava** treats Jokins as an unstable, dangerous spiritual corruption—an unnatural fever inflicted upon mortal souls on Seeding Night.
    - Under the ancient dogma of the *Kepel Vasha*, abilities are strictly throttled, bound, and suppressed through the **Five-Band system**. Practitioners wear literal or spiritual inhibitor bands, believing that uninhibited Jokin expression leads to madness and physical decay.
+   - **Military Parity Doctrine (Anti-Jokin Martial Arts — Locked Canon Ruling):**
+     - Despite suppressing their raw output, Ostrava maintains fierce military parity with Aurence through the **Kepel Vasha Anti-Jokin Doctrine**.
+     - Ostravan Binders and vanguard soldiers wield forged **null-resonance silver alloy weapons** and practice close-quarters pressure-point martial arts designed specifically to redirect and detonate an attacker's unthrottled energetic output directly back into the opponent's internal meridians, effectively turning high-tier Aurencian Jokins into self-inflicted execution strikes.
    - **Mira Kessler's Defiance:** As an Ostravan Free-Band air controller studying at Calderis, Mira broke away from her homeland's restrictive orthodoxy, seeking the freedom of Aurencian academic expression while maintaining Ostravan precision and discipline.
 
 ### C. Academic & Youth Culture at Calderis University
