@@ -1,0 +1,262 @@
+Chapter 11 The Department of One
+
+Applied Elemental Theory met three times a week in a lecture hall that had clearly been
+
+designed by someone who valued acoustics over comfort, and Professor Adeyemi ran it the way
+
+she ran most things, which was briskly, with a fondness for cold-calling that every student
+
+learned to fear by the end of week one.
+
+"Ferro." She didn't look up from the diagram she was redrawing on the board. "If a
+
+Derivative and a Controller are both asked to move the same volume of water the same distance,
+
+who uses less effort, and why?"
+
+Dax, three seats down from me, had the specific expression of a man who had been reading
+
+the assigned chapter but not closely enough to have an actual opinion ready. "The Controller?"
+
+"Why?"
+
+"Because... they're better at it?"
+
+"That's a tautology, not an answer, but you're gesturing at something true. Try again with the
+
+actual mechanism."
+
+Brian, beside him, leaned over without raising his hand and murmured something. Dax's
+
+face cleared instantly. "The Controller's not fighting the water's own tendencies — they're
+
+working with the existing behavior instead of overriding it, so less of the output gets spent
+
+correcting the medium and more of it goes toward the actual task."
+
+Adeyemi turned from the board, genuinely surprised, the particular pleased surprise of a
+
+teacher who has just watched a student clear a bar she hadn't expected him to reach unassisted.
+
+"That's exactly right. Did you read ahead?"
+
+"Sort of," Dax said, which was a generous description of having been fed the answer by the
+
+person next to him four seconds earlier.
+
+I could have answered the original question faster than either of them, and more completely,
+
+and in terms that would have made Adeyemi's entire semester curriculum redundant, because I
+
+had watched water yield to both kinds of hands more times across more worlds than this lecture
+
+hall's entire recorded founding history could account for. I raised my hand instead when she
+
+asked a considerably easier follow-up, about categorizing a specific textbook example, and gave
+
+an answer that was correct, unremarkable, and precisely three shades less insightful than the one
+
+I could have given, because that was the entire design of the exercise I'd been running for four
+
+years, and I had gotten good enough at it that even I sometimes forgot, for whole minutes at a
+
+stretch, that it was an exercise at all.
+
+Brian didn't say much during lecture. He rarely did — not from a lack of understanding, I'd
+
+noticed, but from the specific quiet of someone more interested in why a thing worked than in
+
+being seen understanding it, which was, I suspected, part of what made him good at the stories
+
+nobody else had read yet.
+
+❧
+
+We were halfway across the quad afterward when Shanli caught up with us at a pace that
+
+meant something had happened.
+
+"Have you seen the notice boards," she said, not quite a question.
+
+"Which ones?"
+
+"Any of them. All of them." She held up her phone, a photograph of a printed sheet, official
+
+letterhead, dense administrative language dressed up to look less brutal than it was. Academic
+
+Efficiency Review — Proposed Consolidations, Spring Term. A list followed. Most of it was the
+
+kind of thing nobody would ever notice losing — a defunct minor in decorative Jokin
+
+applications, a seminar on pre-Registry classification history that hadn't run in six years.
+
+Near the bottom: Rune Studies (Independent Program) — recommended for closure pending
+
+faculty reassignment.
+
+"They're cutting Rune Studies," Shanli said, in the tone of someone reporting a small death.
+
+"The entire department. It's a review, technically, not a decision yet, but I've read enough
+
+university budget language to know what a review with only one recommended outcome
+
+actually means."
+
+"Wait, that's a real department?" Dax said. "I thought that was just, like, a shelf somebody
+
+forgot to clear out."
+
+"It's one professor," Shanli said. "Farrow. He's been running it alone for eleven years, since
+
+the last other faculty member in it retired and nobody replaced her. He teaches maybe six
+
+students a term, total, across two courses, and the university's kept the program open this entire
+
+time because Elara Voss's original founding endowment specifically protects it — some clause
+
+about the university being obligated to keep studying whatever the First Night left unexplained,
+
+even if nobody's using it yet." She started walking, fast, in the direction of the humanities
+
+building, clearly expecting us to follow. "They're trying to argue the endowment clause doesn't
+
+cover 'indefinite non-productive inquiry,' whatever that means. I want to hear him explain it
+
+before anyone I don't trust gets to explain it for him."
+
+❧
+
+Professor Farrow's office turned out to be the entire second floor of a building nobody else
+
+seemed to use, shelves buckling gently under the weight of texts in at least four languages I
+
+didn't recognize as belonging to any currently spoken tongue on Nova, and Farrow himself
+
+turned out to be smaller and older than I'd pictured, with the specific rumpled intensity of a man
+
+who had spent eleven years being professionally ignored and had decided, somewhere around
+
+year three, to simply stop minding.
+
+"Ah," he said, when Shanli knocked on his open door. "The one who actually does the
+
+reading. And company." He looked at the four of us with mild, genuine curiosity, the particular
+
+attention of someone unused to visitors and pleasantly unsettled by the novelty of it. "Come to
+
+see the condemned department before the hearing?"
+
+"We came to help, if there's anything to help with," Shanli said.
+
+"There's a public forum. Thursday. Budget committee, half the Dean's office, and whichever
+
+students bother to show up and say something, because apparently that still counts for something
+
+in this particular process." He waved a hand at the shelves, encompassing the whole impossible
+
+room. "I've spent eleven years arguing that not knowing something yet isn't the same as it not
+
+mattering. Seven Runes, as far as anyone credible has ever theorized — not that anyone's ever
+
+confirmed a bearer on this world, mind you, just echoes, patterns, a few consistent details across
+
+a dozen unrelated mythologies that shouldn't logically agree with each other if they were all
+
+invented independently." He looked, for a moment, directly at nothing in particular, the specific
+
+stare of a man revisiting an old private theory. "I think whatever they are, they're not myths. I
+
+think they're just extremely good at staying rumors. But try putting that in a funding
+
+justification."
+
+Beside me, Brian had gone very still, in the specific way of someone listening to a stranger
+
+accidentally describe something they weren't supposed to know they were part of. I kept my own
+
+face arranged into polite academic interest, and did not look at him, and did not look at Farrow
+
+either, and thought, with the particular vertigo I was getting increasingly familiar with this
+
+semester, that this small stubborn man had spent eleven years being almost entirely correct about
+
+something enormous, for reasons he would never get to know were entirely sound.
+
+"What happens if the review goes through?" Dax asked.
+
+"I get reassigned to general elemental theory, probably. The books get archived, which is a
+
+polite word for 'boxed in a basement.' And in a decade or two, when it stops being useful to
+
+remember that this campus once thought the subject was worth a whole department, nobody
+
+will." Farrow said it without much self-pity, the flat delivery of a man who had made peace with
+
+the shape of the loss well before any of us had walked in. "Universities are good at forgetting
+
+things gracefully. It's one of their more efficient skills."
+
+"We'll come Thursday," Shanli said. "All of us."
+
+"You don't need to make a fuss on my account."
+
+"We're not making a fuss." Shanli's voice had the particular steel in it that I'd learned, over
+
+several months, meant the conversation was now functionally over regardless of what anyone
+
+else said next. "We're two of your six current students, technically, since Dax and I are both
+
+auditing your intro seminar as of this sentence, and interested parties are allowed to speak at
+
+these things. I checked."
+
+Dax opened his mouth, looked at Shanli's face, and closed it again, apparently deciding that
+
+finding out he was now enrolled in a class via ambush was a conversation for later.
+
+Farrow looked between the four of us for a long moment, something in his tired, rumpled
+
+face shifting into an expression I recognized because I'd worn a version of it myself more times
+
+than I could count — the specific, cautious hope of someone who has spent a long time
+
+expecting to be forgotten, encountering, for the first time in a while, the possibility that he might
+
+not be.
+
+"Well," he said, finally. "I suppose I'd better make sure Thursday's lecture notes are worth
+
+defending, then."
+
+❧
+
+Walking back across campus, Dax fell into step beside me, uncharacteristically thoughtful.
+
+"You really didn't know that department existed?" he asked. "Four years here and you never
+
+once mentioned it."
+
+"I knew it existed," I said, which was true in a way he had no reasonable way of measuring.
+
+"You didn't seem surprised in there. About any of it."
+
+"I don't surprise easily," I said, which was also true, and also nowhere near the whole of it,
+
+and Dax let it go the way Dax let most things go — not because he'd stopped noticing, I was
+
+beginning to suspect, but because noticing and pushing had never been quite the same instinct
+
+for him.
+
+Behind us, a small stubborn man was rereading eleven years of underused lecture notes with
+
+something that might, by Thursday, have grown back into hope, and I walked the rest of the way
+
+to my next class thinking about how strange it was to watch a department built to study
+
+something impossibly rare fight for its life two buildings away from the only confirmed example
+
+of what it was looking for — and how much longer, exactly, I expected to be able to keep
+
+standing that close to the truth without anyone else in the room finally noticing the shape of it.
+
