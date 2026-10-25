@@ -40,15 +40,25 @@ flowchart LR
 
 ---
 
+### Stage 7: The Original Spirit Weapon & The Crucible of Form (Book 5: Chapters 103–132)
+- **Status:** **ACTIVE BOOK 5 PROGRESSION**.
+- **The Limitation of 'Reng':** Up to Chapter 102, Brian's blades of light were shaped from the borrowed memory of King Okehuang's sword, `Reng`. While sufficient against fragments and Apostles, Okehuang warns Brian that borrowed memory cannot stand against true Ancients or among awakened Sigil peers.
+- **The Crucible:** Brian trains under **Cassian** (Void / overcoming void and hesitation), **Corvo** (Form / fluidity and intent shaping matter), and **Ryo** (Destruction / temporal compression and killing intent).
+- **The Manifestation:** In Chapter 111–112, Brian enters the Primordial Crucible and discards all imitation of weapons. He manifests his **original Spirit Weapon**—a construct of pure **Continuation and Flow** born from the tranquil depths of his Peaceful Loop soul.
+
+---
+
 ## 2. Progression of Other Key Cast Members
 
 ### A. Hobbs (The Absolute)
 - **No Vertical Power Growth Needed:** Hobbs is already at the absolute pinnacle of the cosmology from Chapter 1.
-- **Narrative Progression (Unveiling):** Hobbs's "progression" is **revelatory rather than mechanical**—moving from total concealment (Ch. 1–63) $\rightarrow$ revealing his true identity and `Niang` to **Brian** during the Ithar climax $\rightarrow$ eventually reuniting with **Ryo** and the **Five Off-World Sigils** while navigating the delicate truth of **Shanli** and **Dax's** soul-echoes.
+- **Form of the Absolute:** In Chapter 103, Hobbs discards his mortal student clothes and appears in his true form among the Sigils: the eternal black-and-gold mantle, unmasked face, and left eye with obsidian iris and vertical crimson pupil.
 
-### B. Vit and Dawn (The Guardians)
-- **Arc:** From grief-hardened, ideologically fractured survivors of a dead world (Ch. 18–63) $\rightarrow$ tragically corrupted puppets under Ithar's black spears $\rightarrow$ freed and healed by Brian and Hobbs $\rightarrow$ accepting Brian as the legitimate heir of the White Rune and serving as his veteran cosmic mentors/protectors on Nova.
+### B. Dax Ferro (The Bond-Anchor Evolution)
+- **Progression in Book 5:** Dax evolves from a Tier 2 static brawler to a vital battlefield defender. Under **Amyas Kell's** mentorship, Dax learns to channel the **Bond-Anchor**, weaving indestructible copper-gold life-tethers that link his allies' life-forces and disperse lethal shockwaves across their collective resilience (Ch. 115, 126).
 
-### C. Shanli Okoro-Venn & Dax Ferro (The Soul-Echoes)
-- **Rule Lock:** Neither Shanli nor Dax awakens a Rune in Book One, as **Ilyria Sorne** (Fate) and **Amyas Kell** (Bond) actively hold those Runes on Kethys and Vael.
-- **Progression:** Shanli's progression lies in uncovering the truth connecting *The White King's War*, Nova's history, and Hobbs; Dax's progression lies in standing his ground with mortal courage alongside cosmic titans to protect his friends.
+### C. Shanli Okoro-Venn (The Causal Chronicler)
+- **Progression in Book 5:** Studying under **Ilyria Sorne** and **Selwyn Vask**, Shanli uses her analytical mind and Ilyria's silver bookmark to read causal fracture corridors, decipher demonic invasion routes, and chronicle the true history of the coming war (Ch. 116).
+
+### D. Vit, Dawn, & Astoth (The Three Guardians)
+- **Progression in Book 5:** Re-entering the living cosmos in Chapter 113. Astoth is healed and purified of Ithar's corruption, overcoming his survivor's guilt to become a tactical rear-guard barrier caster, while Vit and Dawn fight side-by-side as Brian's sworn vanguard.

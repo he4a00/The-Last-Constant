@@ -44,3 +44,38 @@
 | **Day 4 (Late Afternoon): Ithar Crosses the Seam & The Drone Erasure** | Deep in the western timberline, **Ithar** (in Astoth's body, pointed hat and staff) steps through a spatial seam onto Nova, tipped off by the Lord of Darkness (Ch. 28). Above the limestone ridge, four **Bureau of Measures** aircraft approach; **Dawn** effortlessly erases the **three unmanned drones** while sparing the fourth manned medical craft (Ch. 30). | Ch. 28–30 |
 | **Day 4 (Dusk into Night on the Ridge): Reading *The White King's War*** | To halt the bloodshed and show the Guardians that Okehuang's story is known on this world, **Shanli** reads aloud all 23 chapters of ***The White King's War*** from her notebook on the limestone ridge, recounting Okehuang's rise, Vit, Dawn, Elara's sacrifice, and the war against Darkness. | Ch. 31–53 |
 | **Day 4 (Deep Night / Pre-Dawn on the Ridge): The Untold Final Battle** | As Shanli finishes reading the written manuscript, the group sits in heavy silence on the ridge while a new, suffocating dark threat (**Ithar**) is sensed on the western horizon (Ch. 54–55). The narrative then reveals the **untold final chapters of Okehuang's world** (known to Hobbs and the White Rune): Okehuang's final clash with Ithar/Astoth using `Reng` and the sealing of Vit and Dawn into the crystal (Ch. 56–63). | Ch. 54–63 |
+
+---
+
+## Phase 5: Book 3 — *Awakening* (Chapters 64–82 — Night into Pre-Dawn on the Ridge)
+
+| Sequence | Events | Chapters |
+| :--- | :--- | :--- |
+| **Ithar's Descent & The Corrupted Guardians** | **Ithar** descends the shadow stair onto the ridge in Astoth's body, reveals Astoth's face to Vit and Dawn, and impales both Guardians with **black spears of corruption**, enslaving them to attack Brian. Hobbs shields the mortal students invisibly while Brian is beaten to the brink of death. | Ch. 64–67 |
+| **The White Rune World & The Awakening** | Brian awakens inside the **White Rune World** before the masked **Absolute (Hobbs)** and **Okehuang ("White")**. The Absolute bestows the sphere of pure white light, revealing Brian's soul is *"the purest soul that will ever exist"*; Brian awakens on the ridge, uses **World Alignment** and **Blood-Memory Resonance** to purge the black spears from Vit and Dawn, and manifests the **True Form of the White Rune's Bearer**. | Ch. 68–74 |
+| **The Ocean Metaphor & Ithar's Dark Domain** | Brian clashes with Ithar; Ithar severs Brian's right hand at the wrist; freed Vit and Dawn raise a joint Spirit Cloak (`Lok`) to shield Brian from thousands of black arrows; Ithar pulls his **Dark World** into reality as White screams for Brian to surrender his body. | Ch. 75–77 |
+| **Time Stop, `Niang`, and Divine Judgment** | Hobbs stops time across Nova, walks forward with a bell ringing at each step, materializes his dark mask before Brian, summons **`Niang`** (the Sword of Destruction), and erases Ithar from Astoth's body (`"I have decided. Disappear"`), before commanding the watching **Lord of Darkness** to leave Nova's sky. | Ch. 78–79 |
+| **Truth of Power & Ilyria's Intervention** | Hobbs removes his mask, explains Jokins vs. Runes to Brian, heals Brian's hand, and allows Okehuang to draw Vit, Dawn, and Astoth's purified body into the White Rune World. **Ilyria Sorne (Fate Rune)** walks into stopped time, takes **Shanli** and **Dax** to Kethys, and challenges Brian to reach them. Hobbs repairs Nova, leaves Adaeze/Kesi and Farrow proud, and tears open space with `Niang` to take Brian across the cosmos. | Ch. 80–82 |
+
+---
+
+## Phase 6: Book 4 — *The Chronicle of Kethys* (Chapters 83–102)
+
+| Sequence | Events | Chapters |
+| :--- | :--- | :--- |
+| **Arrival on Kethys & The Milestone Test** | Hobbs opens an unpermitted gate to Kethys; **Scribe-Arbiter Vaelen** tests Brian with three Milestone Clauses; Brian uses his clear-water soul to satisfy the conditions bloodlessly and shows Ilyria's handwriting in Shanli's notebook. In the Grand Scriptorium, Shanli and Dax meet **Sena**, **Archivist Lyra**, and **Ilyria Sorne**. | Ch. 83–85 |
+| **Ryo's First Lesson & Ilyria's House Rules** | Hobbs opens an unpermitted gate for **Ryo (Destruction Rune)**; Ryo teaches Brian **Presence**, **Aura**, and **Spirit Weapon time-slowing**; when Ryo cracks three Milestones with Killing Intent, an enraged **Ilyria** intervenes; Ryo blames Hobbs; Ilyria challenges Brian to survive the crisis in **Veris** without Hobbs. | Ch. 86–88 |
+| **Secret Meeting in the First Archive & Mirror of Vael** | Hobbs teleports to the First Archive where Shanli, Dax, and Sena hide on the balcony; Ilyria pities Hobbs, names Shanli as Hobbs's apology, and reveals she cannot see Brian's threads; Hobbs reveals the **Peaceful Loop** and leaves Shanli's Calderis pen. Later, **Amyas Kell** speaks to Dax through the Vael mirror-link and gives him the **Bond-Anchor**. | Ch. 89–91 |
+| **The Veris Side-Story: The Second Teacup** | In Veris, Vaelen reveals his erased brother (**Ren**) from The Human's uninking ten years ago; the town is trapped in a 3-minute loop with the Tomorrow Clause stolen by **Caelum (Apostle of the Blank Page)**; Brian uses white light to pin the **Blank Ones** to their heels, reads Caelum's distortion, shatters the Pale Quill of Unwriting, and restores the Tomorrow Clause with Vaelen. | Ch. 92–93 |
+| **The Siege of the Scriptorium & The Closed Door** | Caelum tears the sky above the Grand Scriptorium for **The Human**; **Ilyria** unleashes the Fate Rune to rewrite the sky; Brian crushes the Blank Vanguard; Vaelen seals Caelum; Brian climbs the three-hundred-step stair, faces the Threshold and Mercy Clauses, and walks through the closed doors of the First Archive on his own feet. | Ch. 94–100 |
+| **Reunion & Departure to the Door-World** | Inside the Archive, Shanli reveals she deduced Hobbs wrote *The White King's War* and the primordial tablets; Dax gets Sena's oat-cake parcel; Shanli gets Ilyria's silver bookmark; Ilyria opens the permitted Convergence Gate, taking Hobbs, Brian, Shanli, and Dax into the **Convergence Door-World** where all Seven Sigils stand assembled. | Ch. 101–102 |
+
+---
+
+## Phase 7: Book 5 — *The Convergence & The Undethroned* (Chapters 103+)
+
+| Sequence | Events | Chapters |
+| :--- | :--- | :--- |
+| **The Convergence Gathering & The Absolute's Form** | Hobbs sheds his mortal student clothes and takes his true form as **The Absolute** in his black-and-gold mantle (unmasked); Amyas bear-hugs Dax; Cassian marvels at Brian's clear-water soul; the godlike Sigils sit cross-legged to share Sena's oat-cakes and tease Hobbs about his Calderis history exam. | Ch. 103 |
+| **The Prisms of the Unspun** | **Selwyn Vask (Mind Rune)** projects his diamond prism on Amyas (showing thousands of scorched loops) and on Brian (revealing completely unspun, smooth clear water); the Sigils are moved by the reality of the **Peaceful Loop**; **Corvo Ashwake (Form Rune)** spars with Brian, marveling at how Brian flows around basalt, quicksilver, and glass without resistance. | Ch. 104 |
+| **Why the Sky Needs Shadows & The Demonic Threat** | Dax asks why Hobbs doesn't just erase the Ancients; Ilyria and Hobbs explain the **Cosmic Balance Law** (erasing counterweights shatters symmetry, dissolving all mortal worlds; Sigils are precision scalpels); Shanli asks why Calderis, and Hobbs confesses four quiet years kept him sane; **Ryo** announces **The Undethroned (The Demon King)** has mobilized his vanguard in **The Obsidian Pit**. | Ch. 105 |
