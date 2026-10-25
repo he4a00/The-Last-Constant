@@ -26,6 +26,10 @@
 - **Flawless Combat Synergy:** In combat, their four years of collegiate bickering transforms into instinctive battlefield perfection:
   - While Shanli visualizes the **glowing silver causal corridors** to predict where demonic swarms will breach, Dax immediately anchors the **copper-gold Bond-Anchor tethers** to disperse concussive shockwaves across their allies.
 
+- **Dynamic with Vit & Dawn (Initial Skepticism to Warrior Brotherhood — Locked Canon Ruling):**
+  - When the Three Guardians first deploy alongside Dax during the **Iron Bastion** rescue mission (Ch. 113–115), Vit initially views Dax with gruff skepticism—seeing only an undisciplined, loud-mouthed college brawler from Nova.
+  - However, during the demonic collapse in the slag mines, Dax deliberately anchors Valok's tectonic shockwaves directly into his own sternum, cracking his own ribs to shield pinned mortal miners and allow Vit to land his counter-strike. Witnessing Dax's raw, self-sacrificing grit earns Vit's and Dawn's unyielding respect, forging an unbreakable bond of warrior brotherhood between the Guardians and Dax.
+
 ---
 
 ## 4. Abilities & Power Evolution (The Bond-Anchor)

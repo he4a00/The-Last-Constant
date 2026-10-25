@@ -27,7 +27,8 @@
   1. **Apostles of the Shroud (The Lord of Darkness):** Infiltrators carrying black corruption spears to extinguish planetary light.
   2. **The Slagged Brood / Iron Apostles (The Undethroned):** Demonic forge-masters and tyrants who construct subjugation engines.
   3. **The Boundary Breakers (The Unbounded):** Anarchic spatial cultists who tear open inter-dimensional thresholds and collapse borders.
-  4. **Apostles of the Blank Page (The Human):** Defiers of fate (e.g., **Caelum** in Book 4) who steal causal decrees like the Tomorrow Clause.
+  4. **Apostles of the Blank Page (The Human):** Defiers of fate (e.g., **Caelum** in Book 4).
+     - **Defiance of Predetermined Tragedy (Locked Canon Ruling):** Mortals who follow The Human do not act out of mindless evil; they rebel fiercely against Ilyria's Fate Rune because they refuse to accept that poverty, hereditary disease, catastrophic crop failure, or the early death of a child were 'necessary causal scripts' ordained for cosmic balance. They steal causal decrees (like the Tomorrow Clause) to rip out pre-written tragedies and grant mortals unscripted, chaotic self-determination.
   5. **The Chittering Choir (The Undivided):** Hive-infiltrators who hijack collective mental networks and erase individual ego.
   6. **The Weeping Splicers (The Amalgam):** Grotesque biological shapers who corrupt empathic covenants into fused biomass thralls.
   7. **The Stone Sentinels (The Unmoved):** Fanatical advocates of eternal stasis who freeze living ecosystems into petrified silence.

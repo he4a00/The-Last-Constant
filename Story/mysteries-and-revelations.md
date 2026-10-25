@@ -54,6 +54,10 @@
 | **48. Meridian Eastern District Spatial Friction** | Caused by dual resonance: Ithar's seam breach was amplified because the Eastern District sits directly above the tectonic anchor where Hobbs planted the White Rune 41 years ago. | **Wren Castellan:** Deduced. | Ch. 6, 15, Lore |
 | **49. Sigils' Elder Sibling Devotion to Brian** | Cassian, Amyas, and Ilyria revere Brian's peaceful clear-water soul as living proof that their eternal suffering was not in vain, treating him with tender protective devotion. | **Sigils, Brian:** Ch. 104+. | Ch. 104–106 |
 | **50. Apostle Orders' Infiltration Method** | Apostles infiltrate mortal realms disguised as benevolent mutual-aid guilds, medical clinics, and monastic sanctuaries, swaying the vulnerable before corrupting leylines. | **Ancients, Sigils:** Known. | Lore, Books 4–10 |
+| **51. Seven Doors Passage Security Rules** | The doors of light remain impenetrable walls of radiance unless keyed by their Sigil; mortals need a Sigil's guiding presence or an attuned Rune-token, or spatial shear fractures their bodies. | **Sigils, Hobbs:** Known. | Lore |
+| **52. Philosophy of the Blank Page (Caelum)** | Mortals follow The Human not out of malice, but in defiance of predetermined tragedy—refusing to accept that poverty, disease, or infant death were 'necessary scripts' for cosmic balance. | **Caelum, Ilyria, Brian:** Book 4. | Ch. 83–88 |
+| **53. Vit & Dawn's Respect for Dax** | Initial skepticism of Dax as a loud college brawler turns to deep warrior brotherhood after Dax deliberately anchors Valok's tectonic shockwaves to protect miners in the Iron Bastion. | **Vit, Dawn, Dax:** Ch. 115. | Ch. 113–115 |
+| **54. Absolute Finality of Dispersed Souls** | The White Rune regenerates catastrophic cellular trauma and severed limbs, but CANNOT resurrect the truly dead once the soul separates and crosses the cosmic seam; Continuation preserves life, it does not reverse soul departure. | **Okehuang, Brian, Sigils:** Known. | Lore, All Books |
 
 ---
 
