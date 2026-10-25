@@ -1,8 +1,8 @@
-# Current Story State (End of Chapter 86 / Start of Chapter 87)
+# Current Story State (End of Chapter 87 / Start of Chapter 88)
 
 > [!IMPORTANT]
 > **Baseline for All Future Writing:**
-> This document records the **exact confirmed narrative state at the end of Chapter 86**, which serves as the immediate starting point for **Chapter 87**.
+> This document records the **exact confirmed narrative state at the end of Chapter 87**, which serves as the immediate starting point for **Chapter 88**.
 
 ---
 
