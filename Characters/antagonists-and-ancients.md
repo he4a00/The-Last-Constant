@@ -43,7 +43,6 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 > - **The Story is NOT Just Endless War:** The conflict between the Sigils, the Ancients, and Hobbs is **a novel first, an action story second**.
 > - **Sentient Counterweights:** The Seven Ancients are not mindless monsters or simple videogame bosses to be slain sequentially. They are ancient, sentient, highly articulate cosmic entities who understand their role in the Cosmic Balance.
 > - **Diplomacy, Contact, and Treaties:** Across the grand **15+ book horizon**, there will be significant periods of **direct contact, parleys, philosophical debate, and boundary negotiations** between individual Ancients and Sigils—and even between Ancients and **Hobbs**.
-> - Some Ancients hold profound cosmic grievances, strange philosophical codes, or existential exhaustion, leading to complex geopolitical and metaphysical maneuvering rather than continuous warfare.
 
 ---
 
@@ -51,6 +50,9 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 
 ### A. The Lord of Darkness (First Ancient — Opposite of White Rune)
 - **Domain:** Total entropy, the heat death of stars, decay of memory, and cessation.
+- **The Cosmic Weariness of Continuation (Locked Philosophical Worldview):**
+  - When the Lord of Darkness communicates with Hobbs and Brian, he does not speak in mindless malice. He views himself as the **compassionate, necessary sleep of an exhausted universe**.
+  - **The Grievance Against Hobbs:** He argues that Hobbs's insistence on infinite reincarnation loops, continuous mortal struggles, and the White Rune's law of Continuation is a selfish, cruel refusal to let suffering souls finally rest in peaceful, eternal silence: *"You wake them only to watch them weep again, Hobbs. You force a dying universe to keep walking on broken legs because you cannot bear to sit in the dark alone."*
 - **Presence:** A vast, silent twilight that bleeds warmth from living souls. Watched Nova for four decades through a torn spatial seam.
 
 ### B. The Undethroned (The Demon King / Second Ancient — Opposite of Destruction)
@@ -60,16 +62,16 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 
 ### C. The Unbounded (Third Ancient — Opposite of Void)
 - **Domain:** The dissolution of thresholds, emptiness, unpartitioned infinity.
-- **Appearance:** An **eyeless spatial vortex** that looks like a tear in the sky where geometry collapses inward. It does not occupy space; space ceases to function around it, causing distances to invert and thresholds to collapse.
+- **Appearance:** An **eyeless spatial vortex** that looks like a tear in the sky where geometry collapses inward. It does not occupy space; space ceases to function around it, causing distances to invert and thresholds to collapse. Focus of **Book 7**.
 
 ### D. The Human (The Unscripted / Fourth Ancient — Opposite of Fate)
 - **Domain:** Mortal anomaly, defiance of prophecy, chaotic free will.
 - **Appearance:** A **ragged wanderer woven from broken timelines**—a threadbare traveler in a heavy coat patched from the unspun threads of shattered worlds.
-- **Mechanics:** Carries no weapons and radiates no divine aura, but his mere presence causes causal scripts, prophecies, and predetermined `IF/THEN` verdicts to shatter into unpredictable mortal choices.
+- **Mechanics & Parley:** Carries no weapons and radiates no divine aura, but his mere presence causes causal scripts, prophecies, and predetermined `IF/THEN` verdicts to shatter into unpredictable mortal choices. Initiates the first major philosophical parley with Hobbs and Ilyria in **Book 6**.
 
 ### E. The Undivided (Fifth Ancient — Opposite of Mind)
 - **Domain:** Assimilation, erasure of ego, the hive mind.
-- **Appearance:** An **iridescent, chittering hive-sovereign** adorned with crystalline compound eyes that reflect millions of unblinking thoughts. Speaks in a harmonic polyphony of swallowed civilizations, seeking to quiet the agony of individuality by absorbing all minds into one silence.
+- **Appearance:** An **iridescent, chittering hive-sovereign** adorned with crystalline compound eyes that reflect millions of unblinking thoughts. Speaks in a harmonic polyphony of swallowed civilizations, seeking to quiet the agony of individuality by absorbing all minds into one silence. Focus of **Book 8**.
 
 ### F. The Amalgam (Sixth Ancient — Opposite of Bond)
 - **Domain:** Grotesque fusion, forced cohesion, dissolution of identity.

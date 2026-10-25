@@ -15,13 +15,18 @@
 > **Locked Author Mandate on Multi-Volume Scope:**
 > - **Novel First, Action Second:** The series is built on deep character relationships, world texture, cosmic diplomacy, and emotional consequence. Action exists to punctuate and test character growth, never as mindless combat filler.
 > - **Sentient Counterweights & Diplomacy:** The Seven Ancients are not simple dungeon bosses to be hunted sequentially. Across the **15+ book roadmap**, there will be periods of **direct contact, parleys, philosophical debate, and boundary negotiations** between individual Ancients and Sigils—and between Ancients and **Hobbs**.
-> - **Multi-Arc Structure:**
+> - **Master Volume Roadmap:**
 >   - **Book 1 (Ch. 1–30):** *The Last Constant* (Present-Day Nova — Calderis University, The Proving, and Arrival on the Ridge).
 >   - **Book 2 (Ch. 31–63):** *The White King's War* (The Flashback Chronicle of Okehuang, the Three Guardians, and Elara).
 >   - **Book 3 (Ch. 64–82):** *Awakening* (Ithar's Arrival, Vit & Dawn's Corruption, Brian's White Rune Trial, Hobbs's `Niang` Intervention, and Ilyria taking Shanli & Dax).
 >   - **Book 4 (Ch. 83–102):** *The Chronicle of Kethys* (Brian and Hobbs on Kethys, Scribe-Arbiter Vaelen's Clauses, Ryo's Mentorship, the Grand Scriptorium, and Walking Through the Closed Door).
->   - **Book 5 (Ch. 103–132):** *The Convergence & The Undethroned* (The Convergence Summit, The Primordial Crucible, Brian's Shifting Spirit Weapon, Dax's Bond-Anchor, Shanli's Causal Navigation, and the Campaign in The Obsidian Pit).
->   - **Books 6+ (The Multi-Volume Horizon — 15+ Books):** Expanding outward into the domains of the remaining Ancients (The Unbounded, The Human, The Undivided, The Amalgam, The Unmoved), ancient planar treaties, the return to Nova's post-war civic aftermath, and the ultimate reconciliation of mortal life with cosmic eternity.
+>   - **Book 5 (Ch. 103–132):** *The Convergence & The Undethroned* (The Convergence Summit, The Primordial Crucible, Brian's Shifting Spirit Weapon, Dax's Bond-Anchor, Shanli's Causal Navigation, and the Campaign in The Obsidian Pit against the Three Iron Tyrants).
+>   - **Book 6:** *The Unscripted Thread* (The Human's wanderings across broken timelines, the philosophy of mortal free will vs the Sigil system, and the first major diplomatic parley between The Human, Ilyria, and Hobbs).
+>   - **Book 7:** *The Silent Threshold* (Umbergate, Cassian Thorne, Warden Kaelen, and the creeping spatial consumption of The Unbounded).
+>   - **Book 8:** *The Sea of Echoes* (Ilmere, Selwyn Vask, Archon Linnea, and the defense of individual thought/memory against the hive-mind of The Undivided).
+>   - **Book 9:** *The Sworn Ring* (Vael, Amyas Kell, First Oath-Bearer Theron, and the grotesque biomass inversion of The Amalgam).
+>   - **Book 10:** *The Living Crucible* (Thessary, Corvo Ashwake, and the petrified stagnation of The Unmoved).
+>   - **Books 11–15+:** *The Final Boundary & Beyond* (The direct confrontation and philosophical parley with The Lord of Darkness, the return to Nova's post-war civic aftermath with Wren Castellan, and the ultimate cosmic reconciliation).
 
 ---
 
@@ -33,7 +38,10 @@ flowchart TD
     B2 --> B3["Book 3: Awakening & Seam Breach (Ch. 64–82)"]
     B3 --> B4["Book 4: The Chronicle of Kethys (Ch. 83–102)"]
     B4 --> B5["Book 5: The Convergence & The Undethroned (Ch. 103–132)"]
-    B5 --> B6["Books 6–15+: The Cosmic Horizon & Ancient Treaties"]
+    B5 --> B6["Book 6: The Unscripted Thread (The Human)"]
+    B6 --> B7["Book 7: The Silent Threshold (The Unbounded)"]
+    B7 --> B8["Book 8: The Sea of Echoes (The Undivided)"]
+    B8 --> B9["Books 9–15+: Vael, Thessary, Darkness, & Nova Aftermath"]
 ```
 
 ### Key Takeaway on Pacing

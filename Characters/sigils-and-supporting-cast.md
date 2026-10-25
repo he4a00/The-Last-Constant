@@ -19,72 +19,70 @@ When not in combat, the Six Sigils naturally gravitate into complementary dynami
 
 ## 2. Visceral Combat Manifestations of the Six Sigils
 
-> [!IMPORTANT]
-> **Locked Author Mandate on Rune Combat:**
-> A Sigil's authority is never just an abstract dictionary definition (e.g., "absence" or "threads"). In active combat, each Rune manifests as an overwhelming, visceral, multifaceted physical and metaphysical reality that reshapes the battlefield.
-
 ### A. Ryo — Bearer of the Destruction Rune
 - **Homeworld:** The Red World of Chaos (Cosmic Bastion).
 - **Opposite Ancient:** **The Undethroned** (*Demon King*).
-- **Spirit Weapon:** **Formless Destruction** (Channels raw Destruction energy directly from his Rune).
-- **Visceral Combat Manifestation:**
-  - **Erasure Beams & Temporal Decay:** Ryo unleashes condensed crimson rays that do not merely blow matter apart; they **cancel physical existence at the atomic and conceptual level**, leaving zero ash or debris.
-  - **Time-Dilation Fields:** Compresses local temporal flow around incoming attacks—aging enemy projectiles, spells, or demon limbs centuries in milliseconds until they crumble into dust before reaching his skin.
-  - **Killing Intent Pressure:** Emits physical, concussive killing intent so dense that stone fractures under his boots and lesser demons suffer internal hemorrhaging simply from standing in his shadow.
+- **Spirit Weapon:** **Formless Destruction** (Raw unstable erasure shaped directly from his Rune).
+- **Visceral Combat Manifestation:** Condensed crimson rays that cancel matter at the atomic level; time-dilation fields that age incoming attacks to dust in milliseconds; and concussive killing intent that physically fractures stone.
 
 ### B. Cassian Thorne — Bearer of the Void Rune
 - **Homeworld:** **Umbergate** (World of twilight plateaus and silent boundaries).
 - **Opposite Ancient:** **The Unbounded** (*Nothingness*).
 - **Spirit Weapon:** ***The Hollow Edge*** (An empty twilight sheath of Umbergate slate).
-- **Visceral Combat Manifestation:**
-  - **Vacuum Collapse & Spatial Fissures:** Drawing his empty sheath creates a **zero-pressure spatial vacuum** that swallows heat, sound, and momentum, instantly snuffing out elemental attacks and suffocating enemies in a pocket of absolute silence.
-  - **Coordinate Severance:** Cassian does not cut with a physical blade; he deletes the dimensional coordinates where an enemy's armor or neck resides, bypassing durability entirely.
-  - **Perceptual Erasure & Blindspot Walking:** Steps into the neurological blindspots of entire armies, moving through battlefields like an undrawn blade that existence forgets to acknowledge until after the cut has fallen.
+- **Visceral Combat Manifestation:** Zero-pressure spatial vacuums that swallow heat, sound, and momentum; coordinate severance that deletes the dimensional space an enemy occupies; and stepping into the neurological blindspots of entire armies.
 
 ### C. Ilyria Sorne — Bearer of the Fate Rune
 - **Homeworld:** **Kethys** (World of limestone steppes, Milestone Pillars, and the Grand Scriptorium).
 - **Opposite Ancient:** **The Human** (*The Unscripted*).
 - **Spirit Weapon:** ***The Scribe's Stylus*** (Slender silver-black star-stone stylus).
-- **Visceral Combat Manifestation:**
-  - **Causal Editing & Inscribed Verdicts:** Writes conditions directly onto reality. If an enemy charges, she inscribes an `IF` clause; when triggered, the `THEN` verdict falls with unavoidable physical weight (e.g., snapping an enemy's weapon on a microscopic structural fracture, or forcing their footing to collapse into stone).
-  - **Trajectory Trapping:** Binds silver causal threads across space. Arrows or spells caught in her threads cannot reach their target because their future impact has already been edited out of the chronicle.
-  - **Arm-Crossed Authority:** Often defeats high-tier opponents without uncrossing her arms, altering probability so that the enemy's own kinetic force rebounds catastrophically upon themselves.
+- **Visceral Combat Manifestation:** Writes conditions (`IF`) and verdicts (`THEN`) directly onto reality, snapping weapons on microscopic flaws or collapsing footing; binds causal threads across space so attacks cannot reach their target; and reverses kinetic momentum with crossed arms.
 
 ### D. Selwyn Vask — Bearer of the Mind Rune
 - **Homeworld:** **Ilmere** (World of crystalline plateaus, Sea of Echoes, and cerebral networks).
 - **Opposite Ancient:** **The Undivided** (*Insect Lord*).
 - **Spirit Weapon:** ***The Lexicon*** (A constellation of orbiting razor-edged geometric prisms).
-- **Visceral Combat Manifestation:**
-  - **Billion-Variable Calculation:** Computes billions of combat permutations per second, knowing an opponent's entire 100-stroke sequence before their nervous system has fired the impulse.
-  - **Weaponized Cognitive Overload & Synesthesia:** Fractures an opponent's senses—forcing them to taste their own fear as lethal neurotoxin, hearing optical light as deafening thunder, and inducing split-second neural lag that leaves enemies helpless.
-  - **Refraction Wards:** Concentrates raw mental willpower into razor-sharp geometric prism barriers that reflect concussive kinetic strikes back at attackers with amplified velocity.
+- **Visceral Combat Manifestation:** Computes billions of combat permutations per second; induces weaponized sensory synesthesia (forcing enemies to taste fear as lethal neurotoxin); and concentrates willpower into geometric prism barriers that reflect kinetic strikes.
 
 ### E. Amyas Kell — Bearer of the Bond Rune
 - **Homeworld:** **Vael** (World of red quartz citadels and sworn covenants).
 - **Opposite Ancient:** **The Amalgam** (*Slime*).
 - **Spirit Weapon:** ***The Aegis of Vael*** (Colossal tower shield of magnetic red quartz).
-- **Visceral Combat Manifestation:**
-  - **Harmonic Shockwave Resonance:** When Amyas strikes the stone with *The Aegis*, he unleashes a resonant harmonic frequency that shatters enemy bones while leaving bonded allies unharmed and physically bolstered.
-  - **Unbreakable Covenant Tethers:** Can link entire squads into an impenetrable empathic network where kinetic trauma is split harmlessly across the group, while their collective attack power combines into a single devastating punch.
-  - **Reflective Sympathy:** Inverts an enemy's aggression against themselves; striking Amyas causes proportional internal trauma to the attacker's own organs through the forced resonance of the Bond Rune.
+- **Visceral Combat Manifestation:** Emits harmonic shockwave resonance that shatters enemy bone while strengthening bonded allies; projects unbreakable covenant tethers that disperse damage across squads; and reflects internal sympathetic trauma back upon attackers.
 
 ### F. Corvo Ashwake — Bearer of the Form Rune
 - **Homeworld:** **Thessary** (World of shifting brass rivers and living glass).
 - **Opposite Ancient:** **The Unmoved** (*Observer*).
 - **Spirit Weapon:** ***Proteus*** (Amorphous liquid-metal halberd that shifts continuously).
-- **Visceral Combat Manifestation:**
-  - **Instantaneous Matter & Density Transmutation:** Shifts *Proteus* from feather-light mercury to supermassive neutronium density at the exact millisecond of impact, delivering planetary-crushing force with zero windup.
-  - **Biological Fluidity & Liquefaction:** Evades fatal strikes by instantaneously turning his flesh, blood, or bone into liquid quicksilver, dense obsidian armor, or mist before reforming.
-  - **Environmental Metamorphosis:** Transmutes the battlefield around his enemies—turning the air in their lungs into solid crystal, or turning the ground beneath them into boiling brass.
+- **Visceral Combat Manifestation:** Shifts weapon density from feather-light to supermassive neutronium at the millisecond of impact; liquefies flesh and bone into quicksilver or mist to evade fatal blows; and transmutes battlefield air and bedrock dynamically.
 
 ---
 
-## 3. Supporting Cast on Planet Nova
+## 3. The Circle of Lieutenants (Mortal Retainers of the Sigils — Locked Lore Ruling)
+
+Each Sigil's world is anchored by one trusted mortal lieutenant/confidant who manages regional security and civilian life while their Sigil watches the borders:
+
+1. **Warden Kaelen (Umbergate — Retainer to Cassian Thorne):**
+   - Chief threshold ranger of Umbergate's Silent Marches; tracks inter-dimensional seams and spatial fractures with slate tuning forks.
+2. **First Oath-Bearer Theron (Vael — Retainer to Amyas Kell):**
+   - High commander of the Resonant Citadel; Amyas's covenant brother who leads Vael's mortal garrison in communal defense oaths.
+3. **Archon Linnea (Ilmere — Retainer to Selwyn Vask):**
+   - Lead calculation archivist and custodian of the Sea of Echoes; manages the civilian mental prism network and filters psychic anomalies.
+4. **Scribe-Arbiter Vaelen (Kethys — Retainer to Ilyria Sorne):**
+   - High arbiter of the Pale Steppe milestones; tests travelers' names and purposes with Inscribed Decrees (met Brian and Hobbs in Ch. 85).
+5. **Sena (Kethys — Shanli's Junior Apprentice):**
+   - Twelve-year-old Scriptorium orphan rescued by Ilyria who baked the eight honeyed oat-cakes for the Sigils in Ch. 103.
+   - Bright, eager, and observant; deeply admires Shanli's investigative notebook-keeping, serving as the bridge of youthful mortal innocence and the future apprentice archivist of the Seven Sigils.
+6. **The Three Guardians: Vit, Dawn, and Astoth (White Rune Retainers):**
+   - Retainers of King Okehuang and now sworn protectors and companions of Brian Okafor-Lindqvist.
+
+---
+
+## 4. Supporting Cast on Planet Nova
 
 ### 1. Wren Castellan
 - **Identity & Background:** Brilliant Calderis University student and prodigy within the **Bureau of Measures' research division**.
 - **Role in the Narrative:** An unaligned mortal investigator whose custom-built spatial anomaly sensors in Meridian's Eastern District (Ch. 6, 15) accidentally detected the subtle dimensional seams and atmospheric friction created when **Ithar** crossed into Nova's western forest.
-- **Future Integration:** Positioned as an essential mortal ally and forensic liaison when the story returns to Nova's aftermath.
+- **Ongoing Forensic Probe (Book 5 Background):** Discovered microscopic energy residues in the Aldergrove Preserve limestone that match his Eastern District sensor spikes, deducing that the preserve crisis was an otherworldly dimensional breach.
 
 ### 2. Bureau of Measures Officials & Operators
 - Regional directors, sensor analysts, and drone operators in Meridian who monitored the Aldergrove Preserve crisis after Dawn erased three unmanned drones in Chapter 30.
