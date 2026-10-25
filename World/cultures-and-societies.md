@@ -50,7 +50,8 @@ Each Sigil's personality, philosophy, and Spirit Weapon directly mirror the deep
 - **Attitude Toward Cassian:** Cassian is revered not as an aloof monarch, but as the "Silent Warden." His people know he walks among them unseen, stepping out of empty doorways only when an outer tear threatens the quiet.
 
 ### B. Vael (Amyas Kell — Bond Rune)
-- **The Ethos of Shared Weight:** On Vael, individualism is considered a tragic sickness. A meal eaten alone brings misfortune; a sorrow borne without companions is considered unendurable. Everything from architecture to martial training is built on pairs and communal rings.
+- **The Ethos of Shared Weight & Governance:** On Vael, isolated individualism is considered a tragic sickness. A meal eaten alone brings misfortune; a sorrow borne without companions is considered unendurable. Everything from architecture to martial training is built on pairs and communal rings.
+- **The 'Weight of the Ring' Sacred Governance:** Society possesses no formal hereditary aristocracy. Municipal leaders, elders, and garrison captains undergo the sacred **'Weight of the Ring' ritual**, attuning a magnetic red-quartz ring that sympathetically binds their physical vitality directly to the health, nourishment, and strain of their district. If a village goes hungry or falls ill, the leader physically feels that exhaustion and pain, making bureaucratic corruption ontologically impossible.
 - **The Blood-Covenant Tradition:** Warriors and scholars bond their vitality through reciprocal oaths. When one falls ill or is struck in battle, their covenant partner absorbs half the physical strain.
 - **Attitude Toward Amyas:** Amyas is the boisterous elder brother of the entire world. In Vael's great taverns and stone amphitheaters, mortals casually pull up benches beside him, clasp his forearm, and share flagons of spiced cider while recounting the day's labor.
 
@@ -60,7 +61,8 @@ Each Sigil's personality, philosophy, and Spirit Weapon directly mirror the deep
 - **Attitude Toward Selwyn:** Selwyn is seen as the "Grand Archon of Logic." His people respect his icy detachment, knowing his mind computes millions of causal probabilities per second to ensure their civilization never suffers catastrophic collapse.
 
 ### D. Thessary (Corvo Ashwake — Form Rune)
-- **The Ethos of Constant Flow:** In a world where geography shifts weekly, the people of Thessary have no concept of permanent property or rigid traditions. Their art consists of kinetic sculptures made of living clay, ice, and liquid bronze that transform with the tides.
+- **The Ethos of Constant Flow & Internal Constancy:** In a world where geography, mineral structures, and physical bodies shift weekly, Thessarians value internal psychological constancy far above external physical permanence.
+- **Ephemeral Art & The 'Soul Stone' Anchors:** Architecture and art consist of kinetic sculptures made of living clay, shifting ice, and liquid bronze that transform with planetary tides. To maintain personal sanity and identity amid endless physical transmutation, every Thessarian citizen carries a **'Soul Stone'**—a dense, unyielding pendant of immutable meteoric iron carved with their core vows, true birth name, and sacred memories.
 - **The Metamorphic Guilds:** Artisans and fighters train to adapt their flesh and tools instantaneously. A warrior's spear might become a climbing hook or a shield within the span of a single heartbeat.
 - **Attitude Toward Corvo:** Corvo is hailed as the "Living Crucible." His unpredictable, kinetic energy is celebrated in seasonal festivals where mortals compete to see who can improvise the most ingenious physical adaptation.
 

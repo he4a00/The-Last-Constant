@@ -31,9 +31,10 @@
   - **Earnest & Protective:** Steps between danger and his companions by pure instinct, refusing to abandon anyone to despair.
   - **Compassionate Restraint:** Refuses to view mercy as weakness. Purged Ithar's black corruption from Vit and Dawn rather than executing them (Ch. 74), and purifies defiled spirit phantoms into peaceful silver dust (Ch. 123).
   - **The Clear-Water Soul:** Does not suffer from ambition, pride, or lust for supremacy. His mind reflects reality without distortion, allowing him to perceive and understand foreign Rune mechanics without ego friction.
-- **Private Journal & Secret Writing (Locked Canon Ruling):**
-  - In his quiet hours in his room on Harrow Street, Brian keeps a private cloth-bound journal where he secretly writes **essays and fictional parables about ordinary stonemasons, carpenters, and farmers living peaceful lives without violence**.
-  - **The Subconscious Mirror to Hobbs:** Just as Hobbs secretly authored *The White King's War* out of a profound longing for companionship, Brian writes stories of quiet mortal craftsmanship out of an instinctive, subconscious hunger for the undisturbed tranquility of his soul's origin (*Book Four: An Ordinary Peace*).
+- **Private Journal & Secret Writing — The Micro-History of the Forgotten (Locked Canon Ruling):**
+  - In his quiet hours in his room on Harrow Street, Brian keeps a private cloth-bound journal where he secretly writes **essays and fictional parables about ordinary stonemasons, carpenters, weavers, and farmers living peaceful lives without violence**.
+  - **The Subconscious Mirror & Contrast to Hobbs:** While Hobbs secretly authored *The White King's War* as a sweeping, tragic epic to memorialize fallen kings, lost kingdoms, and mythic sorrow, Brian writes the **micro-history of the forgotten and ordinary**.
+  - **Spiritual Influence on the White Rune:** This craft fundamentally shapes Brian's expression of Continuation. His White Rune does not merely preserve grand monuments or sovereign bloodlines; it carries the unique metaphysical capacity to **sustain and dignify the fragile, uncelebrated details of everyday mortal existence**, anchoring reality in humble human labor rather than cosmic majesty.
 
 ---
 

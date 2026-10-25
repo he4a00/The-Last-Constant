@@ -65,9 +65,11 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 - **Appearance:** An **eyeless spatial vortex** that looks like a tear in the sky where geometry collapses inward. It does not occupy space; space ceases to function around it, causing distances to invert and thresholds to collapse. Focus of **Book 7**.
 
 ### D. The Human (The Unscripted / Fourth Ancient — Opposite of Fate)
-- **Domain:** Mortal anomaly, defiance of prophecy, chaotic free will.
-- **Appearance:** A **ragged wanderer woven from broken timelines**—a threadbare traveler in a heavy coat patched from the unspun threads of shattered worlds.
-- **Mechanics:** Carries no weapons and radiates no divine aura, but his mere presence causes causal scripts, prophecies, and predetermined `IF/THEN` verdicts to shatter into unpredictable mortal choices.
+- **Domain:** Mortal anomaly, defiance of prophecy, chaotic free will, absolute unscripted contingency.
+- **Appearance:** A **ragged wanderer woven from broken timelines**—a threadbare traveler in a heavy coat patched from the unspun threads of shattered worlds, carrying neither weapons nor regalia.
+- **Combat Mechanics & Conceptual Power (Locked Canon Ruling):**
+  - **Pure Unscripted Anomaly:** The Human radiates zero divine aura, magical energy, or monstrous pressure. His absolute conceptual power is the **total negation of destiny, script, and causality**.
+  - Any divine decree, Inscribed Condition (`IF/THEN`), inescapable prophecy, or predetermined strike that approaches him simply unravels into ordinary, mundane human randomness. Weapons slip on microscopic gravel; divine certainty degrades into mortal coin-toss probability. In battle, he cannot be predicted, bound by fate, or foreseen by omniscience, fighting with raw, unvarnished mortal instinct that defies cosmic design.
 - **Vocal Cadence & Attitude Toward Hobbs (Book 6 Parley — Locked Canon Ruling):**
   - **A Weary, Equal Peer:** When The Human speaks with Hobbs, he uses zero divine titles, honorifics, or bowing. He speaks like an old, tired acquaintance sitting across a dying campfire, using a dry, grounded mortal cadence.
   - **Shared Grief of Lost Timelines:** Addresses Hobbs with quiet melancholy rather than fury: *"Neither of us belongs to this sky, Hobbs. We are the only two left who remember the names of the worlds you burned to build this one."*

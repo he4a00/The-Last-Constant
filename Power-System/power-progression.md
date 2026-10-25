@@ -40,6 +40,7 @@ flowchart LR
 ### Stage 6: The Original Spirit Weapon & The Crucible of Continuation (Book 5: Chapters 103–132 — Active)
 - **The Limitation of 'Reng':** Up to Chapter 102, Brian's blades of light were shaped from the borrowed memory of King Okehuang's royal sword, `Reng`. While sufficient against fragments and Apostles, Okehuang warns Brian that borrowed memory cannot stand against true Ancients or among awakened Sigil peers.
 - **The Crucible:** Brian trains under **Cassian** (Void / overcoming empty space), **Corvo** (Form / fluidity and intent shaping matter), and **Ryo** (Destruction / temporal compression and killing intent).
-- **The True Spirit Weapon Design (Locked Author Ruling):**
+- **The True Spirit Weapon Design & Micro-History Anchor (Locked Author Ruling):**
   - **A Shifting Blade of Fluid White Light:** An unadorned weapon that transitions seamlessly between an unbreakable solid edge and fluid liquid radiance, embodying pure **Continuation and Flow** without rigid fixed geometry.
+  - **The Micro-History Texture:** Rooted in Brian's secret hobby of writing parables about ordinary stonemasons and weavers, his Continuation does not seek to impose monumental cosmic dominion; instead, it is anchored in sustaining the fragile, uncelebrated details of life, allowing his blade to flow and protect without rigid pride.
   - Manifested in the **Primordial Crucible** (Ch. 111–112) after Okehuang formally dissolves the phantom of `Reng` and steps onto the physical plane.
