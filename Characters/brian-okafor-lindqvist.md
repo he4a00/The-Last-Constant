@@ -2,44 +2,54 @@
 
 ## 1. Identity & Cosmic Role
 - **Full Name:** Brian Okafor-Lindqvist
-- **Cosmic Identity:** **The Secret Seventh Sigil** — Bearer of the **White Rune** (*The Seventh Star*, formerly **Okehuang**'s).
-- **Deep Soul Origin (*Book Four — An Ordinary Peace*):** The central soul of the single anomalous reincarnation loop where no one died and Hobbs experienced ordinary peace for the first time. That pure, uncorrupted nature is why Hobbs promised Okehuang that the White Rune would wait for *"the purest soul that will ever exist."*
+- **Cosmic Identity:** **The Seventh Sigil** — Bearer of the **White Rune** (*The Seventh Star*, formerly **Okehuang**'s).
+- **Deep Soul Origin (*Book Four — An Ordinary Peace*):**
+  - Originates from the single anomalous reincarnation loop where no tragedy occurred, no one died, and Hobbs experienced ordinary mortal peace for the first time.
+  - This grants Brian a **clear-water soul**—completely devoid of traumatic knots, tragic ink, or internal ego friction. That pure, uncorrupted nature is why Hobbs promised Okehuang that the White Rune would wait for *"the purest soul that will ever exist."*
 - **Age & Status:** ~20-year-old third-year student at Calderis University in Meridian, Aurence.
 
 ---
 
-## 2. Appearance & Personality
-- **Physical Appearance:** Tall, broad-shouldered, warm-featured with steady eyes and calloused hands from training; carries himself with an open, grounded posture that naturally puts people at ease.
+## 2. Family Background & Mortal Heritage (Locked Canon Ruling)
+
+- **Purely Mortal Lineage:** Brian's family carries no secret cosmic bloodlines, hidden godhood, or ancient dynasties. He is the son of ordinary, hardworking mortals on Nova, which serves as the emotional and moral bedrock of his character.
+- **Father (Deceased):**
+  - An ordinary mortal craftsman and municipal engineer in Meridian who passed away peacefully from natural illness when Brian was twelve years old.
+  - Left Brian the legacy of a quiet, patient work ethic, deep respect for building things that endure, and an unshakeable moral humility: *"If a beam cannot hold the weight of a roof without groaning, you do not blame the roof—you plane the wood true."*
+- **Mother (Adaeze Okafor-Lindqvist):**
+  - Resilient, loving mother living in the family home on Harrow Street in Meridian; manages household affairs and works in civic logistics.
+- **Younger Sister (Kesi Okafor-Lindqvist):**
+  - Spirited younger sister studying in Meridian; shared warm meals and laughter with Brian, Hobbs, Shanli, and Dax when they visited.
+- **Hobbs's Memory Cushion (Ch. 82):** Following the Aldergrove crisis, Hobbs gently shielded Adaeze and Kesi with a memory-cushion, leaving them believing Brian, Shanli, and Dax are safely studying abroad on an elite international academic fellowship.
+
+---
+
+## 3. Appearance & Personality
+- **Physical Appearance:** Tall, broad-shouldered, warm-featured with steady brown eyes and calloused hands from training and woodworking; carries himself with an open, grounded posture that naturally disarms hostility.
 - **Personality & Behavioral Patterns:**
-  - **Protective & Earnest:** Instinctively steps between danger and his friends—even when completely outmatched (such as standing before Vit and Dawn in the Aldergrove Preserve).
-  - **Conscientious & Self-Critical:** Takes responsibility for everyone around him; worries constantly that he isn't strong enough to keep Hobbs, Shanli, Dax, Mira, and Corwin safe.
-  - **Compassionate Restraint:** Refuses to view mercy as weakness. Even when Dawn mocks his softness and threatens his life, Brian seeks to understand the tragedy of Okehuang's Guardians rather than hate them.
+  - **Earnest & Protective:** Steps between danger and his companions by pure instinct, refusing to abandon anyone to despair.
+  - **Compassionate Restraint:** Refuses to view mercy as weakness. Purged Ithar's black corruption from Vit and Dawn rather than executing them (Ch. 74), and purifies defiled spirit phantoms into peaceful silver dust (Ch. 123).
+  - **The Clear-Water Soul:** Does not suffer from ambition, pride, or lust for supremacy. His mind reflects reality without distortion, allowing him to perceive and understand foreign Rune mechanics without ego friction.
 
 ---
 
-## 3. Abilities & Progression State (End of Chapter 63)
-- **Current Demonstrated Abilities (Ch. 1–63):**
-  - Registered on Nova as a defensive/physical-reinforcement **Jokin** practitioner who competed admirably in the **Calderis Proving**.
-  - Under extreme stress in the Aldergrove Preserve (Ch. 18–30), a faint, pure white luminescence and structural resilience surfaced from deep within him—recognized immediately by **Vit** and **Dawn** as the signature of their king, **Okehuang**.
-- **Dormant Potential (Awakening in Ch. 64+ / Outline Ch. 5–13):**
-  - Holds the complete **White Rune** (Life, purity, continuation) and houses the living consciousness of **Okehuang ("White")** within his inner **White Rune World**.
-  - When pushed to the brink of death by Ithar and the corrupted Guardians in the upcoming battle, Brian will enter the White Rune World, learn **`Reng`** directly from "White", and return to the ridge wielding radiant flight, corruption-purging light, and Guardian-matching `Reng` shockwaves.
+## 4. Abilities & Progression State (Book 5)
+
+### A. The White Rune & World Alignment
+- **Awakened Bearer:** Manifests the True Form of the Bearer (radiant white mantle, crown of light, rapid cellular regeneration).
+- **World Alignment:** Aligns foreign dimensional distortions like iron filings settling toward true north. Dissolved Scribe-Arbiter Vaelen's three Inscribed Milestone Clauses on Kethys without anger (Ch. 85).
+
+### B. Original Spirit Weapon (Book 5 Act II, Ch. 111–112 — Locked Ruling)
+- Discards Okehuang's borrowed royal sword `Reng` in the Primordial Crucible.
+- Manifests a **shifting blade of fluid white light** embodying pure **Continuation and Flow** without rigid fixed geometry—transitioning seamlessly between an unbreakable solid edge and fluid liquid radiance.
+
+### C. Strict Sigil Parity Lock
+- Brian is a mortal-scaled 1:1 counter to the Lord of Darkness, not an omnipotent deity. He cannot steal or wield foreign Runes.
 
 ---
 
-## 4. Relationships
-- **Hobbs:** Brian's closest confidant alongside Shanli and Dax. Brian views Hobbs as a fiercely loyal, physically fragile/unempowered friend whom Brian must protect—making Hobbs's upcoming time-stop revelation (Outline Ch. 14) a massive paradigm shift for Brian.
-- **Shanli Okoro-Venn & Dax Ferro:** Bound by four years of daily life since the freshman coat-closet incident. Brian is the steady anchor balancing Dax's hot-headedness and Shanli's intense academic focus.
-- **Okehuang ("White"):** Though Brian has only just learned Okehuang's story through Shanli's reading on the ridge (Ch. 31–63), he already feels a profound, aching empathy for the White King's three-hundred-year loneliness.
-- **Vit & Dawn:** Brian respects Vit's grief-stricken honor and refuses to hate Dawn despite Dawn's cold conviction that Brian is too soft to bear Okehuang's light.
-
----
-
-## 5. Knowledge State & Continuity Lock (End of Chapter 63)
-- **What Brian Knows:**
-  - He knows that Vit and Dawn are real warriors from another world who served **Okehuang**, the White King chronicled in Shanli's manuscript.
-  - He knows that the power dormant inside him is the same light Okehuang carried (**the Seventh Star / White Rune**), which arrived on Nova 41 years ago on Seeding Night.
-  - He senses (alongside the others at the end of Ch. 54/63) that something dark and dangerous is approaching the Aldergrove ridge from the west.
-- **What Brian Does NOT Know Yet (Strict Continuity Lock):**
-  - He does **NOT** know that **Hobbs** is the Absolute, nor that Hobbs wrote *The White King's War*.
-  - *(Draft-Bleed Note)*: In Ch. 54 lines 35–38, a premature draft bleed briefly had Brian "remember" Hobbs wearing a mask, holding a sword, and erasing four aircraft in a courtyard (`"I have decided, Disappear"`). **Per locked author canon, that event has NOT happened yet**—Dawn erased the three drones on the ridge in Ch. 30, and Hobbs's reveal to Brian will occur at the climax of the upcoming Ithar battle.
+## 5. Relationships
+- **Hobbs (The Absolute):** Brian's closest friend. Even after witnessing Hobbs stop time and summon `Niang` (Ch. 78–80), Brian refuses to treat Hobbs as an untouchable god; he continues to treat him as the companion who shared hot bread on cold stone walls.
+- **Shanli Okoro-Venn & Dax Ferro:** Bound by four years of campus life. Shanli's analytical inquiry and Dax's fierce loyalty were the twin anchors that awakened Brian's soul.
+- **King Okehuang ("White"):** Revered mentor and elder brother living within his White Rune, who prepares to step onto the physical plane in Ch. 108 to formally pass the mantle.
+- **Vit, Dawn, & Astoth:** Deeply bonded through shared suffering and redemption; Brian fought to save their lives and souls on the ridge.

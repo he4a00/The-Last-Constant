@@ -24,52 +24,66 @@
 
 When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)** at the end of the reincarnation loops, the universe automatically generated **Seven Ancients** as an involuntary cosmic recoil to maintain metaphysical balance:
 
-| Ancient Name | Working / Historical Alias | Opposite Rune & Bearer | Cosmic Domain & Known Role |
+| Ancient Name | Working / Historical Alias | Opposite Rune & Bearer | Cosmic Domain & Core Manifestation |
 | :--- | :--- | :--- | :--- |
 | **1. The Lord of Darkness** | *Entropy / The End* | **White Rune** (**Brian** / formerly **Okehuang**) | Embodies absolute cessation, decay of light, and entropy. Watched Nova for 41 years since Seeding Night (leaving the **"pulled stitch"** in Nova's sky seen by Hobbs in Ch. 9) and sent his fragment **Ithar** to Nova. |
-| **2. The Undethroned** | *Dragon King* / *Demon King* | **Destruction Rune** (**Ryo** / `Niang`) | Embodies tyrannical dominion and indestructible malice. In the final reincarnation loop, his demons slaughtered Ryo's mother and sister, triggering Hobbs's awakening. Currently mobilizing legions in **The Obsidian Pit** (Book 5). |
-| **3. The Unbounded** | *Nothingness* | **Void Rune** (**Cassian Thorne** of Umbergate) | Embodies the erasure of all boundaries, thresholds, and distinctions—consuming space rather than partitioning it. |
-| **4. The Human** | *The Unscripted / Defiance of Fate* | **Fate Rune** (**Ilyria Sorne** of Kethys; echo: **Shanli**) | Embodies chaotic, unreckonable mortal anomaly that tears through causal threads and prophecy. Repelled in Book 4 on Kethys. |
-| **5. The Undivided** | *Insect Lord* | **Mind Rune** (**Selwyn Vask** of Ilmere) | Embodies a devouring hive-instinct that strips away individual thought, memory, and selfhood. |
-| **6. The Amalgam** | *Slime* | **Bond Rune** (**Amyas Kell** of Vael; echo: **Dax**) | Embodies a grotesque inversion of connection—fusing and dissolving beings into a single undifferentiated mass rather than linking distinct souls in trust. |
-| **7. The Unmoved** | *Observer* | **Form Rune** (**Corvo Ashwake** of Thessary) | Embodies absolute stagnation and cold detachment—serving as a chilling **dark mirror of Hobbs's own stillness and restraint**. |
+| **2. The Undethroned** | *Dragon King* / *Demon King* | **Destruction Rune** (**Ryo** / `Niang`) | Embodies tyrannical dominion and indestructible malice. In the final reincarnation loop, his demons slaughtered Ryo's mother and sister, triggering Hobbs's awakening. Mobilizing in **The Obsidian Pit** (Book 5). |
+| **3. The Unbounded** | *Nothingness* | **Void Rune** (**Cassian Thorne** of Umbergate) | Embodies the erasure of all boundaries, thresholds, and distinctions—consuming space rather than partitioning it. An eyeless spatial vortex. |
+| **4. The Human** | *The Unscripted / Defiance of Fate* | **Fate Rune** (**Ilyria Sorne** of Kethys; echo: **Shanli**) | Embodies chaotic, unreckonable mortal anomaly that tears through causal threads and prophecy. A ragged wanderer in a coat patched from broken timelines. |
+| **5. The Undivided** | *Insect Lord* | **Mind Rune** (**Selwyn Vask** of Ilmere) | Embodies a devouring hive-instinct that strips away individual thought, memory, and selfhood. An iridescent chittering hive-sovereign with crystalline compound eyes. |
+| **6. The Amalgam** | *Slime* | **Bond Rune** (**Amyas Kell** of Vael; echo: **Dax**) | Embodies a grotesque inversion of connection—fusing and dissolving beings into a single undifferentiated mass. A weeping biomass fusing absorbed faces. |
+| **7. The Unmoved** | *Observer* | **Form Rune** (**Corvo Ashwake** of Thessary) | Embodies absolute stagnation, petrifaction, and cold detachment—serving as a chilling **dark mirror of Hobbs's own stillness and restraint**. An impassive monolith of petrified white marble draped in chains. |
 
 ---
 
-## 3. Profiles of Core Awakened Ancients
+## 3. The Nature of the Ancients: Diplomacy, Dialogue, and Multi-Book Scope (15+ Books)
 
-### A. The Undethroned (The Demon King / Second Ancient)
-- **Cosmic Domain:** Absolute tyrannical subjugation, unbreakable dominion, and malice. Generated as the dark antithesis to the **Rune of Destruction**.
-- **Visual Design & Regalia (Locked Canon Ruling):**
-  - **Physical Form:** An imposing, horned sovereign clad in flayed black iron armor that bleeds cold smoke from jagged seams.
-  - **The Crown of Iron and Blood:** A jagged circlet forged from the crushed molten cores of dead mortal worlds, burning with dull crimson embers.
-  - **The Obsidian Scepter:** A cracked, volcanic staff topped with a blackened dragon claw that forces all mortal and demonic life to bow beneath crushing gravitational malice.
-- **The Grudge of the Final Loop:** Orchestrator of the demonic slaughter of Ryo's mother and sister. When his colossal avatar descends upon the **Obsidian Pit** in Chapter 128–130, Ryo unleashes the absolute majesty of Destruction to sunder his avatar.
-
-### B. The Human (The Unscripted / Fourth Ancient — Locked Canon Ruling)
-- **Cosmic Domain:** The antithesis to **Ilyria Sorne's Fate Rune**. Embodies absolute anomaly, mortal defiance, and the shattering of predetermined causal law.
-- **Visual Design & Conceptual Form:**
-  - Appears as a **ragged wanderer woven from broken timelines**—a threadbare traveler walking in a heavy coat patched from the unspun, frayed threads of shattered worlds.
-  - Carries no visible divine weapons, wears no crown, and radiates zero celestial aura.
-  - **The Unscripted Presence:** His mere existence causes prophecies, causal scripts, and predetermined conditions (`IF` / `THEN` verdicts) to shatter, fray, and dissolve into pure mortal chaos, making him immune to standard fate-weaving.
+> [!IMPORTANT]
+> **Locked Author Mandate on Narrative Structure:**
+> - **The Story is NOT Just Endless War:** The conflict between the Sigils, the Ancients, and Hobbs is **a novel first, an action story second**.
+> - **Sentient Counterweights:** The Seven Ancients are not mindless monsters or simple videogame bosses to be slain sequentially. They are ancient, sentient, highly articulate cosmic entities who understand their role in the Cosmic Balance.
+> - **Diplomacy, Contact, and Treaties:** Across the grand **15+ book horizon**, there will be significant periods of **direct contact, parleys, philosophical debate, and boundary negotiations** between individual Ancients and Sigils—and even between Ancients and **Hobbs**.
+> - Some Ancients hold profound cosmic grievances, strange philosophical codes, or existential exhaustion, leading to complex geopolitical and metaphysical maneuvering rather than continuous warfare.
 
 ---
 
-## 4. The Three Iron Tyrants (The Undethroned's Vanguard Commanders in Book 5)
+## 4. Detailed Profiles of the Seven Ancients
 
-Operating directly under **The Undethroned (The Demon King)** within **The Obsidian Pit**, the Three Iron Tyrants are grotesque living siege engines:
+### A. The Lord of Darkness (First Ancient — Opposite of White Rune)
+- **Domain:** Total entropy, the heat death of stars, decay of memory, and cessation.
+- **Presence:** A vast, silent twilight that bleeds warmth from living souls. Watched Nova for four decades through a torn spatial seam.
 
-### A. Malakor the Unending
-- **Visual Design:** An undulating, towering colossus of layered regenerative iron-carapace and boiling, clotted demon blood. Lacks distinct internal organs; severed limbs and shattered armor reform within seconds from boiling marrow rivers.
-- **Combat Mechanics:** Master of infinite attrition. Feeds on the kinetic energy of enemy attacks to accelerate flesh-regeneration; cannot be defeated by conventional cutting or bludgeoning.
-- **Narrative Fate:** Erased by **Ryo's** true Destruction authority in Chapter 126.
+### B. The Undethroned (The Demon King / Second Ancient — Opposite of Destruction)
+- **Domain:** Tyrannical subjugation, indestructible malice, iron dominion.
+- **Regalia & Appearance:** Horned sovereign clad in flayed black iron armor that bleeds cold smoke; wears the **Crown of Iron and Blood** (forged from crushed planetary cores) and wields the **Obsidian Scepter** to crush souls with gravitational malice.
+- **Conflict:** Orchestrated the slaughter of Ryo's family in the Final Loop. Challenged by the Sigils in Book 5 in the Obsidian Pit.
 
-### B. Gorgoroth of the Flayed Will
-- **Visual Design:** A towering, faceless, curved-horned wraith cloaked in tattered shrouds woven from the flayed spiritual memories of mortals and heroes slaughtered across the ages.
-- **Combat Mechanics & Psychological Terror:** Commands a potent psionic domain (**The Chamber of Mirrors**). Infiltrates enemy consciousness to extract their deepest buried grief and guilt, projecting physical, sentient apparitions of slaughtered loved ones to paralyze their will.
-- **The Crucible of Ryo:** In Chapters 121–123, Gorgoroth projects horrific, bleeding phantoms of Ryo's murdered mother and sister from the Final Loop, freezing Ryo in agonizing despair until **Brian's** White Rune light purifies the defiled spirits into silver dust, allowing Ryo to annihilate Gorgoroth.
+### C. The Unbounded (Third Ancient — Opposite of Void)
+- **Domain:** The dissolution of thresholds, emptiness, unpartitioned infinity.
+- **Appearance:** An **eyeless spatial vortex** that looks like a tear in the sky where geometry collapses inward. It does not occupy space; space ceases to function around it, causing distances to invert and thresholds to collapse.
 
-### C. Valok the Bone-Carver
-- **Visual Design:** A massive four-armed obsidian juggernaut clad in melted fortress walls, slagged iron plate, and spiked vertebrae. Carries twin colossal siege cleavers forged from the condensed bones of fallen cities.
-- **Combat Mechanics:** Devastating concussive and tectonic force. Every strike fractures planar bedrock and sends shockwaves that crush mortal bone even through armor.
-- **Narrative Fate:** Cleaved in half by **Brian Okafor-Lindqvist** wielding his newly awakened shifting Spirit Weapon of pure Continuation in Chapter 125, while **Dax's** Bond-Anchor disperses Valok's shockwaves across the team.
+### D. The Human (The Unscripted / Fourth Ancient — Opposite of Fate)
+- **Domain:** Mortal anomaly, defiance of prophecy, chaotic free will.
+- **Appearance:** A **ragged wanderer woven from broken timelines**—a threadbare traveler in a heavy coat patched from the unspun threads of shattered worlds.
+- **Mechanics:** Carries no weapons and radiates no divine aura, but his mere presence causes causal scripts, prophecies, and predetermined `IF/THEN` verdicts to shatter into unpredictable mortal choices.
+
+### E. The Undivided (Fifth Ancient — Opposite of Mind)
+- **Domain:** Assimilation, erasure of ego, the hive mind.
+- **Appearance:** An **iridescent, chittering hive-sovereign** adorned with crystalline compound eyes that reflect millions of unblinking thoughts. Speaks in a harmonic polyphony of swallowed civilizations, seeking to quiet the agony of individuality by absorbing all minds into one silence.
+
+### F. The Amalgam (Sixth Ancient — Opposite of Bond)
+- **Domain:** Grotesque fusion, forced cohesion, dissolution of identity.
+- **Appearance:** An **undifferentiated, weeping biomass** of translucent slime, shifting bone, and melted sinew that continuously subsumes and fuses the faces and limbs of absorbed victims into a single collective shriek of corrupted connection.
+
+### G. The Unmoved (Seventh Ancient — Opposite of Form)
+- **Domain:** Absolute stagnation, cosmic petrifaction, impassive observation.
+- **Appearance:** An **impassive, colossal monolith of petrified white marble draped in rusted chains**. It sits in eternal stillness, radiating a chilling paralysis that freezes matter, cell-division, and atomic vibration—serving as the dark mirror of Hobbs's own detachment.
+
+---
+
+## 5. The Three Iron Tyrants (The Undethroned's Vanguard Commanders in Book 5)
+
+Operating directly under **The Undethroned** within **The Obsidian Pit**:
+1. **Malakor the Unending:** Regenerative colossus of iron-carapace and boiling blood marrow; master of infinite attrition.
+2. **Gorgoroth of the Flayed Will:** Faceless, horned psionic wraith cloaked in memory-shrouds; weaponizes buried grief (Ryo's family).
+3. **Valok the Bone-Carver:** Massive four-armed obsidian juggernaut clad in melted fortress walls, wielding twin bone-cleavers of tectonic force.
