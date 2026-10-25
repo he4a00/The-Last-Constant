@@ -6,9 +6,11 @@
 - **Titles:** The White King, Okehuang, `"White"` (as the inner mentor inside Brian's White Rune).
 - **True Nature:** The former mortal bearer and conscious manifestation of the **White Rune** prior to its departure to Nova as the Seventh Star 41 years ago.
 - **Critical Distinction Lock:** **Okehuang is separate from Hobbs (the Absolute).** Hobbs created the Seven Runes, entrusted the White Rune to Okehuang, and spoke to him through the black-and-gold cloak. Okehuang ruled his world for 300 years and now resides within the White Rune.
-- **Relationship with the Six Sigils (Locked Lore Ruling):**
-  - **Deep Veteran Reverence:** When Okehuang manifests physically in the Convergence Door-World in Chapter 108, the Six Sigils (Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo) greet him as an honored elder brother. They deeply revere him for having borne the solitary, crushing burden of holding the line against the Lord of Darkness for centuries without the comfort of the loops.
-  - In Chapter 108, Okehuang formally dissolves the phantom of `Reng`, releasing Brian from the past so the Seventh Sigil can forge his own Spirit Weapon.
+- **Relationship with the Six Sigils:**
+  - **Deep Veteran Reverence:** When Okehuang manifests physically in the Convergence Door-World in Chapter 108, the Six Sigils (Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo) greet him as an honored elder brother who held the line against Darkness for centuries without the loops.
+- **Dissolving 'Reng' & Emotional Dynamic with Brian (Chapter 108 — Locked Canon Ruling):**
+  - When Okehuang steps onto the physical star-stone floor in Chapter 108 to formally dissolve `Reng` and pass the mantle, his heart is filled with **profound, protective pride and peaceful relief**.
+  - Okehuang carries **zero ego, vanity, or envy**. Having watched Brian wield the White Rune with pure compassion and mercy on the Aldergrove ridge, Okehuang feels the deep contentment of an older brother watching a younger sibling step out from his shadow to forge their own true identity.
 
 ### B. Appearance & Personality
 - **Appearance:** Ageless youth/man with snow-white hair, golden-white eyes, and an aura of profound, luminous stillness; wears a simple white tunic or the mantle of the White Rune.
@@ -45,12 +47,7 @@
 ---
 
 ## 5. Fallen Historical Figures of Okehuang's World
-1. **Elara (The Third Guardian):**
-   - Daughter of **Kael** and **Vess**; raised by Okehuang. Master of healing and the flute.
-   - **Sacrifice (Ch. 49):** Gave her life force to purge Darkness poison from the dragon **Rhae**, witnessed spectrally by **Ilyria Sorne**.
+1. **Elara (The Third Guardian):** Daughter of Kael and Vess; raised by Okehuang. Master of healing and the flute. Gave her life force to purge Darkness poison from the dragon Rhae, witnessed spectrally by Ilyria Sorne.
 2. **Kael (Frontline Warrior) & Vess (Craftsman-Scholar):** Elara's parents who died defending the realm against the Darkness.
-3. **Rhae (Ancient Dragon — Locked Lore Ruling):**
-   - A colossal, territorial female sovereign of the high dragon peaks who originally attacked Okehuang to defend her roost.
-   - When Okehuang gently withstood her dragon-fire with `Reng` and healed her scarred wings rather than striking her down, she recognized his boundless life-light and swore eternal friendship.
-   - Fought beside Okehuang's court for three centuries; saved from Darkness poison by Elara's sacrifice before passing away in the world's final twilight.
+3. **Rhae (Ancient Dragon):** A colossal, territorial female sovereign of the high dragon peaks who originally attacked Okehuang to defend her roost, but swore eternal friendship after Okehuang withstood her fire with `Reng` and healed her scarred wings. Fought beside Okehuang for three centuries before passing away in the world's final twilight.
 4. **Corven:** Aging veteran warrior who confirmed meeting another Sigil long ago.
