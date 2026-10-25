@@ -6,6 +6,7 @@ Use this pre-writing and post-writing verification checklist before proposing or
 
 ## 1. Strict Naming & Terminology Locks
 
+- [ ] **No `*text*` or `**text**` Markdown Asterisks in Chapter Prose (STRICT FORMATTING LOCK):** Never use `*text*` (italics) or `**text**` (bold) inside the `.txt` chapter files in `Main Chapters/`. Write all prose, internal thoughts, emphasis, and Kethys Clauses cleanly in normal plain text without asterisks.
 - [ ] **No `"god"` (lowercase):** Did you verify that the word `"god"` never appears in narration or dialogue? Always use **`the Absolute`**.
 - [ ] **Planet Name Lock:** Is the planet strictly called **`Nova`** (never `"Earth"`)? Are all idioms free of Earth-specific geography or history?
 - [ ] **Antagonist Name Lock:** Is the Darkness fragment strictly called **`Ithar`** (never `"Magneto"`)? Is he depicted in the corpse of **Astoth** (pointed hat and staff)?

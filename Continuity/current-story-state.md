@@ -1,8 +1,8 @@
-# Current Story State (End of Chapter 90 / Start of Chapter 91)
+# Current Story State (End of Chapter 91 / Start of Chapter 92)
 
 > [!IMPORTANT]
 > **Baseline for All Future Writing:**
-> This document records the **exact confirmed narrative state at the end of Chapter 90**, which serves as the immediate starting point for **Chapter 91**.
+> This document records the **exact confirmed narrative state at the end of Chapter 91**, which serves as the immediate starting point for **Chapter 92**.
 
 ---
 
@@ -74,7 +74,8 @@
 - [x] **Chapter 89 (*The Hall Without Threads*):** While Brian wakes Vaelen on the steppe, **Hobbs** steps through space into the **First Archive**, where **Shanli**, **Dax**, and **Sena** hide behind the upper balcony scroll-pillars overhearing every word; **Ilyria** sees no fate-threads on Hobbs, confesses *"I don't hate you, Hobbs. I pity you... And yet pity does not make you innocent,"* and names **Shanli's** peaceful life on Nova as Hobbs's apology to her.
 
 - [x] **Chapter 90 (*The One Outside the Loops*):** Continuing the secret meeting in the First Archive as Shanli and Dax listen from the balcony: Ilyria recounts how the Six lived, suffered, and died across the loops without remembering until the day Hobbs gave them the Runes; she reveals that **she cannot see the fate-threads of the Seventh (Brian)** and asks Hobbs who Brian really is (*"Why him, Hobbs? He wasn't even in the loops"*); Hobbs gives the haunting hint of the **Peaceful Loop** (*Book Four: An Ordinary Peace*) and leaves Shanli's blue Calderis ballpoint pen on the balcony railing before stepping back to the steppe—leaving both Shanli and Dax fully aware that Hobbs created the Runes and that they are soul-echoes!
+- [x] **Chapter 91 (*The Mirror of Vael*):** In the First Archive, **Sena** discovers Hobbs stole one of the four honeyed oat-cakes; **Ilyria** opens the twelve-foot obsidian mirror-link to **Vael** (*The Sunken Loom*), where **Amyas Kell (Bearer of the Bond Rune)** meets **Dax** face-to-face, reassures Dax that his life on Nova is his own, and secretly slips a warm copper-gold **Bond-Anchor** through the glass into Dax's fist; back on the Pale Steppe, Hobbs tosses the stolen First Archive oat-cake to **Brian** as they walk with **Vaelen** toward the silent walls of **Veris**.
 
-### Events That Have NOT Happened Yet (Must Wait for Chapter 91+ / Book 4: *The Chronicle of Kethys*)
-- [ ] **Chapter 91 (*The Second Teacup* — Veris Side-Story Part 1):** Back on the eastern steppe, Hobbs rejoins **Brian** and **Scribe-Arbiter Vaelen** as they enter the silent scriptorium-town of **Veris**. At Vaelen's home, Brian notices Vaelen setting **two teacups** on the table despite living alone, learning how **The Human** erased Vaelen's younger brother ten years ago—before they reach the town square and confront **Caelum (the Apostle of the Blank Page)** and the stolen **Tomorrow Clause**.
-- [ ] **Remaining Book 4 Roadmap ([Book-04-Kethys-Plan.md](../Plans/Book-04-Kethys-Plan.md), Chapters 91–104):** The **Veris ("Town of Yesterday")** side-story with Vaelen's second teacup and **Caelum** & the **Blank Ones**; **Amyas Kell's** Vael mirror-link with Dax; the battle at the Scriptorium gates and Ilyria's full Fate Rune sky-rewrite; and Brian walking through Ilyria's closed door on his own feet.
+### Events That Have NOT Happened Yet (Must Wait for Chapter 92+ / Book 4: *The Chronicle of Kethys*)
+- [ ] **Chapter 92 (*The Second Teacup* — Veris Side-Story Part 1):** Back on the eastern steppe, Hobbs, **Brian**, and **Scribe-Arbiter Vaelen** enter the silent scriptorium-town of **Veris**. At Vaelen's home, Brian notices Vaelen setting **two teacups** on the table despite living alone, learning how **The Human** erased Vaelen's younger brother ten years ago—before they reach the town square and confront **Caelum (the Apostle of the Blank Page)** and the stolen **Tomorrow Clause**.
+- [ ] **Remaining Book 4 Roadmap ([Book-04-Kethys-Plan.md](../Plans/Book-04-Kethys-Plan.md), Chapters 92–104):** The **Veris ("Town of Yesterday")** side-story with Vaelen's second teacup and **Caelum** & the **Blank Ones**; the battle at the Scriptorium gates and Ilyria's full Fate Rune sky-rewrite; and Brian walking through Ilyria's closed door on his own feet.
