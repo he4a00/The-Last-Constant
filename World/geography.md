@@ -13,8 +13,9 @@
 A major river-bisected city in Aurence and the primary urban setting of Book One.
 
 1. **Calderis University Campus:**
-   - **The North & South Quadrangles:** Stone-and-glass academic buildings connected by gravel paths, ginkgo trees, and low stone walls where Hobbs, Brian, Shanli, and Dax eat lunch.
+   - **The North & South Quadrangles:** Stone-and-glass academic buildings connected by gravel paths, golden ginkgo trees, and low stone walls where Hobbs, Brian, Shanli, and Dax eat lunch.
    - **The University Library (Third Floor):** A quiet, high-ceilinged archive containing dusty carrels and the forgotten wooden box where Hobbs anonymously deposited chapters of *The White King's War* on cream paper for four years.
+     - **The Farewell Artifact (Locked Canon Ruling):** Following his departure from Nova, Hobbs left a final quiet mark in the wooden box: a **single blank sheet of unwatermarked cream paper with a golden ginkgo leaf from the Calderis quadrangle pressed into its center**, marking a silent, affectionate farewell to his four years of collegiate sanctuary.
    - **The Student Union:** Site of the infamous coat closet where Hobbs, Brian, Shanli, and Dax first became friends four years ago, as well as the campus café where they gather.
    - **The Proving Grounds (Arena Complex):** A tiered stadium and warded combat amphitheater on campus where the **Calderis Proving** tournament is held, complete with barrier arrays, medical bays, observation boxes for Bureau of Measures officials, and underground staging corridors.
    - **Dormitories & Harrow Street:** Modest shared apartments and the third-floor boarding house on Harrow Street where Hobbs lived among mortals.

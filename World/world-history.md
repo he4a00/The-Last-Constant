@@ -1,13 +1,14 @@
 # World History: Cosmic Epochs to Present-Day Nova
 
-## 1. Epoch I: The Endless Loops & Awakening of the Absolute (*Book Three — The Last Loop*)
+## 1. Epoch I: The Endless Loops & Awakening of the Absolute
 
 1. **The Reincarnation Cycles:**
    - Across thousands of lifetimes and worlds, **Hobbs** was born alongside six mortal childhood companions: **Ryo** (his closest friend), and the souls who would later become **Cassian Thorne**, **Ilyria Sorne**, **Selwyn Vask**, **Amyas Kell**, and **Corvo Ashwake**.
    - In every single loop, tragedy struck. Despite every strategy, sacrifice, and desperate struggle, Hobbs watched his six friends die before he himself perished, only for the cycle to reset.
-2. **The Anomalous Peace (*Book Four — An Ordinary Peace*):**
-   - Once—and only once—an anomalous loop occurred with a completely different cast of souls where **no one died**, no cosmic catastrophe broke them, and Hobbs experienced genuine, ordinary peace for the first time.
-   - At the center of that anomalous loop was the pure soul who would later be reborn on Nova as **Brian Okafor-Lindqvist** (the **clear-water soul**). Because Brian belonged to that single peaceful loop rather than the recurring tragedy of the six, Hobbs holds a uniquely protective, quiet reverence for him.
+2. **The Anomalous Peaceful Loop (Foundational Lore Backstory — Locked Canon Ruling):**
+   - Once—and only once—an anomalous loop occurred with a completely different cast of souls where **no one died**, no cosmic catastrophe broke them, and Hobbs experienced genuine, ordinary mortal peace for the first time.
+   - **The Pastoral River-Valley Setting:** A serene, unadorned world of limestone bridges, terraced orchards, and sunlit woodshops. Hobbs and Brian's original soul were mortal craftsman companions who built low stone walls, planed oak beams, and shared bread by evening fires, completely untouched by cosmic wars.
+   - **The Origin of the Clear-Water Soul:** Because Brian's soul was forged in this single world where nothing ever went wrong, his soul has no tragic knots or dark ink. Hobbs holds an eternal, quiet reverence for Brian as the living proof of mortal peace.
 3. **The Final Loop & Ryo's Tragedy:**
    - In the final cycle, **The Undethroned (The Demon King)** sent demonic butchers against Ryo's family. While Ryo fought desperately on the outer walls, demonic butchers slipped through the perimeter into his home.
    - **Hobbs's Hesitation on the Broken Hill:** Hobbs deliberately withheld his omnipotence out of a tragic, desperate prayer that mortals could stand on their own feet and triumph without breaking the universe with divine resets. Hobbs arrived too late, finding Ryo weeping in the cooling blood of his slaughtered mother and little sister.
@@ -19,7 +20,7 @@
 
 ---
 
-## 2. Epoch II: The Reign of the White King (*Book Two — The White King* / Ch. 31–63 Flashback)
+## 2. Epoch II: The Reign of the White King (Book Two / Ch. 31–63 Flashback)
 
 1. **The White Rune's Awakening as Okehuang:**
    - On a brutal, nameless primordial world, the **White Rune** manifested as a sentient white-haired youth with golden-white eyes who could neither hunger, tire, nor age.
@@ -61,7 +62,7 @@
 2. **The Aldergrove Standoff & Awakening (Ch. 18–82):**
    - Vit and Dawn awaken from the crystal; Ithar breaches the seam in Astoth's body; Dawn erases three Bureau drones; Shanli reads *The White King's War*; Ithar corrupts Vit and Dawn; Brian awakened by Hobbs in the White Rune World and purges the corruption.
    - Hobbs stops time, summons `Niang`, and erases Ithar. Ilyria Sorne takes Shanli and Dax to Kethys. Hobbs repairs the ridge and takes Brian across the starry threshold.
-3. **The Chronicle of Kethys (Ch. 83–102):**
+3. **The Chronicle of Kethys (Ch. 83–102 — Book Four):**
    - Brian dissolves Vaelen's Clauses with his clear-water soul; Ryo mentors Brian in intent; Shanli studies causal mapping; Brian walks through Ilyria's closed door on his own feet.
-4. **The Convergence Summit & The Obsidian Mobilization (Ch. 103–105+):**
+4. **The Convergence Summit & The Obsidian Mobilization (Ch. 103–105+ — Book Five):**
    - The Seven Sigils reunite in the Convergence Door-World, share Sena's oat-cakes, and verify Brian's Peaceful Loop soul. Ryo announces that The Undethroned has mobilized in the Obsidian Pit, setting up the campaign in Book 5 and the wider 15+ book horizon.

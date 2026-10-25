@@ -15,19 +15,27 @@
   7. **Form Rune:** **Corvo Ashwake** of Thessary.
 - **Current Status (Book 5):** Reunited in the Convergence Door-World; verified Brian's Peaceful Loop clear-water soul; mobilizing a preemptive campaign against The Undethroned in the Obsidian Pit.
 
-### B. The Seven Ancients
+### B. The Seven Ancients & The Specialized Apostle Orders (Locked Canon Ruling)
 - **Origin:** Generated as an involuntary cosmic recoil when the Seven Runes were separated from Hobbs.
-- **The Soul-Splitting Dilution Mechanic (Locked Canon Ruling):**
+- **The Soul-Splitting Dilution Mechanic:**
   - An Ancient can only carve off **three to four true 'Fragments'** or empower a handful of 'Apostles' at any given time.
-  - Each fragment carved off temporarily **dilutes and reduces the Ancient's core metaphysical density** until the fragment is reabsorbed or permanently erased (explaining why the Lord of Darkness sent Ithar rather than crossing himself, and how Ithar's erasure weakened Darkness's peripheral reach).
-- **Diplomacy & Parley (15+ Book Horizon):** The Ancients are sentient, articulate entities. Significant periods of philosophical debate, treaty negotiations, and parleys occur alongside military containment.
+  - Each fragment carved off temporarily **dilutes and reduces the Ancient's core metaphysical density** until the fragment is reabsorbed or permanently erased.
+- **The Specialized Apostle Orders:** Across mortal realms, Ancients cultivate rare, insidious Apostle orders:
+  1. **Apostles of the Shroud (The Lord of Darkness):** Infiltrators carrying black corruption spears to extinguish planetary light.
+  2. **The Slagged Brood / Iron Apostles (The Undethroned):** Demonic forge-masters and tyrants who construct subjugation engines.
+  3. **The Boundary Breakers (The Unbounded):** Anarchic spatial cultists who tear open inter-dimensional thresholds and collapse borders.
+  4. **Apostles of the Blank Page (The Human):** Defiers of fate (e.g., **Caelum** in Book 4) who steal causal decrees like the Tomorrow Clause.
+  5. **The Chittering Choir (The Undivided):** Hive-infiltrators who hijack collective mental networks and erase individual ego.
+  6. **The Weeping Splicers (The Amalgam):** Grotesque biological shapers who corrupt empathic covenants into fused biomass thralls.
+  7. **The Stone Sentinels (The Unmoved):** Fanatical advocates of eternal stasis who freeze living ecosystems into petrified silence.
 
 ### C. The Circle of Lieutenants (Mortal Retainers of the Sigils)
 Each Sigil's world is anchored by a trusted mortal second-in-command:
-- **Warden Kaelen (Umbergate — Retainer to Cassian):** Chief threshold ranger of the Silent Marches.
-- **First Oath-Bearer Theron (Vael — Retainer to Amyas):** Commander of the Resonant Citadel.
+- **Warden Kaelen (Umbergate — Retainer to Cassian):** Chief threshold ranger of the Silent Marches; communicates via slate tuning-fork acoustic resonance and eloquent silence.
+- **First Oath-Bearer Theron (Vael — Retainer to Amyas):** Commander of the Resonant Citadel and covenant brother.
 - **Archon Linnea (Ilmere — Retainer to Selwyn):** Lead calculation archivist of the Sea of Echoes.
-- **Scribe-Arbiter Vaelen & Sena (Kethys — Retainers to Ilyria):** High milestone arbiter and twelve-year-old junior apprentice archivist to Shanli.
+- **Scribe-Arbiter Vaelen (Kethys — Retainer to Ilyria):** High milestone arbiter of the Pale Steppe.
+- **Sena (Kethys — Shanli's Junior Apprentice):** Twelve-year-old Scriptorium orphan rescued by Ilyria who baked the oat-cakes in Ch. 103; bright, eager apprentice archivist to Shanli.
 - **The Three Guardians: Vit, Dawn, and Astoth (White Rune Retainers):** Sworn protectors and vanguard of the White Rune.
 
 ---
@@ -44,7 +52,7 @@ Each Sigil's world is anchored by a trusted mortal second-in-command:
 
 ## 3. Institutions on Planet Nova (Nation of Aurence)
 
-### A. The Bureau of Measures & Internal Schism (Locked Canon Ruling)
+### A. The Bureau of Measures & Internal Schism
 Meridian's governmental agency responsible for registering Jokin tiers, monitoring spatial anomalies, and enforcing public safety.
 - **The Internal Rift:** The Bureau is secretly fracturing into two hostile ideological factions:
   1. **The Rift Weaponizers (Led by Director Vance):** A clandestine faction within executive leadership seeking to harness and weaponize the residual inter-dimensional rift energy detected at the Aldergrove Preserve to industrialize Aurence beyond ordinary Jokin limits.
