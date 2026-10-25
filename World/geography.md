@@ -44,10 +44,12 @@ A vast, restricted woodland and limestone highland reserve located north-northwe
 
 ## 2. Cosmic Realms and Homeworlds of the Seven Sigils
 
-### A. The Convergence Door-World (Neutral Cosmic Nexus)
+### A. The Convergence Door-World (Neutral Cosmic Nexus & Origin Sanctuary)
+- **Cosmological Origin (Locked Canon Ruling):** The Convergence Door-World is not a sterile artificial dimension; it is the **sacred, preserved remnant of the original mortal village** where Hobbs and his six childhood companions lived before the reincarnation loops ever began. Following Hobbs's awakening as the Absolute, he retrieved this geographic heart from the ashes of the first shattered world, purified it of all devastation, and suspended it in perpetual, tranquil starlight as their eternal home.
 - **Architecture:** A monumental hall constructed of seamless obsidian star-stone that floats outside mortal time.
-- **The Seven Monoliths:** Seven towering stone plinths arranged in a ring, each aligned with a massive stone door bearing the glowing glyph of one of the Seven Runes.
+- **The Seven Monoliths & Doors:** Seven towering stone plinths arranged in a ring, each aligned with a massive stone door of solid light bearing the glowing glyph of one of the Seven Runes, linking directly to each Sigil's realm.
 - **The Primordial Crucible:** At the sunken center of the hall lies the ancient crucible where raw cosmic currents swirl—the sacred site where Sigils refine their sovereign Spirit Weapons.
+- **The Outer Cloisters & White Wing:** Quiet perimeter galleries where mortal lieutenants gather, alongside the reconstructed White Wing sanctum where Vit, Dawn, and Astoth train and rest.
 
 ### B. Umbergate (Homeworld of Cassian Thorne — Void Rune)
 - **Topography & Atmosphere:** A perpetual twilight world devoid of harsh sunlight or deep blackness. The landscape is composed of tiered slate plateaus, mist-filled chasms, and silent architectural colonnades built over bottomless spatial thresholds.

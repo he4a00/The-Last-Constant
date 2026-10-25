@@ -79,8 +79,12 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 - **Appearance:** An **iridescent, chittering hive-sovereign** adorned with crystalline compound eyes that reflect millions of unblinking thoughts. Speaks in a harmonic polyphony of swallowed civilizations, seeking to quiet the agony of individuality by absorbing all minds into one silence. Focus of **Book 8**.
 
 ### F. The Amalgam (Sixth Ancient — Opposite of Bond)
-- **Domain:** Grotesque fusion, forced cohesion, dissolution of identity.
-- **Appearance:** An **undifferentiated, weeping biomass** of translucent slime, shifting bone, and melted sinew that continuously subsumes and fuses the faces and limbs of absorbed victims into a single collective shriek of corrupted connection. Focus of **Book 9**.
+- **Domain:** Grotesque fusion, forced cohesion, dissolution of identity, perversion of covenants.
+- **Appearance:** An **undifferentiated, weeping biomass** of translucent slime, shifting bone, and melted sinew that continuously subsumes and fuses the faces and limbs of absorbed victims into a single collective shriek of corrupted connection.
+- **Combat Mechanics & Psychological Horror (Locked Canon Ruling):**
+  - **Emotional Mimicry & Forced Assimilation:** The Amalgam weaponizes mortal love, empathy, and grief. It projects acoustic and optical phantoms of fallen comrades, whispering with the exact voices, cadences, and memories of swallowed loved ones to lure soldiers and rescuers into reaching out.
+  - **Dissolution of the Self:** Upon physical or energetic contact, its caustic spiritual slime rapidly breaks down individual cellular and nervous boundaries, physically and psychically dissolving the victim's nervous system into its shifting, collective biomass—forcing them to share in the eternal, agonized chorus.
+  - **Mockery of the Bond:** Forces involuntary sympathetic cords upon attackers, causing any kinetic strike directed at the Amalgam's central core to reflect back into the bodies of bonded allies. Focus of **Book 9 (*The Sworn Ring*)**.
 
 ### G. The Unmoved (Seventh Ancient — Opposite of Form)
 - **Domain:** Absolute stagnation, cosmic petrifaction, impassive observation.

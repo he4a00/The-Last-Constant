@@ -29,7 +29,7 @@
   6. **The Weeping Splicers (The Amalgam):** Grotesque biological shapers who corrupt empathic covenants into fused biomass thralls.
   7. **The Stone Sentinels (The Unmoved):** Fanatical advocates of eternal stasis who freeze living ecosystems into petrified silence.
 
-### C. The Circle of Lieutenants (Mortal Retainers of the Sigils)
+### C. The Circle of Lieutenants & The Concord of the Hearth (Locked Canon Ruling)
 Each Sigil's world is anchored by a trusted mortal second-in-command:
 - **Warden Kaelen (Umbergate — Retainer to Cassian):** Chief threshold ranger of the Silent Marches; communicates via slate tuning-fork acoustic resonance and eloquent silence.
 - **First Oath-Bearer Theron (Vael — Retainer to Amyas):** Commander of the Resonant Citadel and covenant brother.
@@ -37,6 +37,9 @@ Each Sigil's world is anchored by a trusted mortal second-in-command:
 - **Scribe-Arbiter Vaelen (Kethys — Retainer to Ilyria):** High milestone arbiter of the Pale Steppe.
 - **Sena (Kethys — Shanli's Junior Apprentice):** Twelve-year-old Scriptorium orphan rescued by Ilyria who baked the oat-cakes in Ch. 103; bright, eager apprentice archivist to Shanli.
 - **The Three Guardians: Vit, Dawn, and Astoth (White Rune Retainers):** Sworn protectors and vanguard of the White Rune.
+- **The Concord of the Hearth (Mortal Governance Nexus):**
+  - Rather than isolating themselves within their home realms, the mortal lieutenants maintain an informal diplomatic council called **The Concord of the Hearth**.
+  - Convening periodically in the quiet outer cloisters of the Convergence Door-World, they share grain supplies, coordinate Void-dredge refugee corridors, and manage inter-realm trade and early-warning seam patrols—quietly resolving mortal crises without burdening their cosmic Sigils with mundane administrative friction.
 
 ---
 

@@ -33,12 +33,13 @@
 ### A. Nova Combat Jokin (Original Tier 2 Blue Static)
 - Originally possessed a crackling blue kinetic/static brawler Jokin suited for close-quarters arena spars in the Calderis Proving.
 
-### B. The Bond-Anchor Evolution (Book 5 Locked Mechanics)
-Under the mentorship of **Amyas Kell**, Dax's blue static evolves into the cosmic resonance of the **Bond-Anchor**:
+### B. The Bond-Anchor Evolution & Resonant Magnetic Conduction (Book 5 Locked Mechanics)
+Under the mentorship of **Amyas Kell** and aided by the **magnetic red-quartz thumb ring** gifted to him in Chapter 106, Dax's blue static evolves into **Resonant Magnetic Conduction**:
+- **Superconducting Kinetic Conduit:** His original Tier 2 static spark ceases to be a blunt electrical shock; it transforms into an ultra-conductive biological and spiritual grid. It allows him to channel, ground, and distribute massive kinetic shockwaves, concussive trauma, and even allied life-force smoothly across battle lines without incinerating his own nervous system.
 - **Visual Design:** Glowing copper-gold braided light arcs that link at the sternum of his allies.
 - **Combat Mechanics:**
   - **Kinetic Dispersion:** When an ally within the tether network is struck, the concussive and kinetic shockwave is distributed evenly across the entire linked group, preventing any single fighter from suffering a fatal, crushing blow.
-  - **The Central Grounding Rod:** Dax acts as the central anchor and conduit. Through sheer grit, physical conditioning, and his Bond resonance, Dax channels excess shockwaves safely into the ground beneath his boots.
+  - **The Central Grounding Rod:** Dax acts as the central anchor and conduit. Through sheer grit, physical conditioning, and his Bond resonance, Dax channels excess shockwaves safely into the bedrock beneath his boots.
   - **Demonstrated Feats:** Protects Vit, Dawn, Astoth, and mortal miners during the demonic ambush on the **Iron Bastion** (Ch. 115), and absorbs Valok the Bone-Carver's tectonic cleaves in the **Obsidian Pit** (Ch. 125).
 
 ---

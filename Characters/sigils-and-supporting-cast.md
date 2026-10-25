@@ -76,6 +76,9 @@ Each Sigil's world is anchored by one trusted mortal lieutenant/confidant who ma
    - Bright, eager, and observant; deeply admires Shanli's investigative notebook-keeping, serving as the bridge of youthful mortal innocence and the future apprentice archivist of the Seven Sigils.
 6. **The Three Guardians: Vit, Dawn, and Astoth (White Rune Retainers):**
    - Retainers of King Okehuang and now sworn protectors and companions of Brian Okafor-Lindqvist.
+7. **The Concord of the Hearth (Mortal Lieutenants' Council):**
+   - An informal diplomatic concord formed by Theron, Kaelen, Linnea, Vaelen, Vit, and Dawn.
+   - Meets periodically in the outer cloisters of the Convergence Door-World to govern mundane logistics, relief shipments, and Seam Current refugee vessels without distracting the Sigils.
 
 ---
 
