@@ -24,6 +24,14 @@
 - **True Purpose:** The dark mask is not a disguise of vanity or theatrics. It is a **metaphysical damper** that suppresses 99% of Hobbs's overwhelming omnipotence. Without this seal, Hobbs's unvarnished existential gravity and raw presence would unintentionally disintegrate mortal fabrics and shatter the minds of nearby beings.
 - **The Single Exposed Eye:** The left side of the mask exposes a single eye with a **black iris and vertical red pupil**. This eye embodies the unblinking truth of the **Final Loop** and the foundational power of the **Destruction Rune** that anchors his primordial blade, **`Niang`**. When Hobbs looks upon a target through this eye and speaks judgment (`"I have decided. Disappear"`), absolute erasure is enacted across all causal planes.
 
+
+### D. The Primordial Cleaver: Niang (Origin & Design — Locked Canon Ruling)
+- **Origin:** Niang is not physical steel; it is forged from the **literal condensed ash, blood-soaked soil, and agonizing memory of the Final Loop**.
+- **Symbolic Design:** Rather than an ornate, gilded king's sword, Niang takes the shape of a **massive, broad curved cleaver with a gold-wrapped hilt**. Hobbs conceived it not as an instrument of royal vanity, but as a butcher's tool of absolute, unsparing finality—designed solely to sever suffering, corruption, and decayed realities down to the root.
+
+### E. The Presence Filter & The 'Uncanny Stillness' (Locked Canon Ruling)
+- When Hobbs walks unmasked among mortals, his natural presence filter makes him blend seamlessly into the background as an ordinary student or passerby.
+- **How Extreme Senses Register Him:** High-tier sensory prodigies—such as **Dawn** with his non-visual coordinate awareness, or **Wren Castellan** with his custom supercooled silver-wired quartz sensors—do not detect divine energy around Hobbs. Instead, they detect an **eerie, unnatural zero-friction void**. Around Hobbs, ambient electromagnetic noise and micro-vibrations cease entirely; the environment is 'too quiet', as if the physical universe is instinctively holding its breath around him.
 ---
 
 ## 3. Background & Deep History
@@ -58,6 +66,10 @@
 - At the conclusion of the grand cosmic saga, Hobbs's ultimate personal desire is not eternal dominion, cosmic ascension, or solitary godhood.
 - His heartfelt dream is to permanently secure universal balance, seal away his Absolute omnipotence forever, and **live a single, completely ordinary mortal life from youth to old age**—sharing simple meals, growing grey, and finally resting in a peaceful, natural death.
 
+
+### E. Private Dynamics with Cassian & Selwyn (Locked Canon Ruling)
+- **Cassian Thorne (Void):** Hobbs's quiet shadow-confidant. They share centuries of unspoken understanding. In private, they can sit together for hours without exchanging a single word, perfectly aligned in shared silence and mutual respect.
+- **Selwyn Vask (Mind):** Hobbs's weary philosophical conscience. Selwyn speaks to Hobbs with clinical directness, dryly calculating causal probabilities, pointing out statistical risks, and sternly reminding Hobbs not to let mortal sentimentality blind his cosmic duty.
 ---
 
 ## 5. Motivations, Fears, and Cosmological Limits

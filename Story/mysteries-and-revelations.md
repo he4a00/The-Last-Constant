@@ -46,6 +46,10 @@
 | **40. The Ancients' Creator Grievances** | As involuntary offspring of Hobbs's Rune separation, the Ancients harbor diverse grievances (Darkness: denying sleep; Human: lost humanity; Undethroned: patricidal rage at exile; Unmoved: noisy flaw). | **Ancients, Hobbs:** Known. | Lore, All Books |
 | **41. Ontological Authority (Reality-As-Thought)** | Hobbs does not manipulate mana or particles; existence is an extension of his mind, rewriting physical laws instantly without energetic translation. | **Hobbs:** Known. | Lore |
 | **42. The Endgame Climax Seed (The Breaking of the Absolute)** | The Ancients will cross the ultimate line and kill someone precious to Hobbs, pushing him into apocalyptic grief to erase existence; the Seven Sigils must unite to stop their creator and protect the universe. | **Author Locked** for series endgame. | Books 14–15+ |
+| **43. Origin & Design of Niang** | Forged from the condensed ash, blood, and memory of the Final Loop; shaped as a broad curved cleaver to embody raw butcher's finality rather than regal vanity. | **Hobbs, Sigils:** Known. | Lore |
+| **44. Hobbs's Private Dynamic with Cassian & Selwyn** | Cassian is Hobbs's quiet shadow-confidant (shared unspoken understanding); Selwyn is his weary philosophical conscience (clinical risk calculation). | **Hobbs, Cassian, Selwyn:** Known. | Lore |
+| **45. The Uncanny Stillness of the Presence Filter** | Rather than detecting magical energy, extreme sensory masters (Dawn, Wren's silver quartz) detect a zero-friction void where reality is 'too quiet' and holds its breath around Hobbs. | **Dawn, Wren:** Perceived. | Ch. 6, 74, Lore |
+| **46. Endgame Target Possibilities** | Kept open: could be a beloved mortal anchor (Dax, Shanli, Sena), a mortal sanctuary (Harrow Street, original village), or an ancient companion. | **Author Open** for future development. | Books 14–15+ |
 
 ---
 
