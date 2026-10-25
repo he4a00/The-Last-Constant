@@ -40,7 +40,27 @@
 
 ---
 
-## 4. Motivations, Fears, and Cosmological Limits
+## 4. Internal Experience, Solitude Habits, and Ultimate Longing (Locked Canon Rulings)
+
+### A. Voluntary Selective Blindspots (Perception of Time)
+- When interacting with his mortal friends (**Brian**, **Shanli**, **Dax**), Hobbs **deliberately seals his foreknowledge and omniscient future-sight**.
+- He refuses to perceive their dialogue or choices as pre-calculated scripts. By placing a voluntary blindspot over their timelines, every shared smile, bickering over essays, and breakfast tease is experienced as genuinely fresh, surprising, and unscripted—preserving the organic beauty of authentic friendship.
+
+### B. The Sensation of Absolute Power (The Crushing Din)
+- To Hobbs, channeling omnipotence requires zero physical or energetic effort; reality simply complies with his thought.
+- **The Ontological Weight:** However, the internal psychological sensation is deafening. Wielding universal authority means hearing the unceasing din of the cosmos—every prayer, dying sigh, falling leaf, and collision of stars across infinite worlds echoes simultaneously through his awareness. Consequently, true mortal silence and quiet conversation are his greatest, most coveted luxuries.
+
+### C. The Vault of Ordinary Relics (Private Solitude Chamber)
+- In a hidden chamber behind his central archway in the Convergence Door-World, Hobbs maintains a private sanctuary of ordinary mortal artifacts.
+- The shelves contain no cosmic weapons or divine regalia; instead, they are lined with fragile, mundane keepsakes gathered across eras: pressed golden ginkgo leaves from Calderis, cracked ceramic teacups from Harrow Street, cheap ink-stained fountain pens, and commuter transit receipts—quiet memorials to fleeting mortal beauty.
+
+### D. Ultimate Personal Longing (The End of Eternity)
+- At the conclusion of the grand cosmic saga, Hobbs's ultimate personal desire is not eternal dominion, cosmic ascension, or solitary godhood.
+- His heartfelt dream is to permanently secure universal balance, seal away his Absolute omnipotence forever, and **live a single, completely ordinary mortal life from youth to old age**—sharing simple meals, growing grey, and finally resting in a peaceful, natural death.
+
+---
+
+## 5. Motivations, Fears, and Cosmological Limits
 
 - **The Cosmic Balance Law:** Hobbs possesses raw omnipotence to obliterate the Seven Ancients, but doing so would collapse the metaphysical symmetry of existence, leaving the Sigils without opposites and dissolving all mortal worlds. The Sigils are the necessary 1:1 mortal-scaled scalpels.
 - **Rule of Restraint & The Guilt of Hesitation (Locked Canon Ruling):**
@@ -50,6 +70,6 @@
 
 ---
 
-## 5. Current Knowledge State (Book 5)
+## 6. Current Knowledge State (Book 5)
 - Fully unmasked to Brian (Ch. 78), Shanli and Dax (Ch. 103, 105), and re-united with all Seven Sigils.
 - Directing the cosmic defense against The Undethroned's mobilization in the Obsidian Pit while overseeing Brian's training in the Primordial Crucible.

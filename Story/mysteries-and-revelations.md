@@ -38,6 +38,10 @@
 | **32. Corvo's Cherished Mortal Baseline** | Despite infinite shape-shifting, Corvo always returns to his pre-loop mortal form—a sun-freckled youth with ink-stained fingers—honoring his human roots before eternity. | **Corvo, Hobbs, Sigils:** Known. | Lore |
 | **33. Calderis Faculty Sovereignty Cold War** | Dean Marchetti and Prof. Farrow actively block Director Vance's Bureau agents from running covert Jokin screenings or recruitment sweeps on campus, fiercely protecting student liberties. | **Marchetti, Farrow, Vance:** Known. | Lore |
 | **34. Hobbs's Agonizing Razor's Edge** | Hobbs's restraint is not cold detachment, but an agonizing vigilance born from Ryo's family tragedy: intervening too early steals mortal triumph; intervening a second too late brings catastrophic loss. | **Hobbs, Readers:** Known. | Lore, All Books |
+| **35. Hobbs's Voluntary Blindspots** | Hobbs deliberately seals his omniscient future-sight when interacting with Brian, Shanli, and Dax, so every conversation and smile is experienced as organic, fresh, and unscripted. | **Hobbs:** Known. | Lore |
+| **36. The Crushing Din of Omnipotence** | Channeling Absolute power is physically effortless, but ontologically deafening—hearing the simultaneous roar of all cosmic life and death, making mundane mortal quietude Hobbs's greatest luxury. | **Hobbs:** Known. | Lore |
+| **37. The Vault of Ordinary Relics** | Hobbs maintains a secret chamber in the Door-World filled with humble mortal keepsakes (pressed ginkgo leaves, cracked teacups, train tickets), memorializing fragile human moments. | **Hobbs:** Known. | Lore |
+| **38. Hobbs's Ultimate Longing** | Hobbs does not seek eternal cosmic godhood; his ultimate dream is to seal his omnipotence forever and live a single, undisturbed mortal life from youth to a peaceful natural death. | **Hobbs:** Known. | Lore, Series Finale |
 
 ---
 

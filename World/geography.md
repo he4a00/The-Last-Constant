@@ -50,6 +50,7 @@ A vast, restricted woodland and limestone highland reserve located north-northwe
 - **The Seven Monoliths & Doors:** Seven towering stone plinths arranged in a ring, each aligned with a massive stone door of solid light bearing the glowing glyph of one of the Seven Runes, linking directly to each Sigil's realm.
 - **The Primordial Crucible:** At the sunken center of the hall lies the ancient crucible where raw cosmic currents swirl—the sacred site where Sigils refine their sovereign Spirit Weapons.
 - **The Outer Cloisters & White Wing:** Quiet perimeter galleries where mortal lieutenants gather, alongside the reconstructed White Wing sanctum where Vit, Dawn, and Astoth train and rest.
+- **The Vault of Ordinary Relics (Hobbs's Private Sanctuary):** A hidden, unadorned stone chamber concealed behind Hobbs's central door, housing wooden shelves filled with fragile mortal keepsakes—pressed ginkgo leaves, cracked teacups, and student transit receipts from Nova.
 
 ### B. Umbergate (Homeworld of Cassian Thorne — Void Rune)
 - **Topography & Atmosphere:** A perpetual twilight world devoid of harsh sunlight or deep blackness. The landscape is composed of tiered slate plateaus, mist-filled chasms, and silent architectural colonnades built over bottomless spatial thresholds.
