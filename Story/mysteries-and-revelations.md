@@ -98,6 +98,11 @@
 | **92. The Shadow Emissary of Darkness** | An infiltrator sent by The Lord of Darkness slipped through the microscopic "pulled stitch" in Nova's sky, whispering poison into Director Vance's paranoia to stoke civil war until banished by Hobbs. | **Darkness, Vance, Hobbs:** Book 7 Act II & IV. | Book 7 |
 | **93. Disguised Continuation Light (Brian's Shield)** | Brian neutralizes a bloody clash between Registry Enforcers and student protesters in Aurence Square by projecting fluid Continuation light disguised as a Tier 6 Water-Wind healing Jokin barrier. | **Brian, Citizens:** Book 7 Act IV. | Book 7 |
 | **94. The Dawn of Sovereign Truth (Nova's Awakening)** | Nova's quarantine is peacefully dismantled; interim leaders and Calderis scholars establish diplomatic contact with the Door-World, beginning Nova's transition into the Concord of the Hearth. | **Wren, Farrow, Vaelen:** Book 7 Act V. | Book 7 |
+| **95. The Dual-Ancient Crisis (Book 8)** | The terrifying conceptual alliance of The Unbounded (Space) and The Unmoved (Stasis), combining spatial collapse with bone-white petrification that threatened to crush Umbergate and Thessary into a dead singularity. | **Cassian, Corvo, Sigils:** Book 8 Act I. | Book 8 |
+| **96. The Void-Refugee Crisis & The Concord's Trial** | Hundreds of thousands of Umbergate civilians evacuated to the Door-World; Warden Kaelen, First Oath-Bearer Theron, and Nova's Wren & Idris coordinate food and acoustic shelters, proving mortal unity across worlds. | **Kaelen, Theron, Wren, Idris:** Book 8 Act II. | Book 8 |
+| **97. Dax's Evacuation Braces** | Dax projects miles-long glowing golden Bond-Anchor suspension bridges across open void to hold crumbling terraces steady while civilian refugee columns march to safety. | **Dax, Refugees:** Book 8 Act II. | Book 8 |
+| **98. Brian's Fluid Metamorphosis** | Brian learns from Corvo how to shift his fluid Continuation blade into liquid heat, effortlessly melting marble stasis without brute force. | **Brian, Corvo:** Book 8 Act II. | Book 8 |
+| **99. The Severing of the Dual Pact** | Cassian traps The Unbounded in The Living Threshold recursive corridor, while Corvo's molten Form energy dissolves The Unmoved's stasis chains—causing the two incompatible entities to violently recoil and shatter their pact. | **Cassian, Corvo, Brian:** Book 8 Act IV. | Book 8 |
 
 ---
 
