@@ -25,10 +25,17 @@
 >   - **Book 7:** *The Shattered Quarantine* (The Return to Nova — Wren Castellan's sensor leak, civic panic in Aurence, Director Vance's authoritarian crackdown, Brian, Shanli, and Dax returning to Harrow Street, and an Ancient's creeping political infiltration).
 >   - **Book 8:** *The Cold Horizon* (The Dual-Ancient Crisis — The terrifying conceptual alliance of The Unbounded and The Unmoved; Cassian Thorne and Corvo Ashwake defending Umbergate and Thessary; the first mortal void-refugee crisis).
 >   - **Book 9:** *The Web of Whispers* (Psychological Espionage & Archival Heist — The Undivided's insidious Hive Lullaby infiltrating Ilmere; Selwyn Vask, Archon Linnea, and Shanli's battle of minds; Dax's neural firewall; The Symphony of the Imperfect).
->   - **Book 10:** *The Sovereign Concord* (The Grand Cosmic Summit — A high-stakes diplomatic conference bringing all Seven Sigils, mortal representatives from Nova and the Concord, and multiple Ancients to the negotiating table before the final storm).
->   - **Books 11–15+:** *The Final Boundary & Beyond* (The tragic breaking of Hobbs's endurance, the apocalyptic crisis, and the ultimate cosmic defense and reconciliation).
->     - **Nova's Cosmic Destiny (Locked Canon Ruling):** Through **Wren Castellan's** sensor research and **Brian's** eventual return, Nova's government gradually uncovers the cosmic reality of the Infinite Worlds. Rather than remaining an artificial quarantine or falling to conquest, Nova undergoes **organic diplomatic integration**, formally dismantling its secrecy barrier and joining the **Concord of the Hearth as the Seventh Core Realm**.
->     - **The Endgame Climax Seed — The Breaking of the Absolute (Locked Narrative Seed):** In the ultimate climax of the series, the Ancients will cross the final boundary and slay something or someone infinitely precious to Hobbs. The unbearable loss breaks Hobbs's eternal endurance, convincing him that existence and the Rune system must be permanently dissolved into rest. The Seven Sigils are forced into the tragic, heartbreaking final trial of having to battle their beloved creator to stop universal erasure and defend the existence he gave them.
+>   - **Book 10 (Ch. 247–274):** *The Sovereign Concord* (The Grand Cosmic Summit at the Neutral Spire — Full ratification of the Nova Protocol; Ryo's parley with The Undethroned; The Human as referee; Hobbs's sovereign announcement of system dissolution; the Three-Way Ancient Fracture).
+>   - **Books 11–15 (Saga 3: The Great Sundering & The Noble Lie):**
+>     - **Book 11:** *The War of the Three Fronts* (The Sigils and mortal armies fight through The Undethroned's panic-stricken hordes and Darkness's twilight sentinels).
+>     - **Book 12:** *The Sundered Thresholds* (Breaching the inner boundaries; autonomous Ancients begin reclaiming their independent destinies).
+>     - **Book 13:** *The March on the Convergence* (The united mortal and cosmic forces arrive at the origin convergence point where Hobbs is enacting the dissolution).
+>     - **Book 14:** *The Clear Water and the Noble Lie* (Brian, Shanli, Dax, and the Six Sigils reach Hobbs; discovering that erasing the system means erasing Hobbs himself).
+>     - **Book 15:** *The Eternal Dawn* (Hobbs dissolves into the World of Scattered Stories, permanently freeing reality from the Cosmic Balance Law; the universe survives, transformed; the Sigils swear to find him).
+>   - **Books 16+ (Saga 4: The Odyssey of Scattered Stories):**
+>     - The grand, open-ended multi-volume horizon where existence thrives without a hidden god, Ancients live autonomous mortal-scaled lives, and the Seven Sigils lead an epic cosmic odyssey into the uncharted World of Scattered Stories to bring Hobbs home.
+>     - **Nova's Cosmic Destiny (Locked Canon Ruling):** Nova stands proudly as the Seventh Core Mortal Realm of the Concord of the Hearth, its scholars and citizens exploring the stars alongside the Sigils.
+>     - **The Noble Lie of the Absolute (Locked Master Climax):** Hobbs told the cosmos he was erasing reality so they would unite and fight for life; his supreme sacrifice was erasing himself, apologizing for eternity by giving existence the freedom to choose its own dawn.
 
 ---
 

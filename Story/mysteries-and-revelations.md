@@ -108,6 +108,12 @@
 | **102. Mnemonic Anchors & Subterranean Ink Cloisters** | Shanli and Linnea run an underground print shop beneath the Glass Sea, distributing tactile, ink-stained personal letters and childhood keepsakes to snap citizens awake from the hive trance. | **Shanli, Linnea:** Book 9 Act II & III. | Book 9 |
 | **103. Nova Audio Jammer (Wren's Broadcast)** | Wren Castellan and Prof. Farrow back on Nova detect the hive wave on their cosmic receiver and broadcast recordings of Aurence's noisy streetcars and market vendors, jamming the carrier wave in Ilmere. | **Wren, Farrow, Selwyn:** Book 9 Act III. | Book 9 |
 | **104. The Symphony of the Imperfect (Defeat of Hive)** | Selwyn, Brian, and Shanli defeat The Undivided by broadcasting the raw, dissonant memories of all living mortals—every messy failure, crying child, stubborn argument, and imperfect love—overwhelming the hive with free thought. | **Selwyn, Brian, Shanli:** Book 9 Act IV. | Book 9 |
+| **105. The Neutral Spire of the Outer Margin** | The floating star-stone summit citadel constructed at the geometric midpoint between Sigil realms and the Void for the grand peace conference in Book 10. | **Hobbs, Sigils, Ancients:** Book 10 Act I. | Book 10 |
+| **106. The Nova Protocol (Book 10)** | Wren Castellan and Prof. Farrow sign the treaty officially integrating Nova into the Concord of the Hearth as the Seventh Core Mortal Realm. | **Wren, Farrow, Concord:** Book 10 Act II. | Book 10 |
+| **107. Hobbs's Sovereign Dissolution Decree** | Hobbs announces the formal dissolution of the Rune system at the summit's climax, arguing that the system perpetuates endless suffering and that existence must sleep. | **Hobbs, Sigils, Ancients:** Book 10 Act IV. | Book 10 |
+| **108. The Three-Way Ancient Fracture** | Darkness welcomes Hobbs's sunset; The Human sides WITH mortals and Sigils; The Undethroned and predatory Ancients panic and try to violently seize dissolving Runes. | **Darkness, Human, Undethroned:** Book 10 Act IV. | Book 10 |
+| **109. The Noble Lie of the Absolute** | Hobbs lied about destroying existence—erasing the system actually means erasing HOBBS himself, sacrificing his existence to free the universe from the rigid Cosmic Balance Law. | **Hobbs, Shanli, Brian:** Book 10 Act V. | Book 10 |
+| **110. The World of Scattered Stories (Horizon)** | The liminal origin realm where Hobbs drifts after his sacrifice; the destination of the Sigils' epic search in Books 16+. | **Hobbs, Sigils:** Books 15–16+. | Books 15–16+ |
 
 ---
 
