@@ -126,6 +126,11 @@
 | **120. Brian's Untainted Compass** | Having no overwritten past deaths, Brian's Peaceful Loop soul is immune to memory hallucinations, guiding the Six Sigils safely through the ruins of their past deaths. | **Brian, Sigils:** Book 12 Act I & II. | Book 12 |
 | **121. Ryo's Chipped Dagger (Loop 104)** | Ryo confronts the phantom of his loop 104 self who died holding a broken sword, closing the phantom's eyes and taking its chipped dagger as a sacred symbol of endurance. | **Ryo:** Book 12 Act II. | Book 12 |
 | **122. The Phantom of the Final Loop (The Embrace)** | The gate to the Origin Convergence is guarded by a colossal manifestation of Hobbs's accumulated grief; defeated when the Sigils embrace the weeping phantom with tears and forgiveness. | **Hobbs's Phantom, Sigils, Brian:** Book 12 Act V. | Book 12 |
+| **123. The Great Causeways of Origin (Book 13)** | The colossal floating white star-stone causeways spanning the raw ontological void outside space-time, leading to the Origin Spire where Hobbs enacts dissolution. | **Sigils, Concord, Ancients:** Book 13. | Book 13 |
+| **124. Permanent Sunder of the Demon King** | Driven mad by fear of oblivion, The Undethroned lunges at the causeway; Ryo permanently severs his core with cold Destruction, ending the primordial demonic threat forever. | **Ryo, Undethroned:** Book 13 Act II. | Book 13 |
+| **125. Darkness's Indictment of Selfishness** | Darkness challenges the Sigils on why they would force Hobbs to carry their bleeding worlds forever; answered by Brian's chimney fire parable and Cassian's revelation of the door. | **Darkness, Cassian, Brian:** Book 13 Act III. | Book 13 |
+| **126. Burning the Patched Coat (Human Sacrifice)** | The Human unravels the unspun threads of his coat of lost loops, burning his own timeline anchors to forge an unscripted bridge across Darkness's stasis lock. | **The Human, Shanli:** Book 13 Act IV. | Book 13 |
+| **127. The Porch Candles of Harrow Street** | As stars wink out across the cosmos, Adaeze, Kesi, and Calderis neighbors sit on porches lighting candles and singing hymns, showing the quiet grace of ordinary mortals facing the end. | **Adaeze, Kesi, Citizens:** Book 13 Act I. | Book 13 |
 
 ---
 
