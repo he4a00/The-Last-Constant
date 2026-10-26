@@ -72,10 +72,24 @@
 
 ---
 
-## Phase 7: Book 5 — *The Convergence & The Undethroned* (Chapters 103+)
+## Phase 7: Book 5 — The Convergence & The Undethroned (Chapters 103–134)
 
 | Sequence | Events | Chapters |
 | :--- | :--- | :--- |
 | **The Convergence Gathering & The Absolute's Form** | Hobbs sheds his mortal student clothes and takes his true form as **The Absolute** in his black-and-gold mantle (unmasked); Amyas bear-hugs Dax; Cassian marvels at Brian's clear-water soul; the godlike Sigils sit cross-legged to share Sena's oat-cakes and tease Hobbs about his Calderis history exam. | Ch. 103 |
 | **The Prisms of the Unspun** | **Selwyn Vask (Mind Rune)** projects his diamond prism on Amyas (showing thousands of scorched loops) and on Brian (revealing completely unspun, smooth clear water); the Sigils are moved by the reality of the **Peaceful Loop**; **Corvo Ashwake (Form Rune)** spars with Brian, marveling at how Brian flows around basalt, quicksilver, and glass without resistance. | Ch. 104 |
 | **Why the Sky Needs Shadows & The Demonic Threat** | Dax asks why Hobbs doesn't just erase the Ancients; Ilyria and Hobbs explain the **Cosmic Balance Law** (erasing counterweights shatters symmetry, dissolving all mortal worlds; Sigils are precision scalpels); Shanli asks why Calderis, and Hobbs confesses four quiet years kept him sane; **Ryo** announces **The Undethroned (The Demon King)** has mobilized his vanguard in **The Obsidian Pit**. | Ch. 105 |
+| **Two Branches, One Soil & The Shadow on the Second Door** | Dax and Amyas talk on the balustrade; Amyas gifts Dax the Sovereign Quartz thumb ring; Cassian and Corvo share with Brian Hobbs's ancient grief; Second Door pulses; Ryo rejects Brian wielding a dead king's weapon. | Ch. 106–107 |
+| **The Crucible of Form & Spirit Weapon Mastery** | **Okehuang** steps into Door-World after 41 years, acknowledges companions, and dissolves `Reng`; Brian spars Cassian and Corvo; Ryo unleashes raw Killing Intent, but Brian flows around destruction to touch Ryo's heart; Brian enters the Primordial Crucible and forges his original Shifting Spirit Weapon of Continuation. | Ch. 108–112 |
+| **Return of the Guardians & Outpost Seven Rescue** | Vit, Dawn, and Astoth step out of White Rune World purified; Astoth's staff cleansed; vanguard deploys to Outpost Seven; Dax anchors team with golden tether web; Shanli maps causal invasion corridors and edits siphons; 400 trapped miners evacuated. | Ch. 113–117 |
+| **Infiltration of the Obsidian Pit & The Memory of Ash** | Expedition breaches red threshold into the Obsidian Pit; stalkers destroyed; ambush in Chamber of Mirrors; Gorgoroth projects twisted phantoms of Aoi and Yuna; Hobbs steps forward into first-person voice (*"I"*), revealing the Final Loop, Ryo's family tragedy, amnesia seal breaking, and the creation of the Runes; Brian purifies phantoms with dawn light; Ryo executes Gorgoroth with Cold Mercy. | Ch. 118–126 |
+| **The Iron Siege & Sunder of the Crown** | Assault on Citadel of the Flayed Throne; Dax stabilizes causeway; Brian dismantles Valok the Bone-Carver along structural grain; Shanli severs flesh-vats; Ryo ontologically erases Malakor; altar uncoupled; two-mile avatar of **The Undethroned** descends; Dax disperses crushing gravity; Brian anchors reality; Ryo ascends the sky and unleashes **The Majesty of Destruction**, sundering the Crown of Iron and Blood and banishing the avatar into the abyss. | Ch. 127–133 |
+| **Where the Smoke Clears (Book 5 Finale)** | Quiet starlight in the Door-World; Amyas repairs Dax's cracked Sovereign Quartz ring; Ilyria commends Shanli's compassionate chronicle; Vit eats beef stew and bread; Ryo wears dawn clover wreath at peace; Hobbs sips tea with Brian and warns that **The Human** is stirring in the Outer Margin. | Ch. 134 |
+
+---
+
+## Phase 8: Book 6 — The Human (Chapters 135+)
+
+| Sequence | Events | Chapters |
+| :--- | :--- | :--- |
+| **The Outer Margin Expedition** | The Sigils move toward the far boundary of reality to confront the Third Ancient: **The Human**, an unyielding ascended mortal who challenges the Absolute's order. | Ch. 135+ |
