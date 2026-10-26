@@ -1,197 +1,189 @@
-# Book 6: The Unscripted Thread (Chapters 133–160)
+# Book 6: The Unscripted Thread (Chapters 135–162)
 
 > **Series Title:** *The Last Constant*  
 > **Volume:** Book Six — *The Unscripted Thread*  
-> **Setting:** The Grand Scriptorium of Kethys, The Frayed Margins (Unwoven Borderlands of Broken Timelines), The Crossroads of the Unreckoned, and The Divergent Mortal Realm (Veridia)  
+> **Setting:** The Grand Scriptorium of Kethys, The Frayed Margins (Unwoven Borderlands of Broken Timelines), The Crossroads of the Unreckoned, The Divergent Mortal Realm (Veridia), and Calderis University / Harrow Street on Nova  
 > **Central Sigil Focus:** Ilyria Sorne (Bearer of the Fate Rune) & Shanli Okoro-Venn (The Causal Cartographer / Soul-Echo of Fate)  
 > **Cosmic Antagonist / Peer:** The Human (The Unscripted / Fourth Ancient — Counterweight to Fate)  
-> **Key Participants:** Hobbs (The Absolute), Brian Okafor-Lindqvist (Seventh Sigil), Dax Ferro (Bond-Anchor), Scribe-Arbiter Vaelen, with Nova campus interludes (Wren Castellan, Prof. Farrow, Idris Achebe)  
-> **Core Philosophical Dilemma:** Predetermined Causal Order vs. Chaotic Mortal Free Will; the tragedy of burned loops vs. the sacred right of mortals to write their own stories.
+> **Key Participants:** Hobbs (The Absolute), Brian Okafor-Lindqvist (Seventh Sigil), Dax Ferro (Bond-Anchor), Scribe-Arbiter Vaelen, with recurring Nova perspectives (Wren Castellan, Prof. Farrow, Director Vance, Adaeze & Kesi Okafor)  
+> **Core Philosophical Dilemma:** Predetermined Causal Order vs. Chaotic Mortal Free Will; the grief of burned loops vs. the sacred right of mortals to write their own stories without divine scripts.
 
 ---
 
-## 1. Locked Author Rulings & Cosmological Principles
+## 1. Locked Author Rulings & Structural Upgrades
 
-1. **The Nature of The Human (Pure Unscripted Anomaly):**
-   - The Human is the Fourth Ancient, the cosmic counterweight generated opposite Ilyria Sorne's Fate Rune.
-   - Unlike the other Ancients, The Human possesses **zero divine aura, magical radiation, or monstrous bloodlust**. He manifests as a threadbare traveler in a heavy coat patched from the unspun remnants of shattered worlds, carrying neither weapons nor regalia.
-   - His conceptual authority is **the absolute negation of destiny, script, and causality**. Any divine decree, inescapable prophecy, or predetermined strike approaching him dissolves into mundane mortal probability (weapons slip on loose stones, certainties degrade into coin-toss chance).
-   - He speaks with Hobbs as a weary, equal peer across an ordinary campfire, using a dry, grounded mortal cadence with zero bowing or deific titles: *"Neither of us belongs to this sky, Hobbs. We are the only two left who remember the names of the worlds you burned to build this one."*
+1. **Anti-Formula Philosophy (The Road-Trip & Parley):**
+   - Book 6 completely departs from conventional combat and siege narratives. There is **no demonic army, no fortress assault, and no boss battle**.
+   - Instead, it is an intimate, character-driven journey across the borderlands of lost timelines, culminating in a profound philosophical debate across a campfire and a collaborative disaster-relief rescue in a mortal province.
 
-2. **The Inciting Crisis (The Fraying Margins):**
-   - The Human does not attack with armies or siege engines. His mere wandering near the Frayed Margins causes causal threads connected to Kethys to unravel into pure contingency.
-   - In several mortal realms (such as Veridia), scripted historical trajectories begin to fracture: predetermined dynastic wars fail to trigger because leaders change their minds on a whim; prophecy-bound champions discard their weapons to farm; unscripted anomalies ripple outward.
+2. **The Dual-Track Narrative (Nova Remains Alive):**
+   - Nova is not paused while the heroes are in the cosmos.
+   - Throughout Book 6, an integrated **Nova B-Plot** tracks **Wren Castellan and Professor Farrow** at Calderis University discovering that Nova's sky is an artificial quarantine.
+   - Director Vance and the Aurentine Registry attempt to suppress the sensor logs, sparking an intellectual and political cold war in Aurence that directly sets up **Book 7: *The Shattered Quarantine***.
+   - On Harrow Street, Adaeze and Kesi receive anonymous letters and stipends hand-delivered by Hobbs through spatial folds, keeping Brian's mortal emotional anchors vibrant.
 
-3. **Shanli Okoro-Venn's Central Role (The Sovereign Mortal Bridge):**
-   - Shanli chose to remain a proud mortal investigator rather than ascend to deific status.
-   - Because she understands the claustrophobia of being defined by destiny or cosmic echoes, Shanli deeply empathizes with The Human's grievance.
-   - She serves as the essential intellectual and moral bridge between Ilyria's protective stewardship and The Human's fierce defense of free will, earning The Human's profound respect as a mortal who thinks entirely for herself.
+3. **Carrying the Emotional Weight of the Book 5 Awakening:**
+   - In Book 5, Brian, Shanli, and Dax witnessed Hobbs's deific awakening, the cottage massacre of Aoi and Yuna, and Hobbs's crushing loop exhaustion.
+   - In Book 6, this shared knowledge deepens the bond between Hobbs and his companions. When Hobbs meets The Human, who reminds him of the loops Hobbs had to burn away, Brian stands beside Hobbs not just as a follower, but as someone who understands his sorrow.
 
-4. **The Campfire Parley & Mortal Grounding:**
-   - The heart of Book 6 is an intimate, long-form philosophical debate around a crackling campfire of dry driftwood at the Crossroads of the Unreckoned.
-   - Hobbs pulls out a loaf of plain brown bread wrapped in linen baked by **Sena**, sharing it with The Human to disarm ancient enmity with rustic mortal hospitality.
-   - The Human allows Ilyria and Shanli to inspect a patch on his coat—revealing the living, preserved memory of a mortal loop Hobbs believed he had permanently burned away, creating a moment of transcendent emotional resonance.
-   - Brian's secret Calderis writings are introduced: Hobbs and Shanli share Brian's parables of ordinary cooperation, demonstrating to The Human that even without divine scripts or prophecies, mortals inherently yearn for kindness, dignity, and peace.
+4. **The Nature of The Human (Pure Unscripted Anomaly):**
+   - Manifests as a threadbare traveler in a heavy coat patched from the unspun threads of shattered worlds, carrying neither weapons nor regalia.
+   - Radiates zero magical energy or divine aura; his conceptual power is the **total negation of destiny, script, and causality**. Predetermined certainties degrade into coin-toss mortal randomness around him.
+   - Speaks to Hobbs as an equal peer across an ordinary campfire: *"Neither of us belongs to this sky, Hobbs. We are the only two left who remember the names of the worlds you burned to build this one."*
 
-5. **Climax & Resolution (The Concord of the Unscripted Margin):**
-   - Book 6 concludes without the destruction or banishment of The Human.
-   - Instead, Hobbs, Ilyria, and The Human ratify the historic **Concord of the Unscripted Margin**: a sovereign expanse of reality formally exempted from causal scripts and Fate threads, proving that cosmic stewardship can coexist with absolute mortal free will.
-   - The Human departs peacefully into the outer dark, leaving a chilling parting warning: *The Lord of Darkness and The Unmoved are coordinating an existential strike against the boundaries that will test Hobbs's endurance to the breaking point.*
+5. **The Campfire Parley & The Parables of Harrow Street:**
+   - Hobbs breaks a loaf of caraway brown bread baked by Sena and shares it with The Human, disarming cosmic hostility with rustic mortal warmth.
+   - The Human shows a patch on his coat preserving the memory of the 412th loop coastal village that Hobbs had to let go.
+   - Brian shares his secret Calderis writings, demonstrating that mortals naturally choose kindness and cooperation even without divine scripts.
+   - Shanli acts as the crucial mortal bridge, asserting that freedom without a tomorrow is just a cliff edge.
 
-6. **Style & Word Count Standards:**
-   - Target length: **~1,150–1,400 words per chapter**.
-   - Formatting: **Strictly ZERO asterisks (`*` or `**`)** in chapter prose.
-   - Interactive Alignment: Mandatory MCQ with proactive proposals before drafting each chapter.
-   - Version Control: Automatic commit and push to GitHub (`origin/main`) after every update.
+6. **Climax & Resolution (The Concord of the Unscripted Margin):**
+   - Rather than destroying or banishing The Human, Hobbs and Ilyria formally ratify **The Concord of the Unscripted Margin**: a sovereign expanse of reality exempt from causal scripts and Fate threads.
+   - The Human gifts Shanli an unscripted silver-and-blue thread for her notebook.
+   - The Human departs with a grave warning: *The Lord of Darkness and The Unmoved are targeting Hobbs's mortal anchors, and Nova's quarantine is thinning.*
 
 ---
 
-## 2. Chapter-by-Chapter Master Outline (Chapters 133–160)
+## 2. Chapter-by-Chapter Master Outline (Chapters 135–162)
 
-### Act I: The Fraying Tapestry (Chapters 133–138)
-*Theme: Anomalies in the Grand Scriptorium, the unraveling of prophecy, and the first whisper of the Fourth Ancient.*
+### Act I: The Fraying Tapestry & The Whisper on Nova (Chapters 135–140)
+*Theme: Anomalies in the Grand Scriptorium, the unraveling of prophecy, and the first leak in Nova's sky.*
 
-- **Chapter 133 — The Slanted Ledger:**
-  - In the quiet, towering archives of the Grand Scriptorium on Kethys, Scribe-Arbiter Vaelen notices silver causal threads vibrating out of pitch.
-  - Ledgers documenting mortal histories begin recording blank margins; fixed prognostications are dissolving into contradictory probabilities.
-  - Ilyria Sorne inspects the Tapestry Spire and recognizes the signature: not an attack, but a footprint. The Human is walking near the outer perimeter.
-- **Chapter 134 — The Ripple on Nova:**
-  - Brief perspective interlude to Calderis University on Nova.
-  - Professor Farrow, Wren Castellan, and Idris Achebe observe baffling sensor readings in the deep subterranean Jokin monitoring vaults: baseline probability distributions across Aurence are fluctuating wildly, with statistical anomalies spiking without any trace of foreign energy.
-  - Wren notes quietly that reality feels as if someone just opened a window in a sealed room.
-- **Chapter 135 — The Scriptorium Council:**
+- **Chapter 135 — The Slanted Ledger:**
+  - In the quiet archives of the Grand Scriptorium on Kethys, Scribe-Arbiter Vaelen notices silver causal threads vibrating out of pitch.
+  - Ledgers documenting mortal histories begin recording blank margins; fixed prognostications dissolve into contradictory probabilities.
+  - Ilyria inspects the Tapestry Spire and recognizes the footprint: The Human is walking near the outer perimeter.
+- **Chapter 136 — The Window in the Sky [Nova B-Plot]:**
+  - Perspective shift to Calderis University on Nova.
+  - Professor Farrow, Wren Castellan, and Idris Achebe observe baffling sensor readings in the deep subterranean Jokin monitoring vaults: baseline probability distributions across Aurence are fluctuating wildly.
+  - Wren analyzes the atmospheric refraction data and realizes the terrifying truth: Nova's sky is not an ordinary atmosphere, but a sealed, artificial metaphysical quarantine.
+- **Chapter 137 — The Scriptorium Council:**
   - Ilyria summons Hobbs, Brian, Shanli, and Dax to Kethys.
-  - Scribe-Arbiter Vaelen lays out the causal maps: an entire cluster of mortal worlds bordering the Frayed Margins is drifting out of alignment.
-  - Dax asks why an Ancient with no armies is considered dangerous; Ilyria explains that a monster attacks walls, but The Human unravels the very concept of certainty.
-- **Chapter 136 — The Question of the Quill:**
+  - Vaelen maps the anomaly: an entire cluster of mortal worlds bordering the Frayed Margins is drifting out of alignment.
+  - Dax asks why an Ancient with no armies is dangerous; Ilyria explains that a monster attacks walls, but The Human unravels the very concept of certainty.
+- **Chapter 138 — The Shadow of the Cottage:**
+  - On a high balcony overlooking Kethys's silver plains, Brian sits with Hobbs in the evening quiet.
+  - Brian gently brings up what they witnessed in the Obsidian Pit: the cottage of Aoi and Yuna, and the pain Hobbs carried alone.
+  - Hobbs confesses the guilt of having overwritten billions of lives across the loops; Brian reassures him with the quiet perspective of someone born in the Peaceful Loop.
+- **Chapter 139 — The Question of the Quill:**
   - Shanli studies the Scriptorium's master threads late into the night.
-  - In a quiet conversation with Ilyria, Shanli poses a daring question: *"If their stories were already written down before they were born, did those mortals ever truly live at all?"*
+  - Shanli asks Ilyria: *"If their stories were already written down before they were born, did those mortals ever truly live at all?"*
   - Ilyria admits the tragic paradox of Fate: the threads protect worlds from consuming themselves in unchecked chaos, but the price is the loss of genuine surprise.
-- **Chapter 137 — The Decision to Walk:**
-  - Rather than dispatching a legion or sealing the borders, Hobbs makes the quiet decision: they will walk out to the Frayed Margins and meet The Human face-to-face.
-  - Ryo and Cassian remain on guard at the Convergence Door-World, while Hobbs, Ilyria, Shanli, Brian, and Dax prepare the expedition.
-- **Chapter 138 — Beyond the Silver Border:**
-  - The party passes through the outer gates of Kethys into the borderlands where space loses its rigid geometry.
-  - The shimmering silver sky of Fate gives way to muted, twilight gray sands littered with the discarded threads of unchosen possibilities.
+- **Chapter 140 — Beyond the Silver Border:**
+  - Rather than sealing the border, Hobbs decides they will walk out to meet The Human face-to-face.
+  - The party—Hobbs, Ilyria, Shanli, Brian, and Dax—passes through the outer silver gates of Kethys into the borderlands where space loses its rigid geometry.
 
 ---
 
-### Act II: The Journey to the Frayed Margins (Chapters 139–144)
+### Act II: The Journey to the Frayed Margins (Chapters 141–146)
 *Theme: Trekking through forgotten possibilities, the nature of unscripted contingency, and Shanli's cartography.*
 
-- **Chapter 139 — The Desert of Unspun Days:**
-  - Walking across the vast plains of the Frayed Margins.
-  - Brian observes that the ground beneath their boots feels neither solid nor phantom; it is made of seconds and hours that were planned but never lived.
-  - Dax's red-quartz thumb ring pulses warmly, maintaining a steady energetic bond among the five travelers against the disorienting drift.
-- **Chapter 140 — The Phantoms of the Road:**
-  - The group encounters wandering "Echoes"—spectral remnants of mortals from loops that were overwritten by Hobbs's resets.
-  - The Echoes do not attack; they wander through daily chores, building phantom fences and singing half-forgotten songs.
-  - Hobbs watches them with heavy, silent eyes, carrying the private sorrow of knowing he remembers every single one of their names.
-- **Chapter 141 — Shanli's Causal Compass:**
+- **Chapter 141 — The Desert of Unspun Days:**
+  - Walking across the twilight gray sands of the Frayed Margins, littered with the discarded threads of unlived possibilities.
+  - Dax's red-quartz thumb ring pulses warmly, maintaining an emotional and kinetic anchor among the travelers against the disorienting temporal drift.
+- **Chapter 142 — The Phantoms of the Road:**
+  - The group encounters wandering Echoes—spectral remnants of mortals from loops that were overwritten by Hobbs's resets.
+  - The Echoes do not attack; they mend phantom fences and bake phantom bread.
+  - Hobbs watches them with heavy, silent eyes, carrying the sorrow of knowing he remembers every single one of their names.
+- **Chapter 143 — The Cold War in Calderis [Nova B-Plot]:**
+  - Director Vance and agents from the Aurentine Bureau of Measures arrive at Calderis University, demanding the immediate seizure and redaction of Wren Castellan's sensor logs.
+  - Dean Theobald and Professor Farrow stand firm, invoking university academic autonomy to protect Wren's research.
+  - Tension escalates in Aurence as rumors of a "cosmic ceiling" begin whispering through academic circles.
+- **Chapter 144 — Shanli's Causal Compass:**
   - Traditional navigation spells fail in the unscripted expanse.
-  - Shanli uses her analytical journal and Ilyria's silver bookmark to map the terrain not by physical distance, but by the density of mortal decisions.
-  - Her unique perspective as an independent mortal allows her to steer the party through shifting causal mirages that would baffle even a Sigil.
-- **Chapter 142 — The Weeping Province (Veridia):**
-  - The party skirts the edge of Veridia, a mortal world directly exposed to The Human's proximity.
-  - They witness an extraordinary spectacle: an imperial army marching to crush a rebellious province halts at a river crossing. The generals, scheduled by centuries of prophecy to slaughter the defenders, suddenly look at each other, drop their banners, and sit down to talk.
-  - Brian watches in wonder; Ilyria watches with mingled dread and sorrow, knowing that without causal stability, such sudden freedom can also trigger catastrophic collapse.
-- **Chapter 143 — The Shadow of Entropy:**
-  - The dark side of absolute free will emerges: with causal gravity weakened, local infrastructure and weather patterns in Veridia begin to destabilize.
-  - Dax uses his Bond-Anchor to stabilize an collapsing aqueduct, while Brian channels gentle White Rune light to prevent a panic-stricken village from burning itself down.
-  - The group realizes that complete unscripted chaos is not a simple paradise—it carries immense, terrifying fragility.
-- **Chapter 144 — Smoke on the Horizon:**
-  - From the ridge overlooking the Crossroads of the Unreckoned, Shanli spots a thin plume of gray woodsmoke rising into the twilight sky.
-  - No divine ward, no fortress, no guards. Just a lone man sitting beside a fire.
+  - Shanli maps the shifting terrain using her notebook and Ilyria's silver bookmark, tracking the density of mortal decisions rather than physical miles.
+  - Her independent mortal perspective guides the group through causal mirages that would disorient even a Sigil.
+- **Chapter 145 — The Weeping Province (Veridia):**
+  - The party skirts the edge of Veridia, a mortal world exposed to The Human's proximity.
+  - They witness an extraordinary sight: two imperial armies scheduled by centuries of prophecy to slaughter each other suddenly halt at a riverbank; the generals drop their banners, sit in the mud, and begin negotiating grain distribution.
+  - Brian watches with wonder; Ilyria watches with mingled dread, knowing unscripted freedom carries immense fragility.
+- **Chapter 146 — Smoke on the Horizon:**
+  - From the ridge overlooking the Crossroads of the Unreckoned, Shanli spots a thin plume of woodsmoke rising into the gray sky.
+  - Just a lone traveler sitting beside a crackling fire of driftwood.
 
 ---
 
-### Act III: The Campfire of the Two Wanderers (Chapters 145–150)
-*Theme: The philosophical parley, disarming deific terror with mortal warmth, the patched coat, and Brian's stories.*
+### Act III: The Campfire of the Two Wanderers (Chapters 147–152)
+*Theme: The philosophical parley, disarming cosmic dread with mortal warmth, the patched coat, and Brian's stories.*
 
-- **Chapter 145 — The Man by the Fire:**
+- **Chapter 147 — The Man by the Fire:**
   - Hobbs, Ilyria, Shanli, Brian, and Dax approach the campfire.
-  - The Human looks up: a lean, weathered traveler with calloused hands, stubble on his jaw, wearing a heavy, patched coat made from frayed timeline fabric.
-  - He does not reach for a weapon or stand up. He nods toward the logs: *"Water's almost boiling. Sit down if your boots are muddy."*
-- **Chapter 146 — Sena's Bread:**
-  - Hobbs sits down directly on the dirt across from The Human, resting his elbows on his knees.
-  - Hobbs pulls a fresh loaf of brown bread from his pack, wrapped in clean linen, baked by Sena that morning in the Door-World.
-  - He breaks the loaf in half and hands it to The Human. The Human chews slowly, his expression softening: *"She always did put too much caraway in the crust. I'm glad someone is still eating it."*
-- **Chapter 147 — The Debate of the Scars:**
-  - Over dented tin cups of bitter tea, The Human challenges Hobbs and Ilyria:
-    - *"You built a cage of silver threads, Hobbs. Beautiful, quiet, and safe. But in every city you protect, every child is just an actor reading lines you approved."*
-    - Ilyria counters fiercely: *"Without those lines, they slit each other's throats over dry wells! We didn't weave the threads to rule them—we wove them so they would live to see the dawn!"*
-  - The philosophical tension is raw, respectful, and devastating.
-- **Chapter 148 — The Patch of the Lost Village:**
-  - The Human unbuttons the cuff of his coat and shows Shanli and Ilyria a square of faded blue wool sewn into the sleeve.
-  - Touching the cloth, Shanli and Ilyria experience the memory locked within it: a tiny coastal village from the 412th loop that Hobbs had to abandon when the Lord of Darkness breached the sea.
-  - The Human explains: *"You forgot them because you had to keep marching. I picked up their threads so they wouldn't vanish completely. Who is truly the monster here, Sigil?"*
-- **Chapter 149 — The Tale of Harrow Street:**
-  - Brian steps forward into the firelight. He does not brandish his White Rune; instead, he pulls a folded notebook from his pocket—his secret writings from his years on Harrow Street in Calderis.
-  - Brian reads a quiet parable about two neighbors who hated each other over a property line, but who put out a chimney fire together during a winter storm without being ordered to.
-  - The Human listens in absolute silence, startled by Brian's clear-water soul: a boy who never knew a loop, yet understood ordinary grace.
-- **Chapter 150 — The Bridge of the Mortal:**
-  - Shanli speaks directly to The Human:
-    - *"I chose to stay mortal. I don't want a Rune, and I don't want a throne. But freedom without a tomorrow is just a cliff edge. If you tear down the Scriptorium, you don't free them—you abandon them to the dark."*
-  - The Human looks at Shanli with solemn admiration, recognizing that she represents the exact mortal autonomy he spent eternity defending.
+  - The Human looks up: a lean, weathered traveler with stubble on his jaw, wearing a heavy, patched coat made from frayed timeline fabric.
+  - He nods toward the logs without reaching for a weapon: *"Water's almost boiling. Sit down if your boots are muddy."*
+- **Chapter 148 — Sena's Bread:**
+  - Hobbs sits directly in the dirt across from The Human, resting his elbows on his knees.
+  - Hobbs pulls out a fresh loaf of caraway brown bread baked by Sena in the Door-World, breaking it in half and handing it to The Human.
+  - The Human chews slowly, smiling faintly: *"She always did put too much caraway in the crust. I'm glad someone is still eating it."*
+- **Chapter 149 — The Debate of the Scars:**
+  - Over dented tin cups of bitter tea, The Human challenges Hobbs:
+    - *"You built a cage of silver threads, Hobbs. In every city you protect, every child is just an actor reading lines you approved."*
+    - Ilyria counters fiercely: *"Without those lines, they slit each other's throats over dry wells! We wove the threads so they would live to see the dawn!"*
+- **Chapter 150 — The Patch of the Lost Village:**
+  - The Human unbuttons his cuff, revealing a square of faded blue wool sewn into the sleeve.
+  - Touching it, Shanli and Ilyria experience the locked memory: a tiny coastal village from the 412th loop that Hobbs had to abandon when Darkness breached the coast.
+  - The Human: *"You forgot them because you had to keep marching. I picked up their threads so they wouldn't vanish completely."*
+- **Chapter 151 — The Tale of Harrow Street:**
+  - Brian steps forward into the firelight. He does not summon his White Rune; he pulls out his notebook of secret parables from Harrow Street.
+  - Brian reads a story about two feuding neighbors who silently worked together to put out a chimney fire during a winter storm without being ordered to.
+  - The Human listens in absolute silence, moved by Brian's clear-water soul—a boy who never lived a loop, yet understood ordinary grace.
+- **Chapter 152 — The Bridge of the Mortal:**
+  - Shanli speaks to The Human:
+    - *"I chose to stay mortal. But freedom without a tomorrow is just a cliff edge. If you tear down the Scriptorium, you don't free them—you abandon them to the dark."*
+  - The Human looks at Shanli with profound respect, seeing the living embodiment of mortal autonomy.
 
 ---
 
-### Act IV: The Trial of the Divergent World (Chapters 151–155)
-*Theme: Putting philosophy to the test in Veridia, preventing collapse without tyranny, and joint crisis response.*
+### Act IV: The Trial of the Divergent World (Chapters 153–157)
+*Theme: Collaborative disaster relief in Veridia, preventing collapse without tyranny, and the dam-keeper's choice.*
 
-- **Chapter 151 — The Fracturing River:**
-  - A sudden seismic tremor ripples from Veridia: the complete dissolution of causal guidance has caused the Great Siphon on the border river to fail, threatening to drown three downstream provinces.
-  - Neither side can afford to let millions drown to prove a philosophical point. The Human grabs his walking staff: *"Let's see if your threads or my chaos can hold up a dam."*
-- **Chapter 152 — Hands on the Stone:**
-  - The group arrives at the roaring river gorge in Veridia.
-  - Dax anchors the crumbling stone buttresses with his Bond-Anchor tethers, sharing the crushing hydraulic load across Brian's fluid Continuation light and The Human's unscripted inertia.
-  - The Human demonstrates his power in rescue: by negating the "inevitable" collapse equations, he forces falling boulders to bounce away into harmless gravel through sheer statistical defiance.
-- **Chapter 153 — The Scriptorium's Needle:**
-  - Ilyria stands atop the floodgates, weaving delicate silver threads not to command the waters, but to re-align the riverbed's natural gradient.
-  - Shanli coordinates the evacuation using real-time causal cartography, predicting mudslide vectors and guiding frightened villagers to high ground without imposing mental compulsion.
-- **Chapter 154 — The Choice of the Dam-Keeper:**
-  - At the flood control lever, an elderly mortal dam-keeper faces a fatal choice: sacrificing his life to seal the sluice, as ancient prophecy dictated.
-  - Brian and The Human reach the chamber together. Refusing to let prophecy claim another life, Brian cuts the rusted gears with his fluid white blade while The Human pulls the old man back.
-  - The old man lives. The prophecy is broken, yet the valley is saved—proving that an unscripted choice can achieve salvation without tragedy.
-- **Chapter 155 — The Silence in the Valley:**
-  - Morning breaks over the rescued province of Veridia.
-  - Mortals from both armies and the drowned villages work side-by-side, sharing bread and clearing silt.
-  - Looking out over the living valley, The Human turns to Hobbs and Ilyria: *"Perhaps there is a third way between a gilded cage and a storm."*
+- **Chapter 153 — The Fracturing River:**
+  - A seismic shockwave ripples from Veridia: the total absence of causal guidance causes the Great Siphon on the border river to buckle, threatening three provinces with catastrophic flooding.
+  - Neither side will let millions drown to prove a philosophical point. The Human grabs his staff: *"Let's see if your threads or my chaos can hold up a dam."*
+- **Chapter 154 — Hands on the Stone:**
+  - At the roaring river gorge, Dax drives his Bond-Anchor into the stone, creating golden structural braces to reinforce the crumbling buttresses.
+  - The Human demonstrates his unscripted authority: negating physical collapse equations so falling boulders bounce harmlessly into gravel through sheer statistical anomaly.
+- **Chapter 155 — The Scriptorium's Needle:**
+  - Ilyria weaves silver threads along the riverbed to restore natural gradients without forcing mental compulsion on the water.
+  - Shanli coordinates the evacuation of panic-stricken towns using real-time causal cartography.
+- **Chapter 156 — The Choice of the Dam-Keeper:**
+  - At the primary sluice gate, an elderly mortal dam-keeper prepares to sacrifice his life to drop the emergency lever, as ancient prophecy dictated.
+  - Brian and The Human arrive together. Refusing to allow another scripted death, Brian shears the rusted gears with his fluid white blade while The Human pulls the old man back.
+  - The old man lives. Prophecy is shattered, yet the valley is saved.
+- **Chapter 157 — The Silence in the Valley:**
+  - Dawn rises over the rescued valley; soldiers and villagers work side-by-side, sharing bread.
+  - The Human turns to Hobbs and Ilyria: *"Perhaps there is a third way between a gilded cage and a storm."*
 
 ---
 
-### Act V: The Unscripted Concord & The Parting Warning (Chapters 156–160)
-*Theme: Ratification of the Unscripted Margin, mutual respect, the parting prophecy of darkness, and return.*
+### Act V: The Unscripted Concord & The Parting Warning (Chapters 158–162)
+*Theme: Ratification of the sovereign margin, the letter to Harrow Street, the parting prophecy of darkness, and the return.*
 
-- **Chapter 156 — The Draft on the Campfire Sand:**
-  - Back at the Crossroads, Shanli takes a fresh parchment and, with Ilyria's silver ink and The Human's weathered quill, drafts the terms of a new cosmic treaty: **The Concord of the Unscripted Margin**.
-  - The terms establish a sovereign zone of the multiverse where the Grand Scriptorium is formally forbidden from casting causal threads or predetermining mortal fates.
-  - Mortals within this margin will live in absolute free will, with the Sigils providing only external perimeter defense against void abominations.
-- **Chapter 157 — The Seals of Three:**
-  - Ilyria presses the seal of the Fate Rune onto the parchment.
-  - The Human presses his bare, ink-stained thumb beside it.
-  - Hobbs signs not as the Absolute, but simply as *"Hobbs"*, sealing the treaty as an enduring law of reality.
-- **Chapter 158 — The Parting Gift:**
-  - Before departing, The Human snips a single silver-and-blue thread from his patched coat and hands it to Shanli:
+- **Chapter 158 — The Draft on the Campfire Sand:**
+  - Back at the Crossroads, Shanli drafts the terms of **The Concord of the Unscripted Margin** using Ilyria's silver ink and The Human's weathered quill.
+  - Designates a sovereign expanse of the multiverse exempt from causal scripts where mortals live in pure free will, protected externally by the Sigils.
+- **Chapter 159 — The Seals of Three:**
+  - Ilyria presses the seal of the Fate Rune.
+  - The Human presses his bare thumb into the ink.
+  - Hobbs signs simply as *"Hobbs"*, sealing the treaty into cosmic law.
+- **Chapter 160 — The Parting Gift:**
+  - The Human snips a single silver-and-blue thread from his coat and hands it to Shanli:
     - *"Keep this in your journal, cartographer. When a day comes where you feel like the walls are closing in, hold it. It will remind you that the next second is always unwritten."*
-  - Shanli bows her head in solemn gratitude, placing the thread between the pages of her investigation notes.
-- **Chapter 159 — The Whisper of the Deep Void:**
-  - The Human pulls his coat tight against the rising wind and turns to Hobbs with a grave, unsmiling gaze:
-    - *"We made peace today, Hobbs. But do not deceive yourself into thinking the others are satisfied. The Lord of Darkness has tasted the blood of your boundary, and The Unmoved is carving white marble chains that even your blade cannot cut without breaking what you love."*
-    - The Human warns that an existential strike is being prepared—one targeted directly at Hobbs's mortal anchors.
-- **Chapter 160 — The Lantern on the Scriptorium Spire (Book 6 Finale):**
-  - The expedition returns to Kethys through the silver gates.
-  - In the Grand Scriptorium, Scribe-Arbiter Vaelen catalogs the new treaty with sacred reverence.
-  - On the highest balcony of the Tapestry Spire, Ilyria, Shanli, Brian, and Dax stand together watching the stars.
-  - Shanli looks at Brian's notebooks, then at the vast cosmos: *"We have given them the right to choose their dawn."*
-  - Far across the dimensional seam, Hobbs stands alone on the balcony in the twilight, touching the dark seal beneath his collar, ready for the storm he knows is coming.
+- **Chapter 161 — The Letters on Harrow Street [Nova B-Plot]:**
+  - Perspective returns to Harrow Street in Calderis on Nova.
+  - Adaeze and Kesi find an unmarked envelope on their kitchen table, delivered through an invisible spatial seam by Hobbs: a modest stipend and a handwritten letter from Brian.
+  - Adaeze reads Brian's handwriting in the morning light, crying quiet, joyful tears, knowing her son is safe and walking a gentle path.
+- **Chapter 162 — The Whisper of the Deep Void (Book 6 Finale):**
+  - The expedition prepares to return to Kethys.
+  - The Human turns to Hobbs with a grave, parting warning:
+    - *"We made peace today, Hobbs. But do not deceive yourself. The Lord of Darkness has tasted the blood of your seam, and The Unmoved is carving chains for what you love. Nova's quarantine is thinning. They are looking for your home."*
+  - The gates open. Hobbs touches the dark seal beneath his collar, his jaw set in quiet resolve—directly setting the stage for **Book 7: *The Shattered Quarantine***.
 
 ---
 
-## 3. Continuity Verification & Knowledge Updates
+## 3. Continuity Verification & Next Volume Runway
 
-- **The Human's Status:** Fully recognized as an autonomous cosmic peer; non-aggressive toward the Sigils under the terms of the Unscripted Margin Concord.
-- **Shanli's Evolution:** Transitions from a reactive investigator to the primary causal cartographer and diplomat of the Seven Sigils, possessing an artifact of pure unscripted contingency.
-- **Brian's Progress:** Deepens his understanding of his Peaceful Loop identity; realizes that his writing is not a guilty distraction, but the spiritual foundation of his White Rune philosophy.
-- **Hobbs's Arc:** Confronts the guilt of the overwritten loops, finds catharsis through The Human's preserved memories, and reaffirms his commitment to protecting mortal agency.
-- **Next Volume Setup:** Direct narrative setup for **Book 7: *The Silent Threshold*** (Cassian Thorne, Warden Kaelen, Umbergate, and the creeping spatial consumption of **The Unbounded**).
+- **The Human's Status:** Fully recognized as an autonomous cosmic peer; non-aggressive under the terms of the Unscripted Margin Concord.
+- **Shanli's Arc:** Established as the primary diplomat and causal cartographer of the Sigils, carrying the unscripted thread keepsake.
+- **Brian's Arc:** Affirmation of his writer's soul and Peaceful Loop philosophy.
+- **Nova Bridge:** Calderis University's discovery of the quarantine and the arrival of Brian's letter directly connect the cosmic narrative back to Nova's mortal reality.
+- **Next Volume Setup:** Direct launchpad for **Book 7: *The Shattered Quarantine*** (Brian, Shanli, and Dax returning to Nova to confront the leak, Director Vance's authoritarian crackdown, and an Ancient's creeping infiltration of mortal politics).
