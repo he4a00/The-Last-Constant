@@ -88,8 +88,20 @@
 
 ---
 
-## Phase 8: Book 6 — The Human (Chapters 135+)
+## Phase 8: Book 6 — The Unscripted Thread (Chapters 135–162)
 
 | Sequence | Events | Chapters |
 | :--- | :--- | :--- |
-| **The Outer Margin Expedition** | The Sigils move toward the far boundary of reality to confront the Third Ancient: **The Human**, an unyielding ascended mortal who challenges the Absolute's order. | Ch. 135+ |
+| **The Fraying Tapestry & The Window in the Sky** | Vaelen discovers blank margins in Scriptorium ledgers; Wren Castellan and Idris Achebe at Calderis discover Nova's 32-mile artificial quarantine; Scriptorium council convenes; Brian comforts Hobbs on Kethys balcony regarding the loops; Shanli challenges Ilyria on destiny vs. free will; expedition crosses the Great Silver Fence into the Frayed Margins. | Ch. 135–140 |
+| **The Desert of Unspun Days & The Phantoms** | The party treks across the gray syllable dunes; encounters Echo farmer Hal from Loop 214 mending phantom fences; Director Vance raids Calderis; Farrow and Theobald hold the line; Shanli navigates by mortal decision density; the party observes two armies in Veridia dropping pikes to share sausage and cheese; smoke spotted at the Crossroads. | Ch. 141–146 |
+| **The Campfire of the Two Wanderers** | Meeting The Human; Hobbs shares Sena's caraway brown bread; debate over predetermined scripts vs. chaotic free will; The Human shows the indigo wool patch of Cape Rowan (Loop 412); Brian reads his Harrow Street parable of the chimney fire, moving The Human to tears; Shanli articulates mortal agency; seismic shockwave from Veridia dam failure. | Ch. 147–152 |
+| **The Crisis of the Great Siphon** | The company races to the Great Siphon on the River Lys; Dax anchors the dam buttress with eighty Bond-Anchor cables; The Human negates a 400-ton falling boulder into harmless gravel; Shanli bridges the telegraph wire with causal resonance to alert 40 villages; armies and villagers build levees together; Brian and The Human break rusted sluice gears with fluid Continuation light, saving dam-keeper Tobias and shattering ancient sacrifice prophecy; dawn over peaceful valley. | Ch. 153–157 |
+| **The Concord of the Unscripted Margin & Parting Warning** | Shanli drafts the Concord; sealed by Ilyria (Fate Rune), The Human (ink-stained thumbprint), and Hobbs (*Hobbs*); The Human gifts Shanli an unscripted silver-and-blue thread; Adaeze and Kesi receive Brian's letter and 90 silver guilders on Harrow Street; The Human warns Hobbs that Lord of Darkness and The Unmoved are targeting Nova's thinning quarantine and Harrow Street; Hobbs vows to defend his home; gates of Kethys lock firm. | Ch. 158–162 |
+
+---
+
+## Phase 9: Book 7 — The Shattered Quarantine (Chapters 163–192)
+
+| Sequence | Events | Chapters |
+| :--- | :--- | :--- |
+| **Return to Nova & The Gathering Storm** | The companions return to Nova to confront the thinning atmospheric ceiling, Director Vance's authoritarian crackdown in Aurence, and the encroaching infiltration of The Unmoved and the Lord of Darkness targeting Harrow Street. | Ch. 163+ |
