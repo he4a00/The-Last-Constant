@@ -35,7 +35,7 @@
 >   - **Books 16+ (Saga 4: The Odyssey of Scattered Stories):**
 >     - The grand, open-ended multi-volume horizon where existence thrives without a hidden god, Ancients live autonomous mortal-scaled lives, and the Seven Sigils lead an epic cosmic odyssey into the uncharted World of Scattered Stories to bring Hobbs home.
 >     - **Nova's Cosmic Destiny (Locked Canon Ruling):** Nova stands proudly as the Seventh Core Mortal Realm of the Concord of the Hearth, its scholars and citizens exploring the stars alongside the Sigils.
->     - **The Noble Lie of the Absolute (Locked Master Climax):** Hobbs told the cosmos he was erasing reality so they would unite and fight for life; his supreme sacrifice was erasing himself, apologizing for eternity by giving existence the freedom to choose its own dawn.
+>     - **The Noble Lie of the Absolute (Locked Master Climax — Strictly Concealed until Book 15):** Hobbs lied to the entire cosmos about destroying existence, letting them believe total oblivion was coming so they would unite and fight for life. **No character knows the truth until the final seconds of Book 15.** His supreme sacrifice was erasing himself alone, freeing existence forever from the Cosmic Balance Law and leaving his friends in stunned, weeping awe as he drifts into the World of Scattered Stories.
 
 ---
 

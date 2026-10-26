@@ -42,12 +42,11 @@
    - The announcement hits like a cosmic thunderbolt: the Sigils are in tears, the mortal delegates are frozen in horror, and the Ancients are thrown into turmoil.
    - The summit shatters in panic as Hobbs steps into the void to begin the countdown to dissolution.
 
-6. **The Ultimate Plot Twist (Locked Master Canon):**
-   - **Hobbs was lying about destroying existence.**
-   - Erasing the "system" does NOT mean destroying mortal worlds or killing life. **Erasing the system means erasing HOBBS.**
-   - Hobbs intends to sacrifice himself completely—dissolving his own existence so the universe is finally freed from the rigid Cosmic Balance Law.
-   - With Hobbs gone, the Ancients will be freed from being forced opposites to live their own autonomous lives, the Sigils will keep their Runes as guardians, and mortal worlds will thrive in an open, unscripted multiverse.
-   - Hobbs's final destination is **The World of Scattered Stories**, setting the grand runway for **Books 11–15** and the new horizon of **Book 16+**.
+6. **The Ultimate Plot Twist (Locked Master Canon — Strictly Concealed until Book 15 Climax):**
+   - **The Absolute Noble Lie:** Hobbs is lying to the entire cosmos about destroying existence. Erasing the "system" does NOT mean destroying mortal worlds or killing life—**erasing the system means erasing HOBBS himself.**
+   - **LOCKED MANDATE — TOTAL SECRECY:** **No one in existence can know or suspect the truth.** Not Shanli, not Brian, not the Six Sigils, and not the Ancients.
+   - Every character genuinely believes Hobbs is about to erase the entire universe into quiet oblivion. Their desperate, agonizing war across Books 11–15 is fueled by the absolute conviction that all reality is facing extinction.
+   - The truth is revealed ONLY in the final minutes of **Book 15**: Hobbs speaks his loving, heartbreaking farewell, reality braces for annihilation... and then Hobbs dissolves alone into **The World of Scattered Stories**, leaving existence intact, transformed, and free. The sacrifice hits with crushing, tearful weight because they thought they were saving the universe, only to realize Hobbs died so they could truly live.
 
 ---
 
@@ -168,13 +167,13 @@
 - **Chapter 271 — The Looming Dark:**
   - The sky over Nova and the Seven Worlds turns twilight-violet as the outer boundary seals begin to unravel.
   - Mortals on Harrow Street, Calderis, and the floating terraces look up at the fading stars, holding hands and lighting lanterns.
-- **Chapter 272 — Shanli's Discovery:**
-  - In the Grand Scriptorium, Shanli studies the fraying causal threads of Hobbs's decree.
-  - She notices an impossible mathematical anomaly in the erasure equations: the energy signatures of the mortal worlds are NOT decaying!
-  - Shanli whispers in breathless realization: *"He isn't erasing us... He's erasing himself."*
-- **Chapter 273 — The Secret of the Noble Lie:**
-  - Shanli tells Brian and Dax the truth: Hobbs lied to make them fight. If they don't reach him in time, Hobbs will permanently disappear into **The World of Scattered Stories**, leaving existence behind without its creator.
-  - Brian clenches his fists: *"We aren't letting him die alone."*
+- **Chapter 272 — The Clock of the Unwritten:**
+  - In the Grand Scriptorium, Shanli and Scribe-Arbiter Vaelen desperately analyze the causal threads of Hobbs's decree, searching for any flaw, mathematical loophole, or escape clause.
+  - The results are devastating: the countdown to total cosmic dissolution is absolute, flawless, and ticking downward with unyielding mathematical certainty. There is no trick. Reality has entered its final twilight.
+- **Chapter 273 — The Vow on the Threshold:**
+  - Brian, Dax, and Shanli stand together on the balcony of the Door-World, watching the fading stars over Nova and the Seven Worlds.
+  - Dax grips the stone balustrade, tears in his eyes: *"He walked our streets. He drank our bitter tea. He doesn't get to erase this sky just because it hurts."*
+  - Brian raises his fluid Continuation blade, eyes ablaze with fierce, desperate resolve: they will march to the origin convergence point, breach every barrier, and stop their creator with everything they have.
 - **Chapter 274 — The Horn of the Seven Gates (Book 10 Finale):**
   - The great war horns of the Concord sound across the Convergence Door-World.
   - The Seven Sigils, mortal armies, and The Human march through the central gate into the raging void storm.
@@ -184,11 +183,14 @@
 
 ## 3. Continuity Verification & Multi-Volume Horizon (Books 11–15+)
 
-- **Book 10 Status:** The calm before the storm; Nova integrated into the Concord; Hobbs's sovereign decree issued; The Noble Lie revealed to Shanli.
+- **Book 10 Status:** The calm before the storm; Nova integrated into the Concord; Hobbs's sovereign decree issued; the universe truly believes total extinction is coming.
 - **The Grand 5-Book Arc (Books 11–15+):**
-  - **Book 11: *The War of the Three Fronts*:** The Sigils and mortal armies fight through The Undethroned's predatory horde and Darkness's twilight sentinels.
-  - **Book 12: *The Sundered Thresholds*:** Breaching the inner barriers; autonomous Ancients begin reclaiming their individual identities.
-  - **Book 13: *The March on the Convergence*:** The combined mortal and cosmic forces arrive at the origin convergence point where Hobbs is enacting the dissolution.
-  - **Book 14: *The Clear Water and the Noble Lie*:** Brian, Shanli, Dax, and the Six Sigils reach Hobbs; the emotional confrontation; convincing Hobbs through love and parables, but Hobbs enacts the final severance of the system to permanently free them from the balance law, dissolving into **The World of Scattered Stories**.
-  - **Book 15: *The Eternal Dawn*:** The aftermath; the universe survives, free and transformed; the Ancients are autonomous; the Sigils govern with the Concord; the final vow to venture into the World of Scattered Stories.
+  - **Book 11: *The War of the Three Fronts*:** The Sigils and mortal armies fight through The Undethroned's predatory horde and Darkness's twilight sentinels to stop the countdown.
+  - **Book 12: *The Sundered Thresholds*:** Breaching the inner barriers; realms collapsing as mortals fight desperately to save their existence.
+  - **Book 13: *The March on the Convergence*:** The combined mortal and cosmic forces arrive at the origin convergence point where Hobbs stands ready to extinguish the light.
+  - **Book 14: *The Stand Before the Absolute*:** Brian, Shanli, Dax, and the Six Sigils reach Hobbs; an agonizing, tearful confrontation where they plead for existence with parables and memories, believing these are their final breaths.
+  - **Book 15: *The Shattered Constant & The Eternal Dawn*:** 
+    - The countdown reaches zero. The Sigils brace for oblivion as Hobbs speaks his loving, heartbreaking farewell.
+    - **THE MASTER REVEAL:** The light flashes... and Hobbs dissolves alone! The universe does NOT end; existence remains, freed forever from the Cosmic Balance Law.
+    - The crushing, tearful realization that Hobbs took non-existence onto himself so they could live. Hobbs drifts into **The World of Scattered Stories**. The Sigils make their eternal vow: *"He spent an eternity saving us. Now, we are going to find him and bring him home."*
   - **Books 16+: *The Odyssey of Scattered Stories*:** The sprawling open-ended multi-volume horizon where the Sigils search the infinite unwritten loops to find Hobbs and bring their friend home.
