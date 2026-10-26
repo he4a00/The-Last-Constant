@@ -80,3 +80,4 @@ Far beyond the outer boundaries of Nova's cosmos, past the Convergence Point and
 - [factions-and-organizations.md](factions-and-organizations.md) — Cosmic factions, Nova institutions, and Okehuang's Court.
 - [cultures-and-societies.md](cultures-and-societies.md) — Everyday life on Nova, academic culture at Calderis, and inter-world contrasts.
 - [terminology.md](terminology.md) — Canonical lexicon and strict naming locks.
+- [the-world-of-scattered-stories.md](the-world-of-scattered-stories.md) — The hyper-cosmic setting of Saga 4, the Hall of Unwritten Mirrors, Glass-Resonance, and the Four Regional Sovereigns.
