@@ -187,4 +187,15 @@
 
 | Sequence | Events | Chapters |
 | :--- | :--- | :--- |
-| **The Ascent of the Spiral** | Brian and the five companions ascend the Staircase of White Light, passing through the accumulated strata of the eight cycles; confronting Hobbs at the summit; the battle of philosophies over the Noble Lie and mortal free will as the 72-hour countdown expires. | Ch. 359–386 |
+| **The Foot of the Needle & The Ascent of Memory** | The nine companions begin the climb up the Staircase of White Light at 72 hours; Sena gives caraway bread; weightlessness anchored by Adaeze's ticking pocket watch at 60 hours; acoustic vibration ceases at 48 hours, bridged by Ilyria's silver threads and Ryo's loop 104 dagger; white static navigated by Brian's calcium chalk line at 36 hours; phantom grief of 412 loops resisted by Selwyn's caraway seeds and Umbergate songs at 28 hours; air condenses into marble Niang at 20 hours; Shanli writes *"We are still here. We are still nine"*; companions cross into the Chamber of the Absolute at 16 hours. | Ch. 359–365 |
+| **The Weeping God & The Counter-Testimony** | Hobbs names their earliest loop identities; arraigns the Rune system as an engine of eternal friction; Shanli lays her notebook and Ryo lays the cherry-wood dagger at Hobbs's boots; Brian offers Sena's caraway bread, touching Hobbs's soul; Hobbs stands, activating manual dissolution gestures; the Six Sigils' combined assault stops three inches from his coat and rebounds. | Ch. 366–372 |
+| **The Titan Burden & The Broken Weapon** | Shanli deduces the Axiom of Ontological Precedence; Dax tethers his mortal body to Hobbs's coat, absorbing Niang until his collarbones shatter; Ryo strikes with *Cold Mercy*, catching Hobbs's falling tear on the steel; Brian perceives Hobbs's soul as an ocean of grief; Brian's spirit sword shatters against the dissolution core; Hobbs catches Brian's wrist to give him painless sleep; Corvo and Cassian break the grip; companions link hands in an unbroken ring; Shanli deduces the Sevenfold Synthesis. | Ch. 373–379 |
+| **The Prismatic Chord & The Final Stance (Book 14 Finale)** | The Six Sigils channel their domains into Brian's Clear-Water Soul; the six colors synthesize into the **Prismatic Chord** (a spear of pure origin light carrying Absolute power); friction of Absolute power shatters the dissolution sphere; spear strikes the Dark Mask of Restraint, cracking it down the center and exposing Hobbs's weathered mortal face and weeping eye; Hobbs recognizes his equals, finalizes his secret Noble Lie (to absorb the dissolution onto himself alone), and whispers *"Show me the end of our story"*; Brian launches the final strike at T-minus 8 minutes, launching Book 15: *The Last Constant*. | Ch. 380–386 |
+
+---
+
+## Phase 17: Book 15 — The Last Constant (Chapters 387–414 — SAGA 3 CLIMAX & GRAND FINALE)
+
+| Sequence | Events | Chapters |
+| :--- | :--- | :--- |
+| **The Strike, The Unveiling, and The Hearth** | The Prismatic Chord strikes Hobbs's chest; Hobbs attempts self-erasure; Brian and the companions uncover the Noble Lie and refuse the sacrifice; Continuation anchors Hobbs into mortality; the World Ruler system dissolves; dawn rises over Harrow Street with no more gods, only family. | Ch. 387–414 |
