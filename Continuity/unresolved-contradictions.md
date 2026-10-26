@@ -72,6 +72,30 @@
   - The being like Okehuang whom the veteran **Corven** met in his youth (Ch. 47) was **one of the other Six Sigils (`World Rulers`)**.
   - The entity who left the **"pulled stitch"** in Nova's sky on Seeding Night 41 years ago (Ch. 9) and tipped off Ithar about Nova (Ch. 28) is **the Lord of Darkness**.
 
+### Resolution 11: Hobbs's Memory During the 412 Loops (Voluntary Metaphysical Amnesia)
+- **The Potential Conflict:** If Hobbs was an innate Absolute born in the World of Scattered Stories who broke out to enter Nova's reality, how did he endure 412 loops of mortal death without using omnipotence?
+- **Locked Author Canon:**
+  - Hobbs **voluntarily sealed away his Absolute memories, omnipotence, and identity** before diving into the shard. He refused to treat mortals as pets or puppets; he chose to live, bleed, and suffer as an authentic mortal boy alongside his childhood friends (Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo).
+  - In the 412th loop (*The Hesitation on the Broken Hill*), the catastrophic trauma of Ryo's family slaughter shattered Hobbs's mortal vessel, cracking the seal and fully awakening his dormant Absolute nature.
+
+### Resolution 12: Vision of Two Eras in the Shard (Timeless Tapestry of Realities)
+- **The Potential Conflict:** In the Scattered World, Hobbs's vision before breaking out showed both three laughing university students (Brian, Shanli, Dax at Calderis) and six warriors weeping over a tomb (the ancient loop era), which occurred thousands of years apart.
+- **Locked Author Canon:**
+  - Viewed from outside the dimensional frame, a glass shard contains the entire non-linear timeline of that universe. Hobbs saw non-linear cross-sections of the shard and fell in love with both eras, understanding that to reach the peaceful university lawn with Brian, Shanli, and Dax, he first had to walk through 412 loops of blood with Ryo and the Six.
+
+### Resolution 13: Why the Four Sovereigns Didn't Attack Earlier (The Cosmic Beacon of Dissolution)
+- **The Potential Conflict:** If Hobbs broke out against the forbidden law, why didn't the Four Sovereigns attack or erase Nova while Hobbs was living through the loops?
+- **Locked Author Canon:**
+  - While Hobbs lived inside Nova's universe, his divine presence was contained within its internal reality, cloaking it among millions of floating shards.
+  - In Book 15, Hobbs's total dissolution generated a colossal shockwave of Absolute power that ripped across the mirror floor like a supernova beacon, exposing Nova's coordinates and causing Hobbs to reform right beside it.
+
+### Resolution 14: Origin of Niang (Concept vs. Ash-Forged Cleaver) & The Dark Mask in Saga 4
+- **The Potential Conflict:** If Hobbs had Niang when breaking out of the Scattered World, how was Niang forged from the ash of the 412th loop?
+- **Locked Author Canon:**
+  - Before entering the loops, Hobbs possessed the primordial First Tongue root of Stillness (`Niang`) as raw conceptual authority, which he used in the initial breakout.
+  - The physical, broad curved cleaver wrapped in gold was forged at the end of Loop 412 from the literal blood, ash, and soil of Ryo's tragedy, carrying mortal sorrow back into the mirror world as his weapon in Saga 4.
+  - The Dark Mask was permanently shattered in Book 15 by the 7-Rune spear; in Saga 4, Hobbs is completely unmasked and unsealed, fighting with his bare face and 100% of his power.
+
 ---
 
 ## 2. Intentionally Unresolved Mysteries (Reserved for Future Chapters)
