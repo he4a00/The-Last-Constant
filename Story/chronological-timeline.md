@@ -115,4 +115,16 @@
 
 | Sequence | Events | Chapters |
 | :--- | :--- | :--- |
-| **Beyond the Nursery Rim** | Departure from Nova into the deep northern reaches of the cosmos; confronting the encroaching freeze of The Unmoved and the entropic dissolution of The Unbounded; defending the border hearth-worlds of the Concord. | Ch. 191–218 |
+| **The Polar Threshold & Umbergate** | Breakfast on Harrow Street; passing northern gate at 52°N; arrival at Umbergate; meeting Cassian Thorne (Void Rune); first waves of mortal void-refugees; council on the dual-Ancient threat; saving Kaelen's Drift from the Glacial Siphon. | Ch. 191–196 |
+| **The Siege of Thessary & The Suture** | Deployment to Thessary; meeting Corvo Ashwake (Form Rune); creeping petrification of the southern plains; Brian thaws Corvo with living water; Dax anchors quicksilver core with 120 Bond-Anchor cables; Shanli maps entropic fog of Mor-Vann; Brian and Corvo sever Suture Nexus; tea by Corvo's shifting forge; Brian carves oak strainer; refugee flotilla blockaded. | Ch. 197–202 |
+| **The Refugee Flotilla & The Cold Parley** | Evacuation of Eridian straits; Brian thaws central ice channel; Brian walks freezing hull of Sovereign Dawn with Continuation light; Dax, Cassian, and Corvo hold Needle of Kael against 300 dreadnoughts; Shanli serves soup in cargo hold and receives stag-horn sunflower button; parley with Rime-Sovereign and Fluid Maw; Hobbs dissolves their slate tablet with pipe smoke and banishes avatars. | Ch. 203–208 |
+| **The Battle of the Null Rift & The Great Thaw** | Mobilization of Sigils; Hobbs tasks Brian with field leadership; assault on Nadir-Thule; Dax anchors planetoid core; Corvo breaches six permafrost shells; Shanli dissolves entropic storm with The Human's thread; Brian duels Frostbound Sovereign, disarming him with water; Brian and Cassian sever Axis of Nullity; the Great Thaw across seven systems; triumphant return to Umbergate. | Ch. 209–214 |
+| **The Hearth on the Rim & The Web of Whispers (Book 8 Finale)** | Ten thousand refugee ships return home; rest in Umbergate's hanging gardens; Cassian toasts Brian as Carpenter of the Hearth; signing Annals of the Northern Thaw; Brian writes letter home to Adaeze and Kesi; midnight on battlements; Hobbs detects Hive Lullaby of The Undivided infiltrating Ilmere, launching Book 9. | Ch. 215–218 |
+
+---
+
+## Phase 11: Book 9 — The Web of Whispers (Chapters 219–246)
+
+| Sequence | Events | Chapters |
+| :--- | :--- | :--- |
+| **The Eastern Infiltration & The Hive Lullaby** | Departure from Umbergate into the eastern quadrant; psychological espionage and archival defense against The Undivided; rescuing Selwyn Vask (Mind Rune) in Ilmere; Dax's neural firewall; The Symphony of the Imperfect. | Ch. 219–246 |

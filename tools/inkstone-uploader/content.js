@@ -22,7 +22,27 @@
       name: 'Inkstone',
       color: '#1a1a2e',
       hint: 'Click <strong>Create Chapter</strong> first, then load your <strong>.md</strong> files.',
-      getTitleEl: () => document.querySelector('.input_title--plhUv, input[placeholder="Title Here"]'),
+      getTitleEl: () => {
+        // 1. Try known specific selectors
+        const specific = document.querySelector(
+          '.input_title--plhUv, [class*="input_title"], input[placeholder="Title Here"], input[placeholder*="Title" i], input[placeholder*="title" i], [class*="titleInput" i], [class*="chapterTitle" i], input[name="title" i], input[id*="title" i]'
+        );
+        if (specific) return specific;
+
+        // 2. Fallback: find any visible input with title/chapter in placeholder, class, or id
+        const inputs = Array.from(document.querySelectorAll('input[type="text"], input:not([type])'));
+        for (const input of inputs) {
+          const ph = (input.placeholder || '').toLowerCase();
+          const cls = (input.className || '').toLowerCase();
+          const id = (input.id || '').toLowerCase();
+          if (ph.includes('title') || ph.includes('chapter') || cls.includes('title') || id.includes('title')) {
+            return input;
+          }
+        }
+
+        // 3. Last fallback: first visible text input in the main content container
+        return inputs.find(i => i.offsetParent !== null && i.clientHeight > 20) || null;
+      },
       // Inkstone: one TinyMCE editor, target it by active editor
       getBodyEditor: () => {
         if (typeof tinymce === 'undefined') return null;
@@ -490,12 +510,36 @@
     const delay = parseInt(document.getElementById('icu-delay').value) || 2000;
     if (PLATFORM === 'royalroad') setupRoyalRoadUnloadSave();
 
+    // Check if on Inkstone overview page and need to click Create Chapter first
+    if (PLATFORM === 'inkstone' && !cfg.getTitleEl()) {
+      const createBtn = Array.from(document.querySelectorAll('button, a'))
+        .find(el => {
+          const t = el.textContent.trim().toUpperCase();
+          return t.includes('CREATE CHAPTER') || t.includes('NEW CHAPTER');
+        });
+      if (createBtn) {
+        log('  🆕 Detected overview page. Auto-clicking "Create Chapter"...');
+        createBtn.click();
+        log('  ⏳ Waiting for editor to open...');
+        try {
+          await waitFor(() => cfg.getTitleEl() !== null, 8000);
+          await sleep(1000);
+        } catch {
+          log('  ⚠ Could not auto-open editor. Please click "Create Chapter" manually first.');
+        }
+      }
+    }
+
     while (currentIndex < files.length) {
       if (stopRequested) { log('⏹ Stopped.'); break; }
       markFileActive(currentIndex);
 
       const ok = await fillChapter();
-      if (!ok) { markFileDone(currentIndex, false); currentIndex++; continue; }
+      if (!ok) {
+        markFileDone(currentIndex, false);
+        log('  ❌ Stopped: Could not find editor fields. Please click "Create Chapter" to open the editor, then retry.');
+        break;
+      }
 
       await sleep(600);
 
