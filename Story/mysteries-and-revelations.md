@@ -121,6 +121,11 @@
 | **115. Nova's Jokin Artillery Batteries** | Wren Castellan and Calderis engineers deploy pneumatic high-velocity Jokin artillery on star-stone platforms, proving mortal technology can stand shoulder-to-shoulder with godlike warriors in cosmic war. | **Wren, Farrow, Concord:** Book 11 Act I. | Book 11 |
 | **116. Dax's Titan Tethers** | Dax drives his Bond-Anchor into bedrock, projecting miles-long copper-gold tethers that link entire armies across a three-mile front, absorbing and redistributing concussive kinetic blasts. | **Dax, Amyas:** Book 11 Act II. | Book 11 |
 | **117. Ryo's Cold Mercy** | Ryo executes enemy warlords with clinical, transcendent Destruction not in screaming wrath for Aoi and Yuna, but with quiet sorrow to protect tomorrow's children. | **Ryo, Undethroned:** Book 11 Act III. | Book 11 |
+| **118. The Labyrinth of Inner Thresholds (Book 12)** | The surreal non-Euclidean buffer zone guarding the Origin Convergence, constructed from physical remnants and memory corridors of the thousands of loops Hobbs lived through. | **Sigils, Brian, Dax, Shanli:** Book 12. | Book 12 |
+| **119. The Crisis of the Opposite (Amalgam Redemption)** | As the balance system frays, The Amalgam realizes its forced fusion was an echo of Hobbs's loneliness; Dax & Amyas's Bond-Anchor grants selfhood to its souls, transforming it into an autonomous entity of light. | **Amalgam, Dax, Amyas:** Book 12 Act III. | Book 12 |
+| **120. Brian's Untainted Compass** | Having no overwritten past deaths, Brian's Peaceful Loop soul is immune to memory hallucinations, guiding the Six Sigils safely through the ruins of their past deaths. | **Brian, Sigils:** Book 12 Act I & II. | Book 12 |
+| **121. Ryo's Chipped Dagger (Loop 104)** | Ryo confronts the phantom of his loop 104 self who died holding a broken sword, closing the phantom's eyes and taking its chipped dagger as a sacred symbol of endurance. | **Ryo:** Book 12 Act II. | Book 12 |
+| **122. The Phantom of the Final Loop (The Embrace)** | The gate to the Origin Convergence is guarded by a colossal manifestation of Hobbs's accumulated grief; defeated when the Sigils embrace the weeping phantom with tears and forgiveness. | **Hobbs's Phantom, Sigils, Brian:** Book 12 Act V. | Book 12 |
 
 ---
 

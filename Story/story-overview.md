@@ -28,7 +28,7 @@
 >   - **Book 10 (Ch. 247–274):** *The Sovereign Concord* (The Grand Cosmic Summit at the Neutral Spire — Full ratification of the Nova Protocol; Ryo's parley with The Undethroned; The Human as referee; Hobbs's sovereign announcement of system dissolution; the Three-Way Ancient Fracture).
 >   - **Books 11–15 (Saga 3: The Great Sundering & The Noble Lie):**
 >     - **Book 11 (Ch. 275–302):** *The War of the Three Fronts* (The Sigils and mortal armies fight through The Undethroned's panic-stricken hordes and Darkness's twilight sentinels).
->     - **Book 12:** *The Sundered Thresholds* (Breaching the inner boundaries; autonomous Ancients begin reclaiming their independent destinies).
+>     - **Book 12 (Ch. 303–330):** *The Sundered Thresholds* (Breaching the inner boundaries; autonomous Ancients begin reclaiming their independent destinies).
 >     - **Book 13:** *The March on the Convergence* (The united mortal and cosmic forces arrive at the origin convergence point where Hobbs is enacting the dissolution).
 >     - **Book 14:** *The Clear Water and the Noble Lie* (Brian, Shanli, Dax, and the Six Sigils reach Hobbs; discovering that erasing the system means erasing Hobbs himself).
 >     - **Book 15:** *The Shattered Constant & The Eternal Dawn* (Hobbs delivers his deeply personal, tear-soaked farewell to each of his companions individually—Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo, Dax, Shanli, and Brian—before dissolving alone in blinding light; existence survives intact as Hobbs takes non-existence onto himself, drifting into the secret World of Scattered Stories).
