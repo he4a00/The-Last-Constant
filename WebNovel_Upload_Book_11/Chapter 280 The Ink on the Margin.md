@@ -1,4 +1,4 @@
-# Chapter 280: The Ink on the Margin
+﻿# Chapter 280: The Ink on the Margin
 
 The Frayed Margins did not have a horizon. 
 
@@ -61,3 +61,4 @@ Act One of the war had drawn to a close.
 Across the cosmos, the battle lines were irrevocably drawn. At the Red Rift, Wren’s cannons were thundering against the screaming demonic hordes of The Undethroned; in the Twilight Marches, Cassian’s iron barges were grinding through the silent frost of Darkness; and here, on the Frayed Margins, the mortal mind had arrived to challenge the first absolute law of the universe.
 
 The clock of the unwritten ticked downward. Twenty-eight days remained.
+

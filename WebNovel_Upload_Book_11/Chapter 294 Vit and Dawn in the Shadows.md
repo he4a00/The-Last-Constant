@@ -1,4 +1,4 @@
-# Chapter 294: Vit and Dawn in the Shadows
+﻿# Chapter 294: Vit and Dawn in the Shadows
 
 The ravine of black shale on the southeastern flank of the Twilight Marches was colder than a butcher’s cellar in midwinter.
 

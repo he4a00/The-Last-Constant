@@ -1,4 +1,4 @@
-# Chapter 277: Guns on the Star-Stone
+﻿# Chapter 277: Guns on the Star-Stone
 
 The Red Rift along the Obsidian Border did not resemble any landscape of the civilized mortal worlds. It was an immense, jagged plateau of black volcanic basalt, jutting out over an abyss eighty leagues deep where rivers of molten iron and boiling sulfur churned through the darkness like the exposed veins of a dying planet. The air smelled of sulfur dioxide, scorched rock, and the greasy, suffocating soot of ancient demonic slag.
 
@@ -61,3 +61,4 @@ It was the synchronized, rhythmic thudding of ten thousand war drums made of str
 Wren Castellan raised her brass speaking-trumpet to her lips.
 
 "Battery one through thirty!" she screamed into the gale. "Load canister! Prime the pneumatic valves! Target the lower shelf!"
+

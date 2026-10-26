@@ -1,4 +1,4 @@
-# Chapter 296: The Key of Free Will
+﻿# Chapter 296: The Key of Free Will
 
 The hairline fracture in the adamantine block was not a mechanical failure; it was a conceptual hemorrhage.
 

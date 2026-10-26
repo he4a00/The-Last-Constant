@@ -1,4 +1,4 @@
-# Chapter 276: The Three-Fold War Council
+﻿# Chapter 276: The Three-Fold War Council
 
 The subterranean war room of the Convergence Door-World was carved directly from the basalt bedrock beneath the fleet moorings, fifty fathoms below the asteroid's surface. 
 
@@ -63,3 +63,4 @@ The young man from the Low Valley stood with his plain iron sword resting vertic
 Brian drew his sword half an inch, the steel flashing with a brilliant, soothing white light that pushed the shadow from the room.
 
 "Thirty days," Brian said, his voice ringing with quiet, absolute certainty. "Let every man take his post. The Concord advances."
+

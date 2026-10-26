@@ -1,4 +1,4 @@
-# Chapter 290: Cold Mercy
+﻿# Chapter 290: Cold Mercy
 
 The movement of General Malakor was faster than the human eye could process.
 

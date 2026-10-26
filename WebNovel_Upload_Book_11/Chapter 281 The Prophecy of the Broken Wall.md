@@ -1,4 +1,4 @@
-# Chapter 281: The Prophecy of the Broken Wall
+﻿# Chapter 281: The Prophecy of the Broken Wall
 
 The silver ditch that separated the vellum causeway from the First Causal Gate was only two cubits wide, but it contained the metaphysical depth of an uncrossable chasm. 
 
@@ -71,3 +71,4 @@ Shanli let out a breathless, half-hysterical laugh that turned into a fierce, tr
 "Front Three!" Shanli shouted, her voice ringing across the ink pools like a bugle call. "Deploy the light infantry! Advance into the breach!"
 
 Behind her, Kethys archers unlimbered their yew bows with joyous battle cries, while Calderis mechanics hoisted their survey transits, surging through the shattered gate into the open road ahead.
+

@@ -1,4 +1,4 @@
-# Chapter 282: The Unscripted Charge
+﻿# Chapter 282: The Unscripted Charge
 
 The shattering of the First Causal Gate did not leave an empty road; it opened a turbulent, five-league corridor where the unraveled threads of discarded time thrashed like severed telegraph wires in a winter gale.
 

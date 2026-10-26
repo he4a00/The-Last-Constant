@@ -1,4 +1,4 @@
-# Chapter 275: The Crimson Sky over Nova
+﻿# Chapter 275: The Crimson Sky over Nova
 
 The probability barometers in the central observatory of Calderis did not measure atmospheric pressure. They were delicate, mercury-filled instruments of blown glass and calibrated bronze, designed by the early natural philosophers of Planet Nova to register the metaphysical tension of the planetary envelope.
 
@@ -63,3 +63,4 @@ It was not a hymn of divine praise or a march of imperial conquest. It was the o
 The sound carried across the water, echoing off the stone warehouses and rising toward the stars.
 
 The universe was counting down to its death. But on Planet Nova, the mortals had just picked up their tools.
+

@@ -1,4 +1,4 @@
-# Chapter 297: Brian's Thrust
+﻿# Chapter 297: Brian's Thrust
 
 When Brian drew his sword, the sound of the steel leaving its scabbard was not a metallic shriek, but a low, liquid murmur like water rushing over smooth river pebbles on an April morning.
 

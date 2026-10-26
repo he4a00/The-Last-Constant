@@ -159,8 +159,20 @@
 
 ---
 
-## Phase 14: Book 12 — The Origin Core (Chapters 303–330)
+## Phase 14: Book 12 — The Sundered Thresholds (Chapters 303–330)
 
 | Sequence | Events | Chapters |
 | :--- | :--- | :--- |
-| **The Labyrinth of the Primary Seam** | Navigating the non-Euclidean causeways and the Three Bridges beneath the core; confronting the primal defense automata; racing against the accelerating countdown to reach the base of the cosmic hourglass. | Ch. 303–330 |
+| **The Sea of Forgotten Footsteps** | The expedition enters the Labyrinth of Inner Thresholds; Cassian confronts the memory of loop 312 where young Hobbs wept over his dying body; Brian's Continuation light heals the trauma; Dax and Amyas link red-quartz thumb rings, creating an amber tether-net that anchors forty thousand minds against temporal shear. | Ch. 303–308 |
+| **The Ghosts of the Seven Loops** | Ryo closes the eyes of his dead loop 104 self and takes the chipped cherry-wood dagger; Ilyria releases severed fate-threads while Shanli records names into the eternal ledger; Selwyn embraces loop 220, learning the mind was made to love; Corvo breathes living hearth-fire into his frozen bronze tomb (loop 415); The Human's counsel on the mercy of the shovel. | Ch. 309–314 |
+| **The Crisis of the Opposite** | The Amalgam pursues the column in frantic terror of erasure, attempting forced fusion; Dax and Amyas step into the caustic slime and channel pure Bond-Anchor resonance; 3,000,000 swallowed souls are restored to individual selfhood and sent to the Scriptorium; The Amalgam transforms into an autonomous, four-armed amber crystal entity, becoming the Guardian of the Threshold. | Ch. 315–320 |
+| **The Approach to the Sanctum** | Clock hits 12 days; Brian carves a 30-foot glass bridge through the River of Primordial Light; column ascends 99 obsidian stairs into the whispering ash fog of loop zero; reaching the 70-cubit Gate of the Inner Sanctum covered in human handprints; the ash fog gathers into the colossal weeping phantom of young Hobbs. | Ch. 321–325 |
+| **The Embrace of the Broken God (Book 12 Finale)** | The phantom screams in unhealed grief; Dax anchors the landing with the Bond sledgehammer; Ryo, Cassian, Corvo, Ilyria, Selwyn, Amyas, and Brian lay aside all weapons; the Eight embrace the weeping boy with unconditional forgiveness; the phantom dissolves into silver rain; the Inner Sanctum Gate swings open; the vanguard steps onto the Origin Convergence plateau, seeing Hobbs smoking his pipe at the edge of the void as the countdown strikes 10 days, launching Book 13: *The March on the Convergence*. | Ch. 326–330 |
+
+---
+
+## Phase 15: Book 13 — The March on the Convergence (Chapters 331–358)
+
+| Sequence | Events | Chapters |
+| :--- | :--- | :--- |
+| **The Precipice of Reality** | Advancing across the final half-league of white star-stone toward Hobbs; overcoming the philosophical defense of the Lord of Darkness; confronting the creator on the brink of non-existence as the countdown ticks toward zero. | Ch. 331–358 |

@@ -1,4 +1,4 @@
-# Chapter 278: The Descent of the Desperate
+﻿# Chapter 278: The Descent of the Desperate
 
 They did not climb out of the volcanic abyss like an organized military legion. They boiled out of the black cracks like vermin fleeing a burning cellar.
 
@@ -73,3 +73,4 @@ Ryo did not speak.
 His right hand moved with the slow, terrifying, unhurried grace of an executioner stepping up to the block, his callused fingers lightly wrapping around the worn iron guard of his blade.
 
 The battle of the Red Rift had begun.
+

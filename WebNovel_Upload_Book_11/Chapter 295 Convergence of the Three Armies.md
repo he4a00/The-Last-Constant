@@ -1,4 +1,4 @@
-# Chapter 295: Convergence of the Three Armies
+﻿# Chapter 295: Convergence of the Three Armies
 
 The great plain before the Outer Wall of the Origin Seam was an arena of crushed slate and pale, compacted star-dust that had not seen a mortal footprint since the first syllable of creation was uttered.
 

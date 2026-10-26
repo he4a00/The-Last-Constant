@@ -1,4 +1,4 @@
-# Chapter 291: The Rout of the Desperate
+﻿# Chapter 291: The Rout of the Desperate
 
 When the whistle sounded along the two-mile trench of the Red Rift, the counter-charge of the allied mortal army did not resemble the glorious cavalry sweeps recorded in royal tapestries.
 

@@ -1,4 +1,4 @@
-# Chapter 292: The Message through the Mist
+﻿# Chapter 292: The Message through the Mist
 
 The paper bird arrived just as the first field kettles were beginning to boil behind Battery Seven.
 

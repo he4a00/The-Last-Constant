@@ -1,4 +1,4 @@
-# Chapter 289: Ryo's Stance
+﻿# Chapter 289: Ryo's Stance
 
 The battlefield at the lip of the Red Rift fell suddenly, unnervingly silent.
 

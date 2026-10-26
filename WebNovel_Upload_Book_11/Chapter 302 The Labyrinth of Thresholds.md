@@ -1,4 +1,4 @@
-# Chapter 302: The Labyrinth of Thresholds
+﻿# Chapter 302: The Labyrinth of Thresholds
 
 The brass horns of Nova and the silver clarions of Vael sounded together, three long, rising notes that echoed off the shattered terraces of adamantine and rolled deep into the subterranean vastness of the Origin Seam.
 

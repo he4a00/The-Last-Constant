@@ -1,4 +1,4 @@
-# Chapter 300: Stepping into the Impossible
+﻿# Chapter 300: Stepping into the Impossible
 
 The threshold of the Origin Seam did not drop into a canyon or open onto an ordinary road; it dissolved into an impossible geometric maze where the cardinal directions had ceased to speak to one another.
 

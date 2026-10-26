@@ -1,4 +1,4 @@
-# Chapter 287: The Demon King's Avatar
+﻿# Chapter 287: The Demon King's Avatar
 
 The crimson sky above the Red Rift did not merely darken; it curdled like sour milk before turning to the black of scorched lead.
 

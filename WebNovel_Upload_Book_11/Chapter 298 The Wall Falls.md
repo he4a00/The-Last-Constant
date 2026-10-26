@@ -1,4 +1,4 @@
-# Chapter 298: The Wall Falls
+﻿# Chapter 298: The Wall Falls
 
 The collapse of the Outer Wall was not a chaotic landslide of stone, but the gentle, majestic folding of a colossal manuscript that had reached its final sentence.
 

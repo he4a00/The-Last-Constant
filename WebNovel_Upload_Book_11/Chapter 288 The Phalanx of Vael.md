@@ -1,4 +1,4 @@
-# Chapter 288: The Phalanx of Vael
+﻿# Chapter 288: The Phalanx of Vael
 
 The vortex of black lightning and boiling brimstone detonated above the Red Rift with a sound like a split sky.
 
