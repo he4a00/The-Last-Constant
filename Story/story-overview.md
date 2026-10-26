@@ -43,6 +43,7 @@
 >     - **Book 19 (Ch. 499–526):** *The Maw of Devouring Stars* (Hobbs confronts **The Sovereign of Absolute Hunger**, who devours smaller glass shards to expand its power; Hobbs severs its reality-maw).
 >     - **Book 20 (Ch. 527–554):** *The Throne of the Shattered Mirror* (The remnants of the Four Sovereigns form a desperate grand convergence to annihilate Hobbs; Hobbs unleashes the total sovereign stillness of `Niang`, shattering their dominion and establishing undisputed peace across the mirror realm).
 >     - **The Master Mystery (Planted Seed):** The ancient Primordial Architect who created the World of Scattered Stories and wrote the forbidden law was Hobbs himself (a closed causal loop / future-past self), seeded with quiet clues but held for a massive revelation in a future saga.
+>     - **Dedicated Saga Blueprint:** See [saga-04-overview.md](saga-04-overview.md) for the complete volume-by-volume and act-by-act master breakdown of Saga 4.
 
 ---
 
