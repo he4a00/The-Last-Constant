@@ -1,70 +1,73 @@
-# Current Story State (End of Chapter 162 / Book 6 Finale — Ready for Book 7, Chapter 163)
+# Current Story State (End of Chapter 190 / Book 7 Finale — Ready for Book 8, Chapter 191)
 
 > [!IMPORTANT]
 > **Baseline for All Future Writing:**
-> This document records the **exact confirmed narrative state at the end of Chapter 162 (Book 6 Finale: *The Unscripted Thread*)**, which serves as the immediate starting point for **Book 7: *The Shattered Quarantine* (Chapter 163)**.
+> This document records the **exact confirmed narrative state at the end of Chapter 190 (Book 7 Finale: *The Open Window*)**, which serves as the immediate starting point for **Book 8: *The Cold Horizon* (Chapter 191)**.
 
 ---
 
 ## 1. Time, Environment, and Physical Location
 
-- **Current Location:** The **Great Silver Fence of Kethys** (Gate of the First Clause), bordering the Frayed Margins.
-  - Fluted marble stanchions humming with the harmonic music of the Milestone Clauses; silver cables swung shut and locked firm behind the returning company.
-  - Scribe-Arbiter Vaelen and twelve-year-old Sena greet the company at the gatehouse steps.
+- **Current Location:** The **Astronomical Observatory Roof of Calderis University**, Meridian / Aurence, Nova.
+  - Midnight, late October; sharp frost dusting the lead roof and copper telescope dome; crisp, clean autumn air free of industrial grit.
 - **Current Scene / Gathering:**
-  - The diplomatic expedition to the **Frayed Margins** and the **Crossroads of the Unreckoned** has concluded with historic success.
-  - **The Concord of the Unscripted Margin** has been formally drafted by **Shanli**, sealed with the silver eye of **Ilyria Sorne (Fate Rune)**, the ink-stained thumbprint of **The Human (Fourth Ancient)**, and signed simply as *Hobbs* by **The Absolute**.
-  - Three certified copies have been distributed: one for the Scriptorium's central spire, one for The Human, and one in Shanli's portfolio for the Calderis Historical Society archives.
-  - Disaster in the Divergent World of **Veridia** was averted: **Dax** anchored the collapsing eight-hundred-foot **Great Siphon dam** with eighty Bond-Anchor cables; **The Human** neutralized a four-hundred-ton falling boulder into harmless gravel; **Ilyria** and **Shanli** bridged the telegraph line to alert forty villages (saving 210,000 mortals without a single casualty); and **Brian** and **The Human** broke the rusted sluice gears with fluid Continuation light, saving old dam-keeper **Master Tobias** and shattering ancient sacrificial prophecy.
-  - The Human has gifted Shanli an unscripted **silver-and-blue thread of pure contingency** for her notebook.
-  - **Parting Warning:** Before parting, The Human delivered a terrifying revelation: **The Lord of Darkness** and **The Unmoved** watched the parley, know Hobbs has mortal anchors, and are targeting **Nova's thinning quarantine** and **Harrow Street**.
-  - **Hobbs's Vow:** Hobbs touched the dark seal beneath his collar, vowing that if darkness touches a single brick of Harrow Street's chimney, he will erase the sky until there is nowhere left for them to hide.
-- **Nova B-Plot Parallel Status (Calderis & Harrow Street):**
-  - **Wren Castellan and Idris Achebe** discovered that Nova's sky is an artificial, thirty-two-mile metaphysical quarantine dome.
-  - **Director Vance** and the Bureau of Measures attempted to raid the university; **Professor Farrow** and **Dean Theobald** defied the warrant, buying Wren time to flee.
-  - Wren and Idris are hidden in the dry cellar of Brian's family home on **Harrow Street**, guarding the copper canisters of kite data.
-  - **Adaeze and Kesi Okafor-Lindqvist** received an unmarked envelope delivered through a spatial seam by Hobbs containing ninety silver guilders and a heartfelt letter from Brian, crying tears of joy knowing their son is safe.
+  - **Brian Okafor-Lindqvist, Shanli Okoro-Venn, Dax Ferro, and Hobbs** stand together on the open battlements under the starlight.
+  - The crisis of **Book 7: *The Shattered Quarantine*** has concluded with complete, bloodless victory for mortal solidarity and quiet cosmic guardianship.
+  - **The Thirty-Two-Mile Quarantine Dome:**
+    - Fully repaired and harmonized by Hobbs with a microscopic flick of `Niang` at fifty-two degrees north, sealing the historic seam breached by Ithar.
+    - The barrier is no longer an opaque cloud of state-enforced censorship; it is now a transparent, diamond-clear protective window through which Nova can view the true cosmic expanse while remaining shielded from outer abyss predation.
+  - **Aurence & Nova Civic State:**
+    - The authoritarian **Bureau of Measures** has been dissolved; **Director Vance**, freed from the parasitic shadow of the Lord of Darkness, stepped down in weeping remorse and surrendered the Great Seal to **Dean Theobald** and the Civic Council.
+    - The emergency decrees, curfews, and censorship warrants are permanently abolished.
+    - The **Charter of the Rivermen and Laborers Mutual-Aid Union** was formally ratified at the Boar's Tusk Tavern under Dax's elder-brother leadership and Calderis legal sponsorship.
+    - A secret diplomatic covenant was signed between Calderis University and the **Concord of the Hearth** (represented by Scribe-Arbiter Vaelen), establishing an academic and early-warning liaison without imposing foreign rule or deific cults.
+  - **The Harrow Street Hearth:**
+    - Adaeze and little Kesi are safe, warm, and happy in the third-floor kitchen; Adaeze has blessed Brian's outward journey, reminding him never to forget the kitchen floor or the duty to care for common mortals.
+- **The Impending Threat (Setup for Book 8: *The Cold Horizon*):**
+  - Hobbs has detected a catastrophic cosmic development along the outer rim: **The Unbounded** (entropic, formless void-chaos) and **The Unmoved** (absolute, petrifying cosmic stasis) have formed an unholy alliance to encircle the Concord of the Hearth and snuff out emerging sovereign worlds with absolute cold.
+  - Hobbs, Brian, Shanli, and Dax are preparing to step beyond Nova's healed borders onto the freezing northern front line.
 
 ---
 
 ## 2. Exact Status and Position of Every Present Character
 
-| Character | Location & Physical Condition | Emotional & Tactical State at End of Ch. 162 (Book 6 Finale) |
+| Character | Location & Physical Condition | Emotional & Tactical State at End of Ch. 190 (Book 7 Finale) |
 | :--- | :--- | :--- |
-| **Hobbs (The Absolute)** | Kethys (Great Silver Fence); dark wool coat, spectacles, touching the dark seal at his collar. | Implacable, protective, resolute. Ratified the Unscripted Concord; shared Sena's bread with The Human; alerted to the imminent threat to Nova and Harrow Street; prepared to defend his home at any cost. |
-| **Brian Okafor-Lindqvist** | Kethys (Gatehouse); Seventh Sigil; clear-water soul; Shifting Spirit Weapon. | Mature, grounded, unshakeable. Moved The Human to tears with his Harrow Street parable of the chimney fire; lubricated the dam gears with fluid light; proved that mortals choose kindness without divine scripts. |
-| **Shanli Okoro-Venn** | Kethys (Gatehouse); holding her archival portfolio; carrying the silver-and-blue unscripted thread. | Confirmed as the premier diplomat and causal cartographer of the cosmos. Drafted the Concord of the Unscripted Margin; bridged the telegraph line to save 210,000 mortals; mentored by Ilyria. |
-| **Dax Ferro** | Kethys (Gatehouse); Sovereign Quartz ring humming warm amber; pack on shoulders. | Battle-hardened vanguard. Held the two-million-ton dam with eighty Bond-Anchor cables; commended by The Human for having the heart of a true protector. Ready to defend Nova. |
-| **Ilyria Sorne** | Kethys (Gatehouse); Fourth Sigil; white silk cloak, silver blindfold. | Transformed. Overcame the tragic dogma of absolute predetermination; witnessed mortals cooperate in Veridia; embraced Shanli as her true voice; sealed the Concord with her Rune. |
-| **The Human (Fourth Ancient)** | The Crossroads / Frayed Margins; patched coat, ash staff, tea kettle. | Recognized peer and cosmic ally. Bound by the Concord to defend the Sovereign Margin; warned Hobbs of the impending void assault on Nova; walking the unscripted dunes in peace. |
-| **Wren Castellan & Idris Achebe** | Nova (Harrow Street cellar); huddled behind potato bins with copper kite canisters. | Determined, brave, and vigilant. Guarding the proof of Nova's artificial quarantine from Director Vance's marshals. |
-| **Adaeze & Kesi Okafor-Lindqvist** | Nova (Harrow Street kitchen); holding Brian's letter and ninety silver guilders. | Peaceful, tearful, deeply comforted. Believing Brian is on an overseas university fellowship; keeping the home hearth burning. |
-| **Professor Farrow & Dean Theobald** | Nova (Calderis University Dean's Office); holding the line against the Bureau of Measures. | Defiant. Invoked the 140-year Calderis Academic Charter against Director Vance's executive warrants. |
-| **Director Vance** | Nova (Calderis University); furious, brandishing emergency warrants. | Preparing an authoritarian gendarmerie crackdown to seize the meteorological logs and preserve the quarantine illusion. |
-| **Lord of Darkness & The Unmoved** | The Deep Void / Outer Boundaries of Cosmos. | Actively probing Nova's thinning boundary; preparing to exploit the hairline fractures in the quarantine to strike Hobbs's mortal anchors. |
+| **Hobbs (The Absolute)** | Calderis Observatory roof; worn tweed coat, briarwood pipe. | Calm, watchful, paternal, and deadly serious about the outer rim. Effortlessly dissolved the void titan with a single flick of `Niang`; alert to the Unbounded-Unmoved alliance; guiding Brian into mature independence. |
+| **Brian Okafor-Lindqvist** | Calderis Observatory roof; Seventh Sigil; student coat. | Grounded, tranquil, unshakeable. Stopped four steam-cannons bloodlessly using Continuation light disguised as Tier 6 river-water technique; anchored by Adaeze's maternal blessing; ready for the Cold Horizon. |
+| **Shanli Okoro-Venn** | Calderis Observatory roof; silk-lined coat, silver ribbon in hair. | Peerless causal cartographer and diplomat. Tuned the public address array to broadcast cosmic telemetry, breaking twenty years of civic lies through transcendent truth; attuned to Mirror World resonance. |
+| **Dax Ferro** | Calderis Observatory roof; wool henley, eating an apple. | Mountain of mortal integrity. Reconciled enforcers and dockers with open hands; ratified the Boar's Tusk Union charter; ready to anchor the vanguard against the northern frost. |
+| **Director Vance** | University Infirmary, Calderis; recovering, white hair, frail. | Remorseful, broken, but spiritually cleansed. Confessed his paranoia, surrendered the Great Seal, and awaits civil judgment by his peers. |
+| **Dean Theobald & Prof. Farrow** | Calderis University; custodians of the new civic era. | Victorious, dignified, and intellectually energized. Spearheading the educational integration of cosmic science and co-governing the Free City of Aurence. |
+| **Wren Castellan & Idris Achebe** | Calderis University Observatory / Physics Department. | Celebrated heroes of the underground press and science. Operating the cosmic telemetry array alongside Scribe-Arbiter Vaelen. |
+| **Adaeze & Kesi Okafor-Lindqvist** | Harrow Street tenement, third-floor kitchen; safe and warm. | Peaceful, loving, and proud. Boiling winter apples, baking caraway bread, keeping the mortal hearth that anchors the cosmos. |
+| **Big Liam & Old Barnaby** | Boar's Tusk Tavern / Canal Wharves; leading the Union. | Proud, organized, and free. Celebrating fair wages and collective security under the new Union charter. |
+| **Scribe-Arbiter Vaelen** | Calderis University (secret diplomatic guest). | Deeply moved by Nova's restraint. Serving as diplomatic envoy for the Concord of the Hearth. |
+| **The Unbounded & The Unmoved** | Deep Abyssal Rift / Northern Cosmic Rim. | Gathering forces in an unholy alliance of chaos and petrification to freeze the outer horizon and crush the Concord. |
 
 ---
 
 ## 3. What Has Happened vs. What Has NOT Happened Yet
 
-### Confirmed Completed Events (Books 1–6: Chapters 1–162)
+### Confirmed Completed Events (Books 1–7: Chapters 1–190)
 - [x] **Book 1 (Chapters 1–30):** Calderis University; Proving tournament; Vit & Dawn awaken in Aldergrove; Seam breach; arrival on the ridge.
 - [x] **Book 2 (Chapters 31–63):** *The White King's War* read on the ridge; Okehuang, Three Guardians, Rhae, Elara's sacrifice; secret history of Okehuang expelling Ithar with `Reng`.
 - [x] **Book 3 (Chapters 64–82):** Ithar breaches seam in Astoth's body; corruption of Vit & Dawn; Brian awakened in White Rune World; Hobbs's `Niang` intervention (*"Disappear"*); Astoth purified; Ilyria takes Shanli and Dax; Hobbs opens the starry expanse.
 - [x] **Book 4 (Chapters 83–102):** Kethys Pale Steppe; Milestone Clauses solved; Ryo's mentorship; Grand Scriptorium reunion; walking through the closed door on own feet.
 - [x] **Book 5 (Chapters 103–134):** Convergence Summit; Brian manifests Shifting Spirit Weapon of Continuation; 400 miners rescued; Hobbs reveals Final Loop in Chamber of Mirrors; Ryo executes Gorgoroth & Malakor; Brian dismantles Valok; two-mile avatar of The Undethroned banished; Ryo sunders Crown of Iron and Blood.
-- [x] **Book 6 (Chapters 135–162: *The Unscripted Thread*):**
-  - **Act I (Ch. 135–140):** Vaelen detects blank margins in Scriptorium; Wren discovers Nova's 32-mile quarantine; Scriptorium council; Brian comforts Hobbs on Kethys balcony; Shanli challenges Ilyria on destiny vs. free will; expedition walks past Great Silver Fence into Frayed Margins.
-  - **Act II (Ch. 141–146):** Desert of Unspun Days; encountering Echo farmer Hal from Loop 214; Director Vance corners Farrow at Calderis; Shanli's causal compass; Weeping Province where two armies share lunch; spotting campfire smoke at the Crossroads.
-  - **Act III (Ch. 147–152):** Meeting The Human; Hobbs breaks Sena's caraway bread; debate of predestined scripts vs. free will; touching the blue wool patch of Cape Rowan (Loop 412); Brian reads Harrow Street parable of the chimney fire; Shanli articulates mortal agency; seismic shockwave from Veridia dam failure.
-  - **Act IV (Ch. 153–157):** Racing to the Great Siphon; Dax anchors dam with eighty Bond-Anchor cables; The Human turns 400-ton falling boulder into gravel; Shanli bridges telegraph line to alert 40 villages; armies and villagers build levees together; Brian and The Human break rusted sluice gears, saving dam-keeper Tobias and shattering ancient prophecy; dawn over peaceful valley.
-  - **Act V (Ch. 158–162):** Drafting The Concord of the Unscripted Margin; sealed by Ilyria (Fate Rune), The Human (thumbprint), and Hobbs (*Hobbs*); The Human gifts Shanli unscripted silver-and-blue thread; Adaeze and Kesi receive Brian's letter on Harrow Street; The Human warns that Lord of Darkness and The Unmoved are targeting Nova's thinning ceiling; Hobbs vows to defend Harrow Street; gates of Kethys close.
+- [x] **Book 6 (Chapters 135–162: *The Unscripted Thread*):** Frayed Margins; Echo farmer Hal; The Human parley; saving Veridia dam; Concord of the Unscripted Margin ratified; parted with unscripted thread.
+- [x] **Book 7 (Chapters 163–190: *The Shattered Quarantine*):**
+  - **Act I (Ch. 163–168):** Whistleblower's pamphlet spreads; Vance's emergency decree; midnight footsteps in the fog; Adaeze feeds the team in Harrow Street kitchen; Dax organizes dockers at Boar's Tusk; secret council in subterranean vaults.
+  - **Act II (Ch. 169–174):** The Whispering Shadow infects Vance; coffee with Farrow and Theobald; martial curfew declared; underground press printing *The Horizon*; canal ambush neutralized without blood; Hobbs observes northern sky stitch.
+  - **Act III (Ch. 175–180):** Enforcers lay siege to university library; Wren and Farrow calibrate portable cosmic telemetry array; Adaeze bakes caraway bread for the marchers; Shanli traces shadow frequency; false flag border provocation neutralized by Dax's anchor.
+  - **Act IV (Ch. 181–186):** Fifty thousand citizens march on Aurence Grand Square; Vance unleashes the void shadow; cannons primed; Brian disarms four steam-cannons with Continuation light disguised as water; Shanli and Wren broadcast cosmic telemetry from the clock tower; Hobbs dissolves shadow titan with a single flick of `Niang` and seals the northern sky; Vance surrenders the Great Seal to Dean Theobald.
+  - **Act V (Ch. 187–190):** Secret diplomatic delegation from Concord of the Hearth (Arbiter Vaelen) welcomed at Calderis; Brian takes tea with Adaeze and Kesi on Harrow Street porch; Dax establishes Dockworkers' Mutual-Aid Union at Boar's Tusk; midnight summit on Calderis Observatory roof; Hobbs reveals the gathering storm of The Unbounded and The Unmoved, launching Book 8.
 
 ---
 
-### Narrative Road Ahead: Book 7 (*The Shattered Quarantine*, Chapters 163–192)
-- [ ] **Book 7: *The Shattered Quarantine*:**
-  - Brian, Shanli, and Dax return to Nova through an emergency spatial seam to address the thinning atmospheric quarantine.
-  - Political and intellectual war in Aurence: Director Vance's authoritarian crackdown against Calderis University, Dean Theobald, and Professor Farrow.
-  - Protecting Wren Castellan, Idris Achebe, and the kite logs hidden in the cellar of Harrow Street.
-  - The creeping infiltration of Nova's borders by agents of **The Unmoved** and the **Lord of Darkness**, targeting the home of the Seventh Sigil.
+### Narrative Road Ahead: Book 8 (*The Cold Horizon*, Chapters 191–218)
+- [ ] **Book 8: *The Cold Horizon*:**
+  - Departure from Nova into the deep northern reaches of the cosmos.
+  - Confronting the icy vice of **The Unmoved** and the wild dissolution of **The Unbounded**.
+  - Defending the border hearth-worlds of the Concord from absolute cosmic freeze.
+  - Brian, Shanli, and Dax operating as mature cosmic guardians alongside Hobbs and the Seven Sigils.

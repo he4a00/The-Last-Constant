@@ -100,8 +100,19 @@
 
 ---
 
-## Phase 9: Book 7 — The Shattered Quarantine (Chapters 163–192)
+## Phase 9: Book 7 — The Shattered Quarantine (Chapters 163–190)
 
 | Sequence | Events | Chapters |
 | :--- | :--- | :--- |
-| **Return to Nova & The Gathering Storm** | The companions return to Nova to confront the thinning atmospheric ceiling, Director Vance's authoritarian crackdown in Aurence, and the encroaching infiltration of The Unmoved and the Lord of Darkness targeting Harrow Street. | Ch. 163+ |
+| **The Whistleblower's Spark & Martial Curfew** | Wren and Idris's pamphlet spreads; Director Vance declares martial emergency; midnight shadows in the fog; Adaeze feeds the team in Harrow Street kitchen; Dax organizes dockers at the Boar's Tusk; secret summit in university vaults; The Whispering Shadow infects Vance; underground press prints *The Horizon*; canal ambush neutralized without blood. | Ch. 163–174 |
+| **The Siege & The Telemetry Array** | Bureau enforcers surround the university library; Wren, Idris, and Farrow calibrate portable cosmic telemetry array; Adaeze bakes caraway bread for marchers; Shanli traces shadow frequency to ministry; border false flag averted by Dax's Bond-Anchor. | Ch. 175–180 |
+| **The Stand at Aurence Square & The Silent Flick** | 50,000 citizens march on Aurence Grand Square; Vance unleashes void shadow titan; four steam-cannons primed with grapeshot; Brian disarms cannons with Continuation light disguised as Tier 6 river-water technique; Shanli and Wren broadcast cosmic telemetry from clock tower horns, revealing starlit multiverse; Hobbs dissolves shadow titan with single flick of Niang and seals 32-mile quarantine at 52°N; Vance surrenders Great Seal to Dean Theobald. | Ch. 181–186 |
+| **A New Dawn & The Open Window (Book 7 Finale)** | Secret diplomatic covenant signed with Concord of the Hearth (Arbiter Vaelen); Brian shares tea and apple slices with Adaeze and Kesi on Harrow Street porch, receiving his mother's blessing; Dax founds Rivermen and Laborers Mutual-Aid Union at Boar's Tusk; midnight summit on Calderis Observatory roof; Hobbs alerts companions to alliance of The Unbounded and The Unmoved, launching Book 8. | Ch. 187–190 |
+
+---
+
+## Phase 10: Book 8 — The Cold Horizon (Chapters 191–218)
+
+| Sequence | Events | Chapters |
+| :--- | :--- | :--- |
+| **Beyond the Nursery Rim** | Departure from Nova into the deep northern reaches of the cosmos; confronting the encroaching freeze of The Unmoved and the entropic dissolution of The Unbounded; defending the border hearth-worlds of the Concord. | Ch. 191–218 |
