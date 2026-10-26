@@ -20,7 +20,7 @@
 >   - **Book 2 (Ch. 31–63):** *The White King's War* (The Flashback Chronicle of Okehuang, the Three Guardians, and Elara).
 >   - **Book 3 (Ch. 64–82):** *Awakening* (Ithar's Arrival, Vit & Dawn's Corruption, Brian's White Rune Trial, Hobbs's `Niang` Intervention, and Ilyria taking Shanli & Dax).
 >   - **Book 4 (Ch. 83–102):** *The Chronicle of Kethys* (Brian and Hobbs on Kethys, Scribe-Arbiter Vaelen's Clauses, Ryo's Mentorship, the Grand Scriptorium, and Walking Through the Closed Door).
->   - **Book 5 (Ch. 103–132):** *The Convergence & The Undethroned* (The Convergence Summit, The Primordial Crucible, Brian's Shifting Spirit Weapon, Dax's Bond-Anchor, Shanli's Causal Navigation, and the Campaign in The Obsidian Pit against the Three Iron Tyrants).
+>   - **Book 5 (Ch. 103–134):** *The Convergence & The Undethroned* (The Convergence Summit, The Primordial Crucible, Brian's Shifting Spirit Weapon, Dax's Bond-Anchor, Shanli's Causal Navigation, and the Campaign in The Obsidian Pit against the Three Iron Tyrants).
 >   - **Book 6:** *The Unscripted Thread* (The Human's wanderings across broken timelines, the philosophy of mortal free will vs the Sigil system, and the first major diplomatic parley between The Human, Ilyria, and Hobbs).
 >   - **Book 7:** *The Silent Threshold* (Umbergate, Cassian Thorne, Warden Kaelen, and the creeping spatial consumption of The Unbounded).
 >   - **Book 8:** *The Sea of Echoes* (Ilmere, Selwyn Vask, Archon Linnea, and the defense of individual thought/memory against the hive-mind of The Undivided).
@@ -39,7 +39,7 @@ flowchart TD
     B1["Book 1: Calderis & The Ridge (Ch. 1–30)"] --> B2["Book 2: The White King's War (Ch. 31–63)"]
     B2 --> B3["Book 3: Awakening & Seam Breach (Ch. 64–82)"]
     B3 --> B4["Book 4: The Chronicle of Kethys (Ch. 83–102)"]
-    B4 --> B5["Book 5: The Convergence & The Undethroned (Ch. 103–132)"]
+    B4 --> B5["Book 5: The Convergence & The Undethroned (Ch. 103–134)"]
     B5 --> B6["Book 6: The Unscripted Thread (The Human)"]
     B6 --> B7["Book 7: The Silent Threshold (The Unbounded)"]
     B7 --> B8["Book 8: The Sea of Echoes (The Undivided)"]

@@ -88,6 +88,11 @@
 | **82. Shanli's Mnemonic Anchors** | Physical, tangible artifacts of messy mortal life (handwritten diaries, ink-smudged letters, childhood toys) used by Shanli to snap citizens awake from the Hive's psionic trance. | **Shanli, Linnea:** Book 8 Act II. | Book 8 |
 | **83. Hobbs's Hive Temptation** | Hobbs admitted to Selwyn across a crystal chessboard that in his earliest, most painful loops, he was tempted to merge all mortal minds into one hive so no one would ever have to weep alone in an empty room. | **Hobbs, Selwyn:** Book 8 Act I. | Book 8 |
 | **84. Dax's Static Neural Firewall** | Dax evolves his Bond-Anchor into an electromagnetic neural barrier that shields unconscious and vulnerable hospital patients from psionic carrier frequencies. | **Dax, Selwyn:** Book 8 Act II. | Book 8 |
+| **85. The Final Loop Triptych (Book 5 Revelation)** | Hobbs frames the story in the present in the obsidian cavern before the narrative transitions into the living past through Hobbs's first-person voice (`"I"`), chronicling the massacre of Ryo's family, Hobbs's deific awakening, and the creation of the system. | **Hobbs, Brian, Shanli, Dax:** Ch. 121–124. | Ch. 121–124 |
+| **86. Ryo's Mother and Sister (Aoi & Yuna)** | Ryo's mother was named Aoi and his little sister was named Yuna. Their murders by The Undethroned's butchers broke Ryo's sanity, triggering Hobbs to snap into Absolute authority. | **Ryo, Hobbs:** Ch. 121–124. | Ch. 121–124 |
+| **87. The Freezing of Reality ('Everything Stopped')** | Upon Hobbs's awakening, reality froze mid-collapse: blood droplets suspended in air, falling timbers paused, and demonic butchers frozen like ash statues before being erased by sovereign command. | **Hobbs:** Ch. 123. | Ch. 123 |
+| **88. The Purpose of the World Ruler System** | Hobbs forged the World Ruler system as his eternal atonement for the worlds he allowed to fall: ensuring every world has a guardian carrying a fragment of his power to fight against inevitable destruction. | **Hobbs:** Ch. 124. | Ch. 124 |
+| **89. The Oath to the Six & The Seventh Star** | Hobbs promised his fallen companions: *"When you reach the top, you will stand beside me."* Holding the White Rune, Hobbs whispered toward a distant peaceful loop: *"Not yet, Seventh. Your dawn has not yet come."* | **Hobbs, Brian:** Ch. 124. | Ch. 124 |
 
 ---
 
