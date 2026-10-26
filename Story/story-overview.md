@@ -30,8 +30,8 @@
 >     - **Book 11 (Ch. 275–302):** *The War of the Three Fronts* (The Sigils and mortal armies fight through The Undethroned's panic-stricken hordes and Darkness's twilight sentinels).
 >     - **Book 12 (Ch. 303–330):** *The Sundered Thresholds* (Breaching the inner boundaries; autonomous Ancients begin reclaiming their independent destinies).
 >     - **Book 13 (Ch. 331–358):** *The March on the Convergence* (The united mortal and cosmic forces arrive at the origin convergence point where Hobbs is enacting the dissolution).
->     - **Book 14:** *The Clear Water and the Noble Lie* (Brian, Shanli, Dax, and the Six Sigils reach Hobbs; discovering that erasing the system means erasing Hobbs himself).
->     - **Book 15:** *The Shattered Constant & The Eternal Dawn* (Hobbs delivers his deeply personal, tear-soaked farewell to each of his companions individually—Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo, Dax, Shanli, and Brian—before dissolving alone in blinding light; existence survives intact as Hobbs takes non-existence onto himself, drifting into the secret World of Scattered Stories).
+>     - **Book 14 (Ch. 359–386):** *The Stand Before the Absolute* (The ascent of the Origin Spire through stripped concepts and mortal memory anchors; facing Hobbs on the Throne of Stillness; discovering that individual attacks fail and forging the Seven-Rune resonance that creates the only friction of Absolute power capable of piercing his core; the Dark Mask hairline-cracks).
+>     - **Book 15 (Ch. 387–414):** *The Shattered Constant & The Eternal Dawn* (The combined Seven-Rune strike lands as Hobbs willingly lowers his defenses to receive it; Hobbs delivers his deeply personal, tear-soaked farewell to each of his nine companions individually—Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo, Dax, Shanli, and Brian—and bestows his final gift: the Runes remain with them forever, but never need to be drawn in war again; Hobbs dissolves in blinding light; existence survives intact as the morning breeze wakes them on Calderis lawn, revealing Hobbs bore the entire erasure alone; in the final scene, Hobbs reforms in the secret World of Scattered Stories upon a floor of infinite glass shards containing whole universes, whispering *"I didn't think I would get here again"*).
 >   - **Books 16+ (Saga 4: The Odyssey of Scattered Stories & The Other Absolutes):**
 >     - The hyper-cosmic horizon where existence thrives without a hidden god, Ancients live autonomous lives, and the Seven Sigils, Shanli, and Dax discover **The World of Scattered Stories** (a realm known strictly to Hobbs alone).
 >     - **The Other Absolutes:** In this uncharted meta-realm, they discover that Hobbs is not the only Absolute—other supreme creators and sovereign storytellers exist across infinity, expanding the saga into a staggering new dimension as the Sigils journey across unknown realities to bring Hobbs home.
@@ -44,14 +44,29 @@
 
 ```mermaid
 flowchart TD
-    B1["Book 1: Calderis & The Ridge (Ch. 1–30)"] --> B2["Book 2: The White King's War (Ch. 31–63)"]
-    B2 --> B3["Book 3: Awakening & Seam Breach (Ch. 64–82)"]
-    B3 --> B4["Book 4: The Chronicle of Kethys (Ch. 83–102)"]
-    B4 --> B5["Book 5: The Convergence & The Undethroned (Ch. 103–134)"]
-    B5 --> B6["Book 6: The Unscripted Thread (The Human)"]
-    B6 --> B7["Book 7: The Silent Threshold (The Unbounded)"]
-    B7 --> B8["Book 8: The Sea of Echoes (The Undivided)"]
-    B8 --> B9["Books 9–15+: Vael, Thessary, Darkness, & Nova Aftermath"]
+    subgraph SAGA1["Saga 1: The Foundation (Books 1–5, Ch. 1–134)"]
+        B1["Book 1: The Last Constant (Ch. 1–30)"] --> B2["Book 2: The White King's War (Ch. 31–63)"]
+        B2 --> B3["Book 3: Awakening (Ch. 64–82)"]
+        B3 --> B4["Book 4: The Chronicle of Kethys (Ch. 83–102)"]
+        B4 --> B5["Book 5: The Convergence & Undethroned (Ch. 103–134)"]
+    end
+    subgraph SAGA2["Saga 2: The Web of the Cosmos (Books 6–10, Ch. 135–274)"]
+        B5 --> B6["Book 6: The Unscripted Thread (Ch. 135–162)"]
+        B6 --> B7["Book 7: The Shattered Quarantine (Ch. 163–190)"]
+        B7 --> B8["Book 8: The Cold Horizon (Ch. 191–218)"]
+        B8 --> B9["Book 9: The Web of Whispers (Ch. 219–246)"]
+        B9 --> B10["Book 10: The Sovereign Concord (Ch. 247–274)"]
+    end
+    subgraph SAGA3["Saga 3: The Great Sundering (Books 11–15, Ch. 275–414)"]
+        B10 --> B11["Book 11: The War of the Three Fronts (Ch. 275–302)"]
+        B11 --> B12["Book 12: The Sundered Thresholds (Ch. 303–330)"]
+        B12 --> B13["Book 13: The March on Convergence (Ch. 331–358)"]
+        B13 --> B14["Book 14: The Stand Before Absolute (Ch. 359–386)"]
+        B14 --> B15["Book 15: The Shattered Constant (Ch. 387–414)"]
+    end
+    subgraph SAGA4["Saga 4: The Odyssey of Scattered Stories (Books 16+)"]
+        B15 --> B16["Books 16+: The World of Scattered Stories & Other Absolutes"]
+    end
 ```
 
 ### Key Takeaway on Pacing
