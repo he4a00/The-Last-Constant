@@ -190,7 +190,21 @@
   - **Book 13: *The March on the Convergence*:** The combined mortal and cosmic forces arrive at the origin convergence point where Hobbs stands ready to extinguish the light.
   - **Book 14: *The Stand Before the Absolute*:** Brian, Shanli, Dax, and the Six Sigils reach Hobbs; an agonizing, tearful confrontation where they plead for existence with parables and memories, believing these are their final breaths.
   - **Book 15: *The Shattered Constant & The Eternal Dawn*:** 
-    - The countdown reaches zero. The Sigils brace for oblivion as Hobbs speaks his loving, heartbreaking farewell.
-    - **THE MASTER REVEAL:** The light flashes... and Hobbs dissolves alone! The universe does NOT end; existence remains, freed forever from the Cosmic Balance Law.
-    - The crushing, tearful realization that Hobbs took non-existence onto himself so they could live. Hobbs drifts into **The World of Scattered Stories**. The Sigils make their eternal vow: *"He spent an eternity saving us. Now, we are going to find him and bring him home."*
-  - **Books 16+: *The Odyssey of Scattered Stories*:** The sprawling open-ended multi-volume horizon where the Sigils search the infinite unwritten loops to find Hobbs and bring their friend home.
+    - The countdown reaches zero. Believing total extinction is upon them, the Sigils, Dax, Shanli, and Brian stand before Hobbs, weeping and holding each other.
+    - **THE TEAR-SOAKED FAREWELL (PURE CINEMA):** Before dissolving, Hobbs walks up to each companion individually, speaking to their souls:
+      1. **To Ryo:** Touching his oldest friend's shoulder; forgiving the past; releasing him from carrying the burden of Aoi and Yuna: *"You carried the heaviest blade, Ryo. But from this morning on... you are allowed to just live."*
+      2. **To Cassian:** Smiling at the quiet sentinel: *"You stood at the doorway keeping the cold wind out. Now step through the door, Cassian. See what the morning feels like."*
+      3. **To Ilyria:** Releasing Fate's threads: *"You wove so they wouldn't fall, Ilyria. Now let the threads go. Let them surprise you."*
+      4. **To Selwyn:** Touching his spectacles: *"You kept the memories safe, Selwyn. Don't worry about the chessboard anymore. Drink your tea."*
+      5. **To Amyas:** Grasping the warrior's forearm: *"You held the ring, Amyas. You bled so they could laugh. Go home to your brothers."*
+      6. **To Corvo:** Smiling at living Form: *"You taught them how to dance through the cracks, Corvo. Keep changing. Never let them become stone."*
+      7. **To Dax:** Looking at the boy with the red-quartz ring: *"Dax. The loud boy who never let anyone sit alone. Thank you for making tea. Thank you for yelling at me when I forgot sugar. Take care of them."*
+      8. **To Shanli:** Touching the archivist's notebook: *"Shanli. You asked why I graded papers for four years. The truth is never a cage, little archivist. Keep writing. Write the chapters where nobody dies."*
+      9. **To Brian (The Final Words):** Kneeling before the boy from the Peaceful Loop, holding Brian's face with tears in his eyes: *"I looked through countless lifetimes, Brian. Countless universes of ash and war. And then... I found a boy sitting in an attic on Harrow Street, writing stories about two neighbors putting out a chimney fire. You were my answer, Brian. You proved that what I dreamed of was real. Carry the white light. Be the constant. Be kind."*
+    - **THE MASTER REVEAL:** Hobbs steps back with an ordinary, peaceful boyish smile. The light flares... **and Hobbs dissolves alone!**
+    - The stars still shine. The worlds remain intact. Existence is freed forever from the Cosmic Balance Law.
+    - The crushing, tearful realization that Hobbs took non-existence onto himself so they could live.
+  - **Books 16+: *The Odyssey of Scattered Stories & The Other Absolutes*:**
+    - **The Secret Realm:** Hobbs drifts into **The World of Scattered Stories**—a meta-realm of unwritten loops and lost tales known strictly to Hobbs alone.
+    - **The Other Absolutes:** The story explodes into a vast hyper-cosmic epic as the Sigils discover that Hobbs was not the only Absolute; other supreme creators and storytellers govern distant realities across infinity.
+    - The Sigils, Shanli, and Dax swear the eternal oath that launches the new horizon: *"He spent an eternity saving us. Now, we are going to find him and bring him home."*
