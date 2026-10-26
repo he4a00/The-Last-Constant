@@ -96,6 +96,12 @@
   - The physical, broad curved cleaver wrapped in gold was forged at the end of Loop 412 from the literal blood, ash, and soil of Ryo's tragedy, carrying mortal sorrow back into the mirror world as his weapon in Saga 4.
   - The Dark Mask was permanently shattered in Book 15 by the 7-Rune spear; in Saga 4, Hobbs is completely unmasked and unsealed, fighting with his bare face and 100% of his power.
 
+### Resolution 15: The Distinction Between Corrupted Watchers (Sovereigns) and True Absolutes
+- **The Potential Conflict:** Are the Four Sovereigns equal in cosmic authority to Hobbs, and how do other Absolutes come to exist?
+- **Locked Author Canon:**
+  - The Four Sovereigns are **NOT** genuine Absolutes. They are **The Primordial Watchers**, created by the Primordial Architect as humble caretakers, catalogers, and maintenance overseers of the four quadrants. During the Architect's long absence, they grew corrupted, arrogant, and drunk on power, styling themselves as "Sovereigns" over the glass shards. Their manufactured authority crumples before the true, unsealed presence of an authentic Absolute.
+  - **True Absolutes** are mythical ascended mortals from distant universes who overcame impossible trials, broke their reality's limits, and **punched through their glass shard from the inside out onto the mirror floor**. They are exceptionally rare—only **three to five exist across all infinity**—possessing authentic mortal willpower and grief that artificial cosmic laws cannot bind.
+
 ---
 
 ## 2. Intentionally Unresolved Mysteries (Reserved for Future Chapters)

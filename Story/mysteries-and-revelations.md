@@ -146,6 +146,8 @@
 | **140. The Four Regional Sovereigns** | The four rival Absolutes ruling the mirror quadrants: Static Mirror (Reflection), Puppet Strings (Manipulation), Endless Void (Nullity), and Absolute Hunger (Consumption). | **Hobbs, Sovereigns:** Books 16–20. | Books 16–20 |
 | **141. The Silent Glimpses of Nova** | At the end of each book in Saga 4, Hobbs gazes into Nova's glass shard to witness a quiet mortal scene (tea on Harrow Street, Dax fixing an awning, Sena baking), fueling his will to fight alone. | **Hobbs:** Books 16–20. | Books 16–20 |
 | **142. The Primordial Architect (The Ouroboros Loop)** | The ancient sovereign who built the World of Scattered Stories and wrote the boundary law is secretly Hobbs's own future-past self, a closed ontological loop seeded in Saga 4 and reserved for an ultimate reveal. | **Hobbs (unconscious founder):** Seeded in Saga 4; Revealed in later saga. | Saga 4+ |
+| **143. Sovereigns as Corrupted Watchers** | The Four Sovereigns are NOT true Absolutes; they were created by the Primordial Architect as caretakers/archivists who grew arrogant and drunk on power during the Architect's absence, styling themselves as 'Sovereigns' over the glass shards. | **Hobbs, Sovereigns:** Saga 4. | Books 16–20 |
+| **144. True Absolutes: Mythical Ascended Mortals** | Genuine Absolutes are exceptionally rare (only 3 to 5 in all infinity). Every true Absolute was originally a mortal in a distant universe who broke their reality's limits and punched through their glass shard from the inside out onto the mirror floor. | **Hobbs, Other Absolutes:** Saga 4 & Saga 5+. | Books 16–20+ |
 
 ---
 

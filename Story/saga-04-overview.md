@@ -48,6 +48,10 @@ Every floating glass shard vibrates with a distinct harmonic frequency:
 - **Suffering Worlds:** Emit a jagged, violent violet screech.
 - **Nova's Shard:** Radiates an unbroken, golden warmth that anchors Hobbs's sanctuary.
 
+### D. Sovereigns vs. True Absolutes (The Watcher Distinction)
+- **The Four Sovereigns are NOT Absolutes:** They are **The Corrupted Primordial Watchers**—originally created by the Primordial Architect as mere caretakers and archivists of the four quadrants. In the Architect's absence, they grew arrogant and began styling themselves as "Sovereigns", treating living universes as toys, specimens, or fuel. Their manufactured authority crumples before the true, unsealed presence of an authentic Absolute.
+- **True Absolutes (Ascended Mortals):** Genuine Absolutes are mortals born in distant individual universes who endured impossible trials, shattered their reality's limits, and **punched through their glass shard from the inside out onto the mirror floor**. They are extraordinarily rare—only **three to five exist across the entire infinite expanse**—making Hobbs's status as a true Absolute an unassailable reality.
+
 ---
 
 ## 3. Five-Book Arc Breakdown (Books 16–20)

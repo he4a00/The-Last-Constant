@@ -48,9 +48,11 @@ In Saga 4, Hobbs fights for the first time without the suppressing damper of the
 
 ---
 
-## 3. The Four Cardinal Quadrants & Rival Sovereigns
+## 3. The Four Cardinal Quadrants & The Corrupted Watchers
 
-The World of Scattered Stories is divided into four cardinal quadrants, each governed by a rival Absolute who views universes as toys, specimens, or fuel:
+> [!IMPORTANT]
+> **Locked Canon Distinction: Sovereigns vs. True Absolutes:**
+> The Four Sovereigns are **NOT** genuine Absolutes like Hobbs. They are **The Primordial Watchers**—originally created by the Primordial Architect as humble quadrant caretakers, archivists, and maintenance overseers. During the uncounted eons of the Architect's absence, they grew corrupted, arrogant, and drunk on power, styling themselves as "Sovereigns" and treating the living universes as toys, specimens, or fuel. They are vast cosmic entities, but their manufactured authority completely crumples before the true, unsealed presence of an authentic Absolute.
 
 ### 1. The Northern Quadrant: The Spires of Static Reflection
 - **Ruler:** **The Sovereign of the Static Mirror**
@@ -93,3 +95,21 @@ At the geometric center of the mirror floor lies the exact point where Hobbs was
 - **The Ancient Boundary Law:** Written into the foundation stones of the mirror floor is the sacred prohibition: *No Absolute may leave the realm to enter a story.*
 - **The Seeded Truth (Planted Mystery):** Throughout Saga 4, Hobbs encounters ancient foundation carvings, broken chalk marks, and forgotten ledgers in the deepest sanctums of the realm.
 - **The Locked Revelation (Reserved for Later Saga):** The mysterious **Primordial Architect** who created the World of Scattered Stories, crafted the mirror floor, and wrote the boundary law to test his own capacity to love... is **Hobbs's own future-past self**—a closed causal hyper-loop that binds the beginning and end of eternity together.
+
+
+---
+
+## 6. True Absolutes: The Ascended Mortals
+
+Beyond the manufactured Watchers, the cosmos holds the rarest and most awe-inspiring beings in the multiverse: **True Absolutes**.
+
+1. **Origin of True Absolutes:**
+   - A genuine Absolute is **not** an artificial construct of the mirror realm.
+   - Every true Absolute was originally a **mortal** born inside a distant, individual universe who faced impossible cosmic suffering, shattered the metaphysical limits of their reality, and **punched through their glass shard from the inside out onto the mirror floor**.
+2. **The Beautiful Cosmic Symmetry:**
+   - **Hobbs's Anomaly:** Hobbs is the singular Absolute who broke *in*—descending from the mirror floor into a mortal story out of love.
+   - **Ascended Absolutes:** The mythical mortals who broke *out*—ascending from a mortal story onto the mirror floor through sheer will.
+3. **Mythical Rarity (Only 3 to 5 in All Infinity):**
+   - True Absolutes are so unimaginably rare that perhaps only **three to five exist across the entire infinite expanse** of the multiverse.
+   - Encountering another true Absolute is a reality-shattering cosmic event.
+   - The corrupted Watchers live in mortal terror of true Absolutes, because an Absolute carries the authentic fire of mortal will, grief, and unyielding Intent that manufactured cosmic laws cannot bind.
