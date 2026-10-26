@@ -194,8 +194,11 @@
 
 ---
 
-## Phase 17: Book 15 — The Last Constant (Chapters 387–414 — SAGA 3 CLIMAX & GRAND FINALE)
+## Phase 17: Book 15 — The Shattered Constant & The Eternal Dawn (Chapters 387–414 — Foundational Saga Finale)
 
 | Sequence | Events | Chapters |
 | :--- | :--- | :--- |
-| **The Strike, The Unveiling, and The Hearth** | The Prismatic Chord strikes Hobbs's chest; Hobbs attempts self-erasure; Brian and the companions uncover the Noble Lie and refuse the sacrifice; Continuation anchors Hobbs into mortality; the World Ruler system dissolves; dawn rises over Harrow Street with no more gods, only family. | Ch. 387–414 |
+| **The Strike & The Unmasking** | Brian launches the Prismatic Chord; Hobbs voluntarily drops his sovereign aura of Niang and opens his arms; the strike penetrates his core; the Dark Mask shatters to dust, revealing Hobbs's bare, tired human face; kinetic energy drops to zero; Hobbs exhales his 412-loop breath into Brian's arms; the clock strikes 00:00 and white light cascades. | Ch. 387–393 |
+| **The Nine Farewells & The Final Present** | In the white cascade, Hobbs gives intimate, tear-soaked farewells to Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo, Dax, Shanli, and Brian; Hobbs strips away the divine burdens of the Seven Runes, transforming them into warm, permanent mortal blessings; Hobbs tells Brian he was the answer because he offered bread; Hobbs dissolves into golden-white motes. | Ch. 394–400 |
+| **The Noble Lie Revealed & The Morning Lawn** | The companions awaken on the dewy lawn outside Calderis University under morning sun; telegraphs confirm the entire cosmos is 100% intact; Shanli deciphers the truth: Hobbs lied and siphoned the entire 12-century entropic debt onto himself alone; the companions weep in awe and grief for their brother who carried the sky; the runes rest as warm, dormant marks. | Ch. 401–407 |
+| **The Eternal Dawn & The World of Scattered Stories** | Dax hammers garden hinges on Harrow Street; tea on the porch with Adaeze and baby Sean; The Accord of Common Ground signed in the Great Hall; former Sigils choose mortal lives; Sena's bakery on Kethys where Ryo eats warm caraway bread and smiles; Shanli places the bound manuscript *The Last Constant* in the library under Call Number One; Brian watches sunset from the clocktower rooftop with the willow whistle; perspective pulls out past the cosmic margin; Hobbs reforms on the silver mirror floor of the World of Scattered Stories, sips chicory tea by a willow campfire, taps Nova's floating glass shard, and whispers: *"I didn't think I would get here again."* | Ch. 408–414 |
