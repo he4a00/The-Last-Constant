@@ -1,83 +1,79 @@
-# Current Story State (End of Chapter 274 / Book 10 Finale — Ready for Book 11, Chapter 275)
+# Current Story State (End of Chapter 302 / Book 11 Finale — Ready for Book 12, Chapter 303)
 
 > [!IMPORTANT]
 > **Baseline for All Future Writing:**
-> This document records the **exact confirmed narrative state at the end of Chapter 274 (Book 10 Finale: *The Horn of the Seven Gates*)**, which serves as the immediate starting point for **Book 11: *The Strike at the Boundary* (Chapter 275)**.
+> This document records the **exact confirmed narrative state at the end of Chapter 302 (Book 11 Finale: *The Labyrinth of Thresholds*)**, which serves as the immediate starting point for **Book 12: *The Origin Core* (Chapter 303)**.
 
 ---
 
 ## 1. Time, Environment, and Physical Location
 
-- **Current Location:** The **Forward Observation Prow of the Flagship *Sovereign Hearth***, breaching the outer threshold of the **Boundary Rift** beyond the Convergence Door-World.
-  - Midnight, void storm; howling sub-spatial turbulence; heavens pulsing in bruised twilight-violet every twelve seconds as the universal countdown accelerates.
+- **Current Location:** The **Causeway of Unwritten Margins**, within the interior of the **Origin Seam**, descending toward the **Three Bridges of the Primary Seam** beneath the **Origin Core**.
+  - Gray temporal ether; non-Euclidean spatial gradients stabilized within thirty paces of Brian by the white water of the Seventh Sigil (Continuation).
+  - Above the chasm, the inverted black iron hourglass of the Origin Core grinds its eight planetary rings every twelve seconds.
+  - The universal countdown stands at: **T-minus seventeen days, twelve hours, forty-three minutes**.
 - **Current Scene / Gathering:**
-  - **Brian Okafor-Lindqvist, Dax Ferro, Shanli Okoro-Venn, Ryo (Crimson Rune), Sovereign Cassian (Iron Rune), Lady Ilyria (Fate Rune), Archon Selwyn Vask (Mind Rune), Lord Amyas (Sun Rune), Lord Corvo (Shadow Rune), Wren Castellan, Professor Donald Farrow, and The Human** stand on the command decks as the armada of two thousand ships charges into the rift.
-  - The crisis of **Book 10: *The Sovereign Concord*** has concluded with the ultimate cosmic turning point:
-    - The Neutral Spire hosted the Grand Summit between the Seven Sigils, mortal representatives (Concord of the Hearth & Nova), and Ancient entities.
-    - The **Nova Protocol** was formally tabled, defended against bureaucratic isolationism by Professor Farrow and Selwyn Vask, and ratified by unanimous sovereign decree, officially integrating Nova as the **Seventh Core Mortal Realm**.
-    - Ryo confronted The Undethroned in the star gardens, maintaining transcendent restraint in honor of his mother Aoi and sister Yuna, proving mortal virtue surpasses demonic malice.
-    - The Shared Feast of the Worlds disarmed cosmic dread with mortal hospitality (Sena's caraway oat-cakes, Nova apples, Umbergate trout, Thessary mint tea).
-    - The Human delivered his legendary toast to mortals who burn their own porridge and gods foolish enough to love them.
-    - The Grand Treaty of the Outer Margin was completely drafted, demarcating peaceful borders.
-    - The Lord of Darkness delivered his devastating philosophical indictment: *"You built a machine of eternal friction... you drafted them into an endless war."*
-    - Hobbs perceived the mathematical truth across ten million timelines: existence under the Rune system will bleed forever.
-    - Hobbs walked with Brian on the parapet, asking what to do when a chimney catches fire; Brian answered: *"I'd tear the chimney down. And build a hearth together."*
-    - Following the signing of the treaty, **Hobbs refused to sign**. He stood up, declared the formal dissolution of the Rune system to grant reality a quiet sunset, and stepped through an ontological white fracture.
-    - The cosmos fractured into three factions:
-      1. **Darkness:** Twilight vanguard defending the dissolution point.
-      2. **The Undethroned:** Desperate predatory horde seeking to butcher the Sigils and harvest their Runes for survival pockets.
-      3. **The Concord of the Hearth:** Mortals, Sigils, and The Human uniting in the **Rebellion of Love** to stop their creator and keep the hearth burning.
-    - The fleets assembled at the Convergence Door-World, the Seven Horns sounded, and the armada breached the rift into the deep void storm.
+  - **The Allied Host (Nova, Vael, Calderis, and the Sigils):** Forty thousand mortal soldiers, gunners, engineers, and archers marching in three disciplined columns down the petrified vellum causeway.
+  - **Sena's Field Kitchen:** Established three leagues behind them on the shattered adamantine terrace of the Outer Wall, keeping the copper boiler steaming with mint and chicory tea and baking bread as a rear supply depot.
+  - **The Command Vanguard:** Brian Okafor-Lindqvist, Dax Ferro, Shanli Okoro-Venn, Archon Selwyn Vask, Lady Ilyria, Legatus Theron of Vael, Captain Amyas, Master Sergeant Garrow, Sovereign Cassian, Lord Corvo, Vit, Dawn, Ryo, and The Human.
+- **The Crisis of Book 11 (*The War of the Three Fronts*) Concluded:**
+  - **Front One (The Red Rift):** Secured by Nova artillery, Dax Ferro's titan tethers (anchoring an eighty-cubit Abyssal Breaker), Theron's magnetic phalanx, and Ryo's transcendent single stroke of *Cold Mercy* that granted peace to General Malakor and nine extinguished worlds.
+  - **Front Two (The Twilight Marches):** Breached by Corvo's canal of molten bronze fire, Cassian's surgical void incisions on the spatial cages, and Vit and Dawn's demolition of the third obsidian pillar, collapsing Darkness's Veil of Resignation.
+  - **Front Three (The Causal Breach):** Penetrated via Selwyn's Cartesian lattices, Ilyria's fate-guided arrows, and Shanli's cartographic mapping of unscripted routes.
+  - **The Breach of the Outer Wall:** The Human introduced an unscripted logical paradox into the three-hundred-cubit adamantine wall with a common mortal sneeze; Brian drove his plain iron short sword into the hairline fracture, flooding the divine equations with living Continuation water. The cosmic lock shattered, and the wall folded into paved terraces.
+  - **The Shared Bread on the Threshold:** The mortal commanders, Sigils, and The Human shared Sena's fresh sourdough bread and chicory tea, reaffirming that mortals fight not for divine perfection, but for the messy right to live, love, make mistakes, and wake up tomorrow.
 - **LOCKED MASTER CANON — TOTAL SECRECY (Strictly Concealed until Book 15 Climax):**
   - **The Absolute Noble Lie:** Hobbs is lying to the entire cosmos about destroying existence. Erasing the system does NOT mean killing mortals or destroying reality—**erasing the system means erasing HOBBS himself.**
   - **MANDATE:** No character knows or suspects the truth. All characters genuinely believe Hobbs is about to extinguish reality into quiet oblivion. Their desperate war across Books 11–15 is fueled by this conviction.
-- **The Impending Journey (Setup for Book 11: *The Strike at the Boundary*):**
-  - The fleet must fight through the two-front war in the Boundary Rift: smashing through The Undethroned's predatory iron dreadnoughts and breaching Darkness's twilight vanguard to reach the Origin Convergence.
+- **The Impending Journey (Setup for Book 12: *The Origin Core*):**
+  - The army must cross the Three Bridges of the Primary Seam, penetrate the intake conduits of the Origin Core, disable the planetary iron mechanisms, and confront the primordial guardians before the countdown strikes zero.
 
 ---
 
 ## 2. Exact Status and Position of Every Present Character
 
-| Character | Location & Physical Condition | Emotional & Tactical State at End of Ch. 274 (Book 10 Finale) |
+| Character | Location & Physical Condition | Emotional & Tactical State at End of Ch. 302 (Book 11 Finale) |
 | :--- | :--- | :--- |
-| **Hobbs (The Absolute)** | Origin Convergence (The Prime Fulcrum); beyond the Boundary Rift. | Resolute, heartbroken, loving. Executing the countdown to dissolve the Rune system (erasing himself so mortals can be free). Believed by all to be executing total cosmic extinction. |
-| **Brian Okafor-Lindqvist** | Bridge of the *Sovereign Hearth*; Seventh Sigil; plain sword drawn. | Leading the armada into the rift. Continuation Rune roaring with living water; sworn to reach the fulcrum and save Hobbs from his own grief. |
-| **Dax Ferro** | Bridge of the *Sovereign Hearth*; forest-green tunic, iron pry-bar. | Unyielding working-class champion. Wept for Hobbs's betrayal, then swore to drag the old man back to the porch by his collar. |
-| **Shanli Okoro-Venn** | Bridge of the *Sovereign Hearth*; green coat, stag-horn button, Diamond Quill. | Lead causal cartographer. Discovered the fulcrum's physical mass variable; navigating the fleet through the Boundary Rift. |
-| **Ryo** | Bridge / Bow of the *Sovereign Hearth*; Crimson Rune; blade unsheathed. | Oldest swordsman; calm, deadly, transcendent. Fighting not for vengeance, but to bring his oldest friend and creator home. |
-| **Sovereign Cassian** | Command of 500 Iron Battle-Barges; Western Reach armada. | Leading the vanguard wedge, ready to shatter demonic dreadnoughts with heavy iron and river-silt ordnance. |
-| **Lady Ilyria** | Bridge of the *Sovereign Hearth*; Fate Rune; silver threads blazing. | Wept for the children, now weaving active defensive shields across the fleet. |
-| **Archon Selwyn Vask** | High Communications Array, *Sovereign Hearth*; Mind Rune. | Channeling the Symphony of the Imperfect through acoustic relays to shield mortal minds against the countdown's static. |
-| **Lord Corvo** | Shadow Ward vanguard; metamorphic stealth-cutters. | Scouting void-crevices and clearing demonic minefields ahead of the heavy barges. |
-| **Lord Amyas** | Eastern Wing; Sun-Garrison golden cruisers. | Illuminating the dark channels with celestial sun-shields. |
-| **Wren Castellan & Prof. Farrow** | Bridge of the *Sovereign Hearth*; Nova delegation. | Operating the Jokin prism batteries; leading Nova's industrial and moral contribution. |
-| **The Human** | Bridge of the *Sovereign Hearth*; patchwork coat, peeled ash staff. | Smashed The Undethroned's cannon; marching beside Brian as field mentor and mediator of the living. |
-| **Adaeze & Kesi Okafor-Lindqvist** | Harrow Street tenement, Aurence. | Safe, baking bread and keeping the home fire burning under the violet countdown sky. |
-| **The Lord of Darkness** | Outer perimeter of Origin Convergence; 500,000 twilight sentinels. | Defending the dissolution point to ensure the creator finishes the sunset. |
-| **The Undethroned** | Southern crevasses of the Boundary Rift; 1,000 iron dreadnoughts. | Severed left arm; mobilizing his horde in rabid panic to butcher the Sigils for survival pockets. |
+| **Hobbs (The Absolute)** | The Prime Fulcrum, inside the deepest sanctum of the Origin Core. | Heartbroken, loving, resolute. Undergoing the self-erasure countdown so mortals can inherit reality unscripted. Believed by all to be extinguishing reality. |
+| **Brian Okafor-Lindqvist** | Vanguard of the Causeway of Unwritten Margins; worn woolen coat, plain iron short sword. | Seventh Sigil glowing with steady, white Continuation water; holding normal physics intact for the marching column; resolute in his vow to reach Hobbs. |
+| **Dax Ferro** | Leading the artillery train with Captain Amyas; hands wrapped in linen bandages. | Veteran blacksmith and master earth-binder; ready to pry apart the planetary iron rings of the core with crowbars and sledges. |
+| **Shanli Okoro-Venn** | Flank of the vanguard; Diamond Quill and field drafting board. | Master cartographer; mapping non-Euclidean pathways and calculating micro-tensor dissipation rates. |
+| **Archon Selwyn Vask** | Beside Shanli; silver spectacles, diamond prism. | Deciphering non-Euclidean syntax; preparing counter-axioms for the core's defense mechanisms. |
+| **Lady Ilyria** | Guarding the center column; silver mantle of fate. | Weaving protective threads across the mortal ranks; moved by the humility of mortal resilience. |
+| **Legatus Theron** | Center phalanx on magnetic charger; gilded cuirass battered. | Imperial commander unified with mortal tenacity; commanding the combined Vael-Nova front. |
+| **Ryo** | Walking beside Brian; plain iron sword sheathed. | The transcendent swordsman; granted peace to General Malakor; calm, centered, walking toward his creator. |
+| **Sovereign Cassian** | Southern scouting wing; twin void daggers sheathed. | Silent void-walker; holding the perimeter against temporal distortion. |
+| **Lord Corvo** | Southern scouting wing; glowing bronze armor, executioner's broadsword. | Radiant hearth-champion; keeping morale high with rough humor and living heat. |
+| **Vit & Dawn** | Ranging the forward flanks; silver stilettos and bearded double-bitted war-axe. | Lethal strike duo; scouting outflanking paths along the vellum chasms. |
+| **Captain Amyas & Sgt. Garrow** | Artillery train; directing horse teams and forty-pound siege cannons. | Calderis and Nova veterans; steady, unyielding working-class officers. |
+| **The Human** | Strolling near Brian; patchwork coat, peeled ash staff, carved willow whistle. | Unscripted saboteur; cracked the Outer Wall; reminding mortals why breakfast matters more than gods. |
+| **Sena & Martha** | Rear terrace at the shattered Outer Wall; cedar field cart. | Operating the field kitchen; keeping the tea hot and the bread baked as the lifeline of the army. |
+| **Adaeze & Kesi** | Harrow Street tenement, Aurence. | Safe, waiting under the violet countdown sky, trusting Brian to bring the morning home. |
 
 ---
 
 ## 3. What Has Happened vs. What Has NOT Happened Yet
 
-### Confirmed Completed Events (Books 1–10: Chapters 1–274)
+### Confirmed Completed Events (Books 1–11: Chapters 1–302)
 - [x] **Books 1–4 (Chapters 1–102):** Calderis University; Proving; *The White King's War*; Astoth purified; Kethys Pale Steppe; walking through closed doors on own feet.
-- [x] **Book 5 (Chapters 103–134):** Convergence Summit; Brian's Shifting Spirit Weapon; Hobbs reveals Final Loop in Chamber of Mirrors; Ryo executes Gorgoroth & Malakor; Valok dismantled; two-mile avatar of Undethroned banished.
+- [x] **Book 5 (Chapters 103–134):** Convergence Summit; Brian's Shifting Spirit Weapon; Hobbs reveals Final Loop; Ryo executes Gorgoroth & Malakor; Valok dismantled; two-mile avatar of Undethroned banished.
 - [x] **Book 6 (Chapters 135–162: *The Unscripted Thread*):** Frayed Margins; Echo farmer Hal; The Human parley; saving Veridia dam; Concord ratified.
 - [x] **Book 7 (Chapters 163–190: *The Shattered Quarantine*):** Calderis underground press; march on Aurence Square; water disarms steam-cannons; Hobbs dissolves void titan with `Niang`; Bureau dissolved; secret treaty.
 - [x] **Book 8 (Chapters 191–218: *The Cold Horizon*):** Polar threshold; Cassian & Corvo; Thessary quicksilver anchored by Dax; 10,000 refugee ships saved; Axis of Nullity severed; Great Thaw across seven systems.
-- [x] **Book 9 (Chapters 219–246: *The Web of Whispers*):** Crystalline Spire of Ilmere; Selwyn Vask rescued; Dax's working-class neural firewall; Primordial Memory Core saved; Hobbs decouples 2,000 sleepers with `Niang` and pipe smoke; Great Aerophone played with Symphony of the Imperfect; Selwyn casts Mind Rune with *"Why?"*; Chrysalis detonates into diamond dust; twelve million mortals awake; Archival Labor Covenant granted to Dax.
-- [x] **Book 10 (Chapters 247–274: *The Sovereign Concord*):**
-  - **Act I (Ch. 247–252):** The Spire Between Worlds; arrival of Nova's ship with Wren and Farrow; arrival of Ancients (Darkness, Undethroned, The Human); Hobbs sits in his brown coat, dampening all cosmic tension; Vaelen opens docket; Wren tables Nova Protocol.
-  - **Act II (Ch. 253–258):** Debate on sovereignty; Farrow and Selwyn dismantle isolationism; Nova Protocol signed and ratified (Nova becomes Seventh Core Mortal Realm); Wren and Selwyn unify Jokin-Rune equations in library; Ryo confronts Undethroned with transcendent restraint in star gardens; Shared Feast of the Worlds (oat-cakes, apples, trout, mint tea); The Human's toast to mortals and the gods who love them.
-  - **Act III (Ch. 259–264):** Boundary demarcation across the leviathan map; Darkness takes the podium with the devastating indictment of the Cosmic Balance Law (*"You built a machine of eternal friction..."*); Hobbs perceives the bleeding timelines across ten million futures; midnight walk with Brian (*"You tear the chimney down"*); Grand Treaty ratified by all parties; Hobbs refuses to sign and stands in silence.
-  - **Act IV (Ch. 265–270):** Hobbs decrees the dissolution of the Rune system; universal horror; Sigils weep and Ryo draws blade; Hobbs departs through white ontological fracture; countdown begins; Three-Way Fracture (Darkness defends, Undethroned seeks slaughter, The Human rallies the Hearth); Brian leads the Rebellion of Love; mobilization of the two thousand ships at Convergence Door-World.
-  - **Act V (Ch. 271–274):** The looming dark over Harrow Street, Calderis, and Ilmere; Shanli and Vaelen prove countdown is mathematically absolute; Brian, Dax, and Shanli swear the vow on the threshold; Seven Horns sound; armada plunges into the Boundary Rift, launching Book 11.
+- [x] **Book 9 (Chapters 219–246: *The Web of Whispers*):** Crystalline Spire of Ilmere; Selwyn Vask rescued; Dax's working-class neural firewall; Primordial Memory Core saved; Hobbs decouples 2,000 sleepers; Great Aerophone played with Symphony of the Imperfect; Chrysalis detonates; Archival Labor Covenant.
+- [x] **Book 10 (Chapters 247–274: *The Sovereign Concord*):** Neutral Spire summit; Nova Protocol ratified (Seventh Core Realm); Shared Feast of Worlds; Darkness's indictment; Hobbs's midnight walk (*"Tear the chimney down"*); Grand Treaty; Hobbs refuses to sign, declares dissolution of Rune system to grant reality rest; departs through white fracture; countdown begins; Three-Way Fracture; armada plunges into rift.
+- [x] **Book 11 (Chapters 275–302: *The War of the Three Fronts*):**
+  - **Act I (Ch. 275–282):** Deployment on Three Fronts; Red Rift artillery duel; Front Three charges vellum causeway; Selwyn's Cartesian lattices; Ilyria's fate threads; The Human's unscripted guidance; First Causal Gate breached.
+  - **Act II (Ch. 283–286):** Dax anchors 80-cubit Abyssal Breaker with titan tethers; Brian heals Trench Seven with white Continuation river; Sena pushes tea cart to frontline trenches; Cassian, Corvo, Vit, and Dawn engage Twilight Wall.
+  - **Act III (Ch. 287–292):** Undethroned manifests molten iron avatar; Battery Seven fires star-iron solids; Theron's magnetic phalanx locks shields with Calderis riflemen; Ryo executes *Cold Mercy* on General Malakor; demonic horde routed; Shanli's courier bird coordinates convergence.
+  - **Act IV (Ch. 293–295):** Corvo's molten bronze river and Cassian's void incisions break outer monoliths; Vit and Dawn assassinate inquisitors and shatter final pillar; Veil of Resignation collapses; Three Fronts converge before 300-cubit Outer Wall of Origin Seam.
+  - **Act V (Ch. 296–302):** The Human sneezes on divine equation, creating unscripted paradox; Brian thrusts iron short sword, channeling Continuation water to shatter primary cosmic lock; Outer Wall folds into paved terraces; countdown at 17 days; army shares Sena's bread and tea on the threshold; forty thousand march down into the Labyrinth of Thresholds toward Book 12.
 
 ---
 
-## 4. Narrative Road Ahead: Book 11 (*The Strike at the Boundary*, Chapters 275–302)
-- [ ] **Book 11: *The Strike at the Boundary*:**
-  - Breaching the Boundary Rift against the twin threats: battling The Undethroned's predatory iron dreadnoughts and penetrating Darkness's twilight vanguard.
-  - Mortal technology (Jokin prism cannons) combined with Sovereign Runes.
-  - The countdown continues to tick downward as the fleets push deeper into the cosmic margins.
+## 4. Narrative Road Ahead: Book 12 (*The Origin Core*, Chapters 303–330)
+- [ ] **Book 12: *The Origin Core*:**
+  - Descending the Causeway of Unwritten Margins and crossing the Three Bridges of the Primary Seam.
+  - Disabling the intake conduits and planetary iron mechanisms of the Origin Core.
+  - Confronting the primordial defenses and unscripted temporal loops.
+  - Pushing toward the Prime Fulcrum as the countdown drops toward the single digits.

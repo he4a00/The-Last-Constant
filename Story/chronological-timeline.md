@@ -147,8 +147,20 @@
 
 ---
 
-## Phase 13: Book 11 — The Strike at the Boundary (Chapters 275–302)
+## Phase 13: Book 11 — The War of the Three Fronts (Chapters 275–302)
 
 | Sequence | Events | Chapters |
 | :--- | :--- | :--- |
-| **The Battle of the Twin Fronts** | Breaching the Boundary Rift; naval clashes with The Undethroned's iron dreadnoughts and Darkness's twilight sentinels; pushing toward the Origin Convergence as the countdown ticks downward. | Ch. 275–302 |
+| **The Red Rift & The First Front** | The armada arrives at the cosmic perimeter. Brian and commanders divide forces across Three Fronts. Front One engages the Undethroned at the Red Rift: Dax Ferro anchors the eighty-cubit Abyssal Breaker with titan tethers; Nova artillery duels demonic siege engines; Brian heals the broken trench with Continuation light. | Ch. 275–285 |
+| **The Twilight Wall & The Causal Breach** | Front Two (Cassian, Corvo, Vit, Dawn) assaults Darkness's 500,000 sentinels and the Veil of Resignation across the Twilight Marches. Front Three (Shanli, Selwyn, Ilyria, The Human) charges the vellum causeway, utilizing Cartesian lattices, fate-guided arrows, and unscripted mortal sabotage to breach the First Causal Gate. | Ch. 280–286 |
+| **The Battle of the Red Rift** | The Undethroned manifests a colossal molten iron avatar; Theron's magnetic phalanx locks shields with Calderis riflemen; Ryo confronts General Malakor (the Flayed Sovereign) and executes the transcendent stroke of *Cold Mercy*, granting peace to nine dead worlds; the demonic horde breaks in rout; Shanli's courier bird coordinates convergence. | Ch. 287–292 |
+| **Piercing the Twilight Veil & The Convergence** | Corvo cuts a canal of molten bronze fire through frozen ash while Cassian severs spatial cages; Vit and Dawn assassinate Shadow Inquisitors and shatter the final obsidian monolith, lifting the Veil of Resignation. The Three Fronts converge before the colossal, three-hundred-cubit Outer Wall of the Origin Seam. | Ch. 293–295 |
+| **The Unscripted Key & The Sundering of the Wall (Book 11 Finale)** | The Human introduces an unscripted logical paradox into the adamantine wall with a simple mortal sneeze; Brian drives his iron short sword into the fracture, flooding the divine equations with Continuation water; the cosmic lock shatters; the Outer Wall folds into paved terraces; the countdown reaches 17 days; the army shares bread and chicory tea from Sena's cart on the threshold before descending into the Labyrinth of Thresholds, launching Book 12: *The Origin Core*. | Ch. 296–302 |
+
+---
+
+## Phase 14: Book 12 — The Origin Core (Chapters 303–330)
+
+| Sequence | Events | Chapters |
+| :--- | :--- | :--- |
+| **The Labyrinth of the Primary Seam** | Navigating the non-Euclidean causeways and the Three Bridges beneath the core; confronting the primal defense automata; racing against the accelerating countdown to reach the base of the cosmic hourglass. | Ch. 303–330 |
