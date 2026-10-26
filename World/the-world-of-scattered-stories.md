@@ -113,3 +113,18 @@ Beyond the manufactured Watchers, the cosmos holds the rarest and most awe-inspi
    - True Absolutes are so unimaginably rare that perhaps only **three to five exist across the entire infinite expanse** of the multiverse.
    - Encountering another true Absolute is a reality-shattering cosmic event.
    - The corrupted Watchers live in mortal terror of true Absolutes, because an Absolute carries the authentic fire of mortal will, grief, and unyielding Intent that manufactured cosmic laws cannot bind.
+4. **Current Status of Other Absolutes (The Void Wanderers):**
+   - The remaining 2 to 4 True Absolutes departed the mirror floor eons ago to explore the boundless, uncharted outer void beyond the hall of mirrors.
+   - They regard the mirror floor as a quiet nursery, remaining indifferent to the Watchers—until Hobbs's colossal war across the four quadrants begins to send massive conceptual shockwaves echoing into the outer darkness.
+
+---
+
+## 7. Operational Principles of Saga 4
+
+### A. The Hostage & Surgical Severance Principle
+- **Why Hobbs Cannot Instantly Erase the Watchers:** Although Hobbs possesses the raw omnipotence to obliterate the corrupted Watchers with `Niang`, millions of living, fragile glass shards are directly tethered into the Watchers' domain architecture.
+- **Surgical Liberation:** An all-out shockwave of Absolute erasure would detonate and shatter millions of innocent universes. Hobbs is forced to wage a meticulous surgical campaign across each quadrant—carefully severing the metaphysical tethers and freeing the shards without cracking their realities.
+
+### B. Dilated Temporal Ratio (Decoupled Time)
+- **Cosmic Scale vs. Planetary Time:** Time in the World of Scattered Stories is decoupled from individual shard timelines.
+- **The 3–5 Year Horizon:** The grueling, seemingly eternal campaigns Hobbs fights across Books 16–20 translate to **only three to five years** on Nova, preserving Brian, Shanli, Dax, and the Sigils in their physical and mental prime.

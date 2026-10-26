@@ -102,6 +102,13 @@
   - The Four Sovereigns are **NOT** genuine Absolutes. They are **The Primordial Watchers**, created by the Primordial Architect as humble caretakers, catalogers, and maintenance overseers of the four quadrants. During the Architect's long absence, they grew corrupted, arrogant, and drunk on power, styling themselves as "Sovereigns" over the glass shards. Their manufactured authority crumples before the true, unsealed presence of an authentic Absolute.
   - **True Absolutes** are mythical ascended mortals from distant universes who overcame impossible trials, broke their reality's limits, and **punched through their glass shard from the inside out onto the mirror floor**. They are exceptionally rare—only **three to five exist across all infinity**—possessing authentic mortal willpower and grief that artificial cosmic laws cannot bind.
 
+### Resolution 16: The Hostage Principle, Temporal Dilation, and Other Absolutes in Saga 4
+- **The Potential Conflict:** Why can't Hobbs delete the Watchers instantly, how much time passes on Nova, and where are the other True Absolutes?
+- **Locked Author Canon:**
+  - **The Hostage Principle:** Millions of fragile glass shards are directly tethered into the Watchers' domain architecture. An all-out erasure blast would shatter innocent universes. Hobbs must wage a careful, 5-book surgical campaign to liberate them safely.
+  - **Temporal Dilation:** Time in the mirror realm is decoupled from shard timelines; Hobbs's seemingly eternal 5-book war translates to **only 3 to 5 years** on Nova, keeping Brian, Shanli, Dax, and the Sigils in their prime.
+  - **The Void Wanderers:** The other 2 to 4 True Absolutes departed the mirror floor eons ago to explore the outer void, remaining indifferent to the Watchers until Hobbs's massive wars create cosmic ripples.
+
 ---
 
 ## 2. Intentionally Unresolved Mysteries (Reserved for Future Chapters)

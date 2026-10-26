@@ -52,6 +52,18 @@ Every floating glass shard vibrates with a distinct harmonic frequency:
 - **The Four Sovereigns are NOT Absolutes:** They are **The Corrupted Primordial Watchers**—originally created by the Primordial Architect as mere caretakers and archivists of the four quadrants. In the Architect's absence, they grew arrogant and began styling themselves as "Sovereigns", treating living universes as toys, specimens, or fuel. Their manufactured authority crumples before the true, unsealed presence of an authentic Absolute.
 - **True Absolutes (Ascended Mortals):** Genuine Absolutes are mortals born in distant individual universes who endured impossible trials, shattered their reality's limits, and **punched through their glass shard from the inside out onto the mirror floor**. They are extraordinarily rare—only **three to five exist across the entire infinite expanse**—making Hobbs's status as a true Absolute an unassailable reality.
 
+### E. The Hostage & Surgical Severance Principle
+- **Why Hobbs Cannot Instantly Erase the Watchers:** Although Hobbs possesses the raw omnipotence to obliterate the corrupted Watchers, each Watcher has tethered millions of living, fragile glass shards directly into their domain architecture.
+- **Surgical Liberation:** An all-out shockwave of Absolute erasure would detonate and shatter millions of innocent universes. Hobbs is forced to wage a meticulous, 5-book surgical campaign across each quadrant—carefully severing the metaphysical tethers, dissolving stasis nets, and freeing the shards without cracking their reality.
+
+### F. Dilated Temporal Ratio (Decoupled Time)
+- **Cosmic Scale vs. Planetary Time:** Time in the World of Scattered Stories is decoupled from individual shard timelines.
+- **The 3–5 Year Horizon:** The grueling, seemingly eternal campaigns Hobbs fights across Books 16–20 translate to **only three to five years** on Nova. This preserves Brian, Shanli, Dax, and the Six Sigils in their physical and mental prime, while honoring the symbolic 'four years' timeline of their original Calderis bond.
+
+### G. The Other True Absolutes (The Wanderers of the Void)
+- The remaining 2 to 4 True Absolutes in existence are ancient ascended mortals who completed their journeys eons ago and departed the mirror floor to wander the uncharted outer void beyond the hall of mirrors.
+- They remain indifferent to the squabbling of the Watchers—until Hobbs's colossal war across the four quadrants begins to send massive conceptual shockwaves echoing into the outer darkness.
+
 ---
 
 ## 3. Five-Book Arc Breakdown (Books 16–20)
