@@ -175,4 +175,16 @@
 
 | Sequence | Events | Chapters |
 | :--- | :--- | :--- |
-| **The Precipice of Reality** | Advancing across the final half-league of white star-stone toward Hobbs; overcoming the philosophical defense of the Lord of Darkness; confronting the creator on the brink of non-existence as the countdown ticks toward zero. | Ch. 331–358 |
+| **The First Star Dies & The Titan's Advance** | The march across the Great Causeways begins; the first celestial anchor star dies; Harrow Street sings and lights candles, tethered through Dax's Bond-Anchor; the Undethroned manifests an 800-cubit titan body in the magma sea; Battery Seven deploys pneumatic drills, anchor pins, and Vael magnetic shields. | Ch. 331–336 |
+| **The Iron Barrage & The Stroke of Cold Mercy** | Battery Seven's canister and lodestone penetrators sever the demon king's cleaver; Dax drives the Bond-Anchor into the bridge fault, absorbing titanic shockwaves; Ryo steps onto the parapet with the formless Spirit Weapon of Destruction; executing *Cold Mercy*, Ryo severs the primordial core without malice; the demon king dissolves into inert ash, sealing the magma sea into obsidian; the second star falls (6 days remaining). | Ch. 337–342 |
+| **The Wall of Twilight & The Parable of the Hearth** | The vanguard encounters the Lord of Darkness on the Third Causeway; Darkness indicts their struggle as selfish cruelty (*"Why drag your father back into the burning house?"*); the Sigils fall into grief and silence; The Human's earthy snort breaks the trance; Cassian reveals the Void is a doorway to the cleared field; Brian delivers the Harrow Street chimney fire parable (*"We came to take the bucket out of his hands"*); Darkness locks the bridge in immovable stasis; third star falls (4 days remaining). | Ch. 343–348 |
+| **The Burning of the Coat & Darkness Yields** | Weapons fail against stasis; The Human unties his rope belt; Shanli recognizes the coat as woven from 30,000 discarded timelines; The Human throws his coat into the boundary, unraveling it into golden unscripted timeline fire (*"Dead worlds don't need a coat. Living kids do"*); the unscripted bridge spans the abyss; The Human gifts Brian his willow whistle and fades peacefully; Darkness sees his cedar staff sprout green leaves, yields, reveals Hobbs's Noble Lie (self-erasure to free mortals), and dissolves into gentle twilight. | Ch. 349–353 |
+| **The Base of the Spire & The First Step (Book 13 Finale)** | Vanguard crosses onto the Foundation Plateau; bivouac and canal songs; countdown drops to 72 hours (3 days); fourth anchor star darkens; army reaches the freestanding spiral Staircase of White Light; Amyas and Theron lock the 24-howitzer perimeter; Brian, Dax, Shanli, Ryo, Cassian, and Corvo prepare; Brian places his hobnailed boot onto the first step; high above at the summit, Hobbs turns his head, hears his apprentice, and whispers: *"You stubborn little bastard."*, launching Book 14: *The Stand Before the Absolute*. | Ch. 354–358 |
+
+---
+
+## Phase 16: Book 14 — The Stand Before the Absolute (Chapters 359–386)
+
+| Sequence | Events | Chapters |
+| :--- | :--- | :--- |
+| **The Ascent of the Spiral** | Brian and the five companions ascend the Staircase of White Light, passing through the accumulated strata of the eight cycles; confronting Hobbs at the summit; the battle of philosophies over the Noble Lie and mortal free will as the 72-hour countdown expires. | Ch. 359–386 |
