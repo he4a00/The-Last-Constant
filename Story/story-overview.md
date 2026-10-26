@@ -32,11 +32,17 @@
 >     - **Book 13 (Ch. 331–358):** *The March on the Convergence* (The united mortal and cosmic forces arrive at the origin convergence point where Hobbs is enacting the dissolution).
 >     - **Book 14 (Ch. 359–386):** *The Stand Before the Absolute* (The ascent of the Origin Spire through stripped concepts and mortal memory anchors; facing Hobbs on the Throne of Stillness; discovering that individual attacks fail and forging the Seven-Rune resonance that creates the only friction of Absolute power capable of piercing his core; the Dark Mask hairline-cracks).
 >     - **Book 15 (Ch. 387–414):** *The Shattered Constant & The Eternal Dawn* (The combined Seven-Rune strike lands as Hobbs willingly lowers his defenses to receive it; Hobbs delivers his deeply personal, tear-soaked farewell to each of his nine companions individually—Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo, Dax, Shanli, and Brian—and bestows his final gift: the Runes remain with them forever, but never need to be drawn in war again; Hobbs dissolves in blinding light; existence survives intact as the morning breeze wakes them on Calderis lawn, revealing Hobbs bore the entire erasure alone; in the final scene, Hobbs reforms in the secret World of Scattered Stories upon a floor of infinite glass shards containing whole universes, whispering *"I didn't think I would get here again"*).
->   - **Books 16+ (Saga 4: The Odyssey of Scattered Stories & The Other Absolutes):**
->     - The hyper-cosmic horizon where existence thrives without a hidden god, Ancients live autonomous lives, and the Seven Sigils, Shanli, and Dax discover **The World of Scattered Stories** (a realm known strictly to Hobbs alone).
->     - **The Other Absolutes:** In this uncharted meta-realm, they discover that Hobbs is not the only Absolute—other supreme creators and sovereign storytellers exist across infinity, expanding the saga into a staggering new dimension as the Sigils journey across unknown realities to bring Hobbs home.
->     - **Nova's Cosmic Destiny (Locked Canon Ruling):** Nova stands proudly as the Seventh Core Mortal Realm of the Concord of the Hearth, its scholars and citizens exploring the stars alongside the Sigils.
->     - **The Noble Lie of the Absolute (Locked Master Climax — Strictly Concealed until Book 15):** Hobbs lied to the entire cosmos about destroying existence, letting them believe total oblivion was coming so they would unite and fight for life. **No character knows the truth until the final seconds of Book 15.** His supreme sacrifice was erasing himself alone, freeing existence forever from the Cosmic Balance Law and leaving his friends in stunned, weeping awe as he drifts into the World of Scattered Stories.
+>   - **Books 16–20 (Saga 4: The Odyssey of Scattered Stories & The War of the Four Sovereigns, Ch. 415–554):**
+>     - **Core Focus & POV:** Strictly centered on Hobbs (The Absolute). The companions live in peaceful ignorance on Nova and the Concord, believing Hobbs sacrificed himself.
+>     - **True Origin of the Absolute:** Hobbs was born directly inside the World of Scattered Stories (*The Hall of Unwritten Mirrors*) as an innate Absolute. Cataloged all universes from A to Z until numb with boredom. The First Tear fell when he saw three students laughing and six warriors weeping, driving him to break out of the realm by violent force to live among them.
+>     - **Combat Dynamic:** Unfettered `Niang` and absolute ontological erasure without dampers, showing why he was feared as the Rebel Absolute.
+>     - **The Silent Glimpses:** At the end of each book, Hobbs looks into Nova's glass shard to witness a quiet, heartwarming mortal scene (Brian having tea, Dax fixing a roof, Sena baking), fueling his will to fight alone.
+>     - **Book 16 (Ch. 415–442):** *The Solitary Absolute* (Hobbs returns to the mirror floor; unseals his full aura against **The Sovereign of the Static Mirror**: *"Did you forget how I ended up leaving this place? Don't mess with me, I can make you all disappear once again."*; origin flashback; anchors Nova's shard).
+>     - **Book 17 (Ch. 443–470):** *The Web of False Fates* (Hobbs invades the southern mirror quadrant ruled by **The Sovereign of Puppet Strings**, liberating enslaved universes used as scripted marionettes).
+>     - **Book 18 (Ch. 471–498):** *The Chasm of Nullity* (Hobbs battles **The Sovereign of the Endless Void** in the dark quadrant of cold anti-matter, standing against conceptual erasure).
+>     - **Book 19 (Ch. 499–526):** *The Maw of Devouring Stars* (Hobbs confronts **The Sovereign of Absolute Hunger**, who devours smaller glass shards to expand its power; Hobbs severs its reality-maw).
+>     - **Book 20 (Ch. 527–554):** *The Throne of the Shattered Mirror* (The remnants of the Four Sovereigns form a desperate grand convergence to annihilate Hobbs; Hobbs unleashes the total sovereign stillness of `Niang`, shattering their dominion and establishing undisputed peace across the mirror realm).
+>     - **The Master Mystery (Planted Seed):** The ancient Primordial Architect who created the World of Scattered Stories and wrote the forbidden law was Hobbs himself (a closed causal loop / future-past self), seeded with quiet clues but held for a massive revelation in a future saga.
 
 ---
 
@@ -64,8 +70,15 @@ flowchart TD
         B13 --> B14["Book 14: The Stand Before Absolute (Ch. 359–386)"]
         B14 --> B15["Book 15: The Shattered Constant (Ch. 387–414)"]
     end
-    subgraph SAGA4["Saga 4: The Odyssey of Scattered Stories (Books 16+)"]
-        B15 --> B16["Books 16+: The World of Scattered Stories & Other Absolutes"]
+    subgraph SAGA4["Saga 4: The War of the Four Sovereigns (Books 16–20, Ch. 415–554)"]
+        B15 --> B16["Book 16: The Solitary Absolute (Ch. 415–442)"]
+        B16 --> B17["Book 17: The Web of False Fates (Ch. 443–470)"]
+        B17 --> B18["Book 18: The Chasm of Nullity (Ch. 471–498)"]
+        B18 --> B19["Book 19: The Maw of Devouring Stars (Ch. 499–526)"]
+        B19 --> B20["Book 20: The Throne of Shattered Mirror (Ch. 527–554)"]
+    end
+    subgraph SAGA5["Saga 5+: The Expedition Beyond Reality (Books 21+)"]
+        B20 --> B21["Books 21+: The Companions' Journey to Reach Hobbs"]
     end
 ```
 

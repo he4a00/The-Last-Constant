@@ -36,7 +36,13 @@
 
 ## 3. Background & Deep History
 
-1. **The Reincarnation Loops & The Hesitation on the Broken Hill (*Book Three — The Last Loop*):**
+1. **True Primordial Origin: The World of Scattered Stories (Locked Author Ruling):**
+   - **Innate Birth in the Mirror Plain:** Hobbs was born directly inside the **World of Scattered Stories** (*The Hall of Unwritten Mirrors*) as an innate, fully awakened Absolute. No parents, no explanation, no lineage. He emerged possessing boundless omnipotence from his very first instant.
+   - **The Prison of Eternity & The Master Catalog:** Leaving the realm of mirrors was strictly forbidden by an ancient primordial law. For an eternity, Hobbs existed in absolute solitude surrounded only by floating glass shards reflecting living universes. To combat total numbness, he cataloged every universe and timeline from A to Z, knowing everything that has happened, is happening, and could ever happen.
+   - **The First Tear:** One day in that endless eternity, Hobbs looked into an unindexed glass shard of "what will be" in a small mortal universe: three university students laughing together, and six warriors weeping over a tomb. For the first time in an eternity, an unbearable ache bloomed in his chest, and the Absolute wept. He resolved to enter their reality, to share their grief, and to relieve their suffering.
+   - **The Breakout by Force:** Defying the forbidden law, Hobbs summoned his primordial power, shattered the boundary chains, and fought his way out by violent force—overpowering the rival Absolutes and Wardens who attempted to restrain him—and plunged his soul into the glass shard of Nova.
+
+2. **The Reincarnation Loops & The Hesitation on the Broken Hill (*Book Three — The Last Loop*):**
    - For countless lifetimes, Hobbs was reborn alongside his six childhood companions (Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo). In every cycle, they perished against the encroaching horrors.
    - **The Hesitation on the Broken Hill:** In the Final Loop, Hobbs deliberately withheld his omnipotence out of a tragic, desperate hope that mortals could stand on their own feet and triumph through their own strength without breaking the universe with divine resets. But demonic butchers serving **The Undethroned** breached the flank into Ryo's cottage, slaughtering Ryo's mother and little sister. Hobbs arrived too late, finding Ryo weeping in their blood. The horror broke Ryo's spirit and shattered Hobbs's restraint, forcing him to awaken as the Absolute, end the loops, and forge the Seven Runes—entrusting Destruction to Ryo.
 2. **The Peaceful Loop (*Book Four — An Ordinary Peace*):**
@@ -89,3 +95,10 @@
 ## 6. Current Knowledge State (Book 5)
 - Fully unmasked to Brian (Ch. 78), Shanli and Dax (Ch. 103, 105), and re-united with all Seven Sigils.
 - Directing the cosmic defense against The Undethroned's mobilization in the Obsidian Pit while overseeing Brian's training in the Primordial Crucible.
+
+---
+
+## 7. Saga 4 Development: The Solitary Sentinel (Books 16+)
+- **Return to the Mirror Plain:** After enacting the Noble Lie and dissolving in Book 15, Hobbs reforms in his native World of Scattered Stories.
+- **The Unsealed Aura (Locked Author Scene):** When **The Sovereign of the Static Mirror** threatens to crush Nova's peaceful glass shard, Hobbs drops his restraint entirely, chilling the cosmos to absolute zero and issuing his terrifying warning: *"Did you forget how I ended up leaving this place? Don't mess with me. I can make you all disappear once again."*
+- **The Sentinel of the Hearth:** Standing solitary vigil over the single glass shard of his loved ones, prepared to wage war against the Other Absolutes to ensure their peace is never broken.

@@ -52,7 +52,28 @@ Above all individual worlds and their local power systems stands a single cosmic
 
 ---
 
-## 4. Related World Documents
+## 4. The Meta-Cosmology: The World of Scattered Stories (Saga 4+)
+
+Far beyond the outer boundaries of Nova's cosmos, past the Convergence Point and the margins of space-time, lies the **World of Scattered Stories** (*The Hall of Unwritten Mirrors*):
+
+1. **The Architecture of the Mirror Floor:**
+   - An infinite, twilight plain composed of cracked obsidian and silver mirror.
+   - Above the floor drift countless **floating glass shards**. Each shard is not an illusion, but a living, breathing universe or timeline (a "Story").
+2. **The Other Absolutes & The Four Regional Sovereigns:**
+   - The Scattered World is populated by other entities born with the power of Absolutes, who view universes as cold specimens or playthings in jars:
+     - **The Sovereign of the Static Mirror** (Quadrant of Reflection & Cold Observation).
+     - **The Sovereign of Puppet Strings** (Quadrant of Manipulation & Scripted Fates).
+     - **The Sovereign of the Endless Void** (Quadrant of Nullity & Anti-Matter).
+     - **The Sovereign of Absolute Hunger** (Quadrant of Cosmic Consumption).
+3. **The Ancient Boundary Law:**
+   - Leaving the World of Scattered Stories to enter a story is strictly forbidden by an ancient, foundational law.
+   - Hobbs is the only known entity who broke this law by raw force, fighting his way out to become mortal on Nova.
+4. **The Primordial Architect (Planted Mystery):**
+   - The ancient entity who designed the mirror realm and established the boundary law is secretly Hobbs's future-past self—a closed causal hyper-loop that will be fully uncovered in a later saga.
+
+---
+
+## 5. Related World Documents
 
 - [world-history.md](world-history.md) — Deep cosmic timeline, Okehuang's Era, Seeding Night (41 years ago), and the 4-year Calderis timeline.
 - [geography.md](geography.md) — Detailed locations on Nova (Meridian, Calderis University, Aldergrove Preserve) and across the wider cosmos.
