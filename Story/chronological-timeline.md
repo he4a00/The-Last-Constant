@@ -127,4 +127,16 @@
 
 | Sequence | Events | Chapters |
 | :--- | :--- | :--- |
-| **The Eastern Infiltration & The Hive Lullaby** | Departure from Umbergate into the eastern quadrant; psychological espionage and archival defense against The Undivided; rescuing Selwyn Vask (Mind Rune) in Ilmere; Dax's neural firewall; The Symphony of the Imperfect. | Ch. 219–246 |
+| **The Crystalline Spires & The Smiling Academies** | Departure from the northern terrace; arrival at Ilmere; uncovering the tranquil horror of the enmeshed academies; encountering the bleeding, besieged Selwyn Vask; analyzing the Hive Lullaby of The Undivided; Dax's physical grounding repelling the first mental intrusion. | Ch. 219–224 |
+| **The Archival Infiltration & The Core** | Dax establishes the working-class neural firewall; covert infiltration of restricted scriptoriums; rescuing Archon Linnea; heist of the Unwritten Page; Brian extracts the Primordial Memory Core, aborting the historical rewrite; hairline fractures spread across collegiate wards. | Ch. 225–230 |
+| **The Silent Alley & The Herald of Consensus** | Refuge in *The Gilded Leaf* tea shop; brewing mint tea and sharing dock-strike stories; Shanli maps the 432-kilocycle carrier wave; discovery and inoculation of Mara and seven apprentice scribes; manifestation of four-headed avatar **The Voice of the Many**; Hobbs delivers philosophical rebuke of perfection, grounding 2,000 citizens with a soundless pulse of `Niang`. | Ch. 231–236 |
+| **The Great Aerophone & The Shattering** | Assault through subterranean pneumatic tunnels; Dax and apprentices hold catwalks with non-lethal wash valves and nets; Brian and Selwyn enter Labyrinth of Mirrors, thawing frozen memories; Dax opens 5-pace Primary Hydraulic Sluice; Shanli plays **Symphony of the Imperfect** on 300 bronze pipes; Selwyn strikes core with First Question (*"Why?"*); Chrysalis detonates into diamond dust; twelve million citizens awake. | Ch. 237–242 |
+| **Ink on White Paper & The Sovereign Concord (Book 9 Finale)** | Great Library flings open windows to wind and joyful debate; Selwyn establishes Archival Labor Covenant giving working guilds permanent council veto; Diamond Quill gifted to Shanli; Mara made High Warden of Pneumatics; Cassian and Corvo arrive via spatial link; midnight summit on high balcony; Hobbs points to **Neutral Spire**, launching Book 10. | Ch. 243–246 |
+
+---
+
+## Phase 12: Book 10 — The Sovereign Concord (Chapters 247–274)
+
+| Sequence | Events | Chapters |
+| :--- | :--- | :--- |
+| **The Neutral Spire & The Convergence** | Transit to the cosmic fulcrum; the gathering of the five sigils (Iron, Shadow, Mind, Continuation, and the Anchor); unearthing the First Architect's blueprints; deliberating the final reunification of the Mirror World and the Prime Loom. | Ch. 247–274 |
