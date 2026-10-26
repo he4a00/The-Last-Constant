@@ -139,4 +139,16 @@
 
 | Sequence | Events | Chapters |
 | :--- | :--- | :--- |
-| **The Neutral Spire & The Convergence** | Transit to the cosmic fulcrum; the gathering of the five sigils (Iron, Shadow, Mind, Continuation, and the Anchor); unearthing the First Architect's blueprints; deliberating the final reunification of the Mirror World and the Prime Loom. | Ch. 247–274 |
+| **The Spire Between Worlds & The Nova Protocol** | Arrival at the floating star-stone citadel of the Neutral Spire; delegations of Seven Sigils, mortals, and Ancients assemble; Hobbs sits in his brown coat, dampening all cosmic tension; Wren Castellan tables the Nova Protocol. | Ch. 247–252 |
+| **The Debates & The Shared Feast** | Farrow and Selwyn dismantle bureaucratic isolationism; Nova Protocol signed and ratified (Nova becomes Seventh Core Realm); Wren and Selwyn unify Jokin-Rune physics in the library; Ryo confronts Undethroned with transcendent restraint in star gardens; Shared Feast of the Worlds (caraway oat-cakes, Nova apples, smoked trout); The Human's toast to mortals and the gods who love them. | Ch. 253–258 |
+| **The Indictment & The Secret Insight** | Boundary demarcation across the leviathan map; Darkness delivers chilling indictment of the Cosmic Balance Law (*"You built a machine of eternal friction..."*); Hobbs perceives ten million bleeding futures; midnight walk with Brian (*"You tear the chimney down"*); Grand Treaty ratified by all parties; Hobbs refuses to sign. | Ch. 259–264 |
+| **The Sunset Decree & The Three-Way Fracture** | Hobbs announces formal dissolution of the Rune system to grant reality a quiet rest; universal horror and grief; Hobbs departs through white ontological fracture; countdown begins; Three-Way Fracture (Darkness defends dissolution, Undethroned seeks predatory slaughter, The Human rallies the Hearth); Brian leads Rebellion of Love; mobilization of 2,000 ships at Convergence Door-World. | Ch. 265–270 |
+| **The Looming Dark & The Horn of the Seven Gates (Book 10 Finale)** | Violet countdown over Harrow Street, Calderis, and Ilmere; Shanli and Vaelen prove countdown is mathematically absolute; Brian, Dax, and Shanli swear the vow on the threshold; Seven Horns sound across the void; armada breaches Boundary Rift into the storm, launching Book 11. | Ch. 271–274 |
+
+---
+
+## Phase 13: Book 11 — The Strike at the Boundary (Chapters 275–302)
+
+| Sequence | Events | Chapters |
+| :--- | :--- | :--- |
+| **The Battle of the Twin Fronts** | Breaching the Boundary Rift; naval clashes with The Undethroned's iron dreadnoughts and Darkness's twilight sentinels; pushing toward the Origin Convergence as the countdown ticks downward. | Ch. 275–302 |
