@@ -55,18 +55,19 @@ Due to decoupled temporal dilation, Hobbs's grueling five-book campaign in the m
 - **Dax Ferro (~25 years old):** Chief Architectural Engineer of Aurence and Meridian, famous for designing earthquake-proof magnetic bridges and unbreakable garden gates.
 - **The Six Former Sigils:** Living peaceful civilian lives across the Concord—Ryo working the wheat fields and bakery on Kethys alongside Sena and Amyas; Cassian managing acoustic tea houses in Umbergate; Ilyria weaving wool shawls; Selwyn logging histories in Ilmere; Corvo tending the community forge.
 
-#### The Four Forensic Breadcrumbs:
-1. **The Willow Whistle's Harmonic:** The willow whistle Hobbs carved for Brian on Harrow Street (which Brian left on the clocktower belfry in Ch. 412) begins to vibrate at 3:14 AM every 43 days. It produces no physical acoustic wave; rather, it resonates with pure **glass-resonance**—a warm golden hum that vibrates in direct sympathy with Hobbs's heartbeat across the mirror floor.
-2. **The Astronomical Parallax Anomaly (The Zero-Friction Horizon):** Shanli, analyzing deep cosmic surveys with Wren Castellan's supercooled silver-wired quartz sensors in Aurence, discovers that Nova's sky has a mathematically impossible 0.0000001% damping curve. Space is "too quiet." Light from distant galaxies does not scatter according to thermodynamic laws; it is being filtered through an external boundary of absolute ontological rest—Hobbs's signature **presence filter**.
-3. **The Cardiac Resonance of the White Rune:** When Hobbs battles the Sovereign of Absolute Hunger (Book 19) and the Grand Convergence (Book 20), the sheer ontological recoil of `Niang` ripples across the mirror floor. On Nova, Brian collapses as the dormant White Rune flares with blinding heat—not from hostility, but with an unmistakable surge of **familiar brotherly grief and physical exhaustion**.
-4. **The Bleeding Slate Scrip in the Vault of Relics:** In the Door-World's Vault of Ordinary Relics, an uncataloged slate scrip suddenly develops silver ink bleeding through the stone. It records coordinates written in Hobbs's unmistakable handwriting: realities cataloged from A to Z, ending with the exact dimensional coordinates of Nova and the words: *"Keep the fire burning. I have the watch."*
+#### The Discovery Mechanism: The Resonance of the Seven Runes
+In Book 15, Chapter 398 ("The Final Present"), Hobbs modified the Seven Runes resting inside Brian, Dax, Shanli, Ryo, Cassian, Ilyria, Selwyn, Amyas, and Corvo into warm, permanent dormant gifts.
 
-#### The Revelation & The Vow:
-Shanli lays the charts across the table on Harrow Street. Brian reads the telemetry, touches the hot mark on his chest, and breaks down in tears of furious, agonizing love.
-> *"He didn't rest. He never intended to rest. He absorbed the debt and took the dark alone so we could eat warm bread in the morning. He's out there, right now, fighting for us in an empty room."*
+Because those Runes originated directly from Hobbs's sovereign soul, **when Hobbs unleashes his full unsealed Absolute presence across the mirror floor during Saga 4's multi-front cold war, the Seven Runes on Nova vibrate in sympathetic harmonic resonance!**
 
-Brian slams his fist onto the table. Dax's blue static sparks with golden heat. The Six Sigils arrive via Concord portals. Ryo draws his chipped dagger from Loop 104:
-> *"He carried us through four hundred and twelve lifetimes. We are not letting him carry the sky alone for one more day."*
+1. **The Subtle Tremor (Year 1–2):** For the first two years, Brian and the former Sigils believe Hobbs is dead. They mourn him and live quiet mortal lives. But periodically, Brian feels a phantom ache over his sternum; Dax's anvil-mark tingles with heat; Ryo's shoulder twitches with cold. At first, they assume it is residual psychosomatic trauma from the Spire.
+2. **The Combat Spikes (Year 3–4):** As Hobbs's battles with the Four Sovereigns escalate, the tremors become unmistakable spikes of foreign exhaustion, kinetic strain, and raw sovereign power. Shanli and Selwyn systematically chart the timestamps of every flare across all nine former bearers.
+3. **The Proof of the Source:** Shanli and Selwyn realize the mathematical truth: *These are combat spikes.* The power isn't fading—it is actively being drawn from the primordial source. Someone is out there, right now, fighting for their life against impossible odds. The source is Hobbs!
+4. **Hobbs's Blindness:** **Hobbs does not notice this resonance.** The Four Sovereigns are terrifying cosmic titans requiring 100% of Hobbs's focus, tactical calculation, and survival instincts; a single split-second distraction would cost millions of hostage shards. Hobbs believes his friends are living in peaceful ignorance, unaware that his own unleashed power is signaling them.
+
+#### The Vow:
+Shanli lays the charts across the kitchen table on Harrow Street. Brian reads the telemetry, touches the burning mark on his chest, and breaks down in tears of furious, agonizing love:
+> *"He didn't erase himself into nothingness. He never intended to rest. He bore the erasure alone, and he's out there right now, bleeding in the dark to keep our sky safe. We are not letting our brother fight alone for another day."*
 
 ---
 
@@ -135,8 +136,12 @@ flowchart TD
   - **Act I (Ch. 611–616):** The *Hearth-Farer* sails along the wake of stillness left by Hobbs. Passing through the Northern Quadrant: crystalline spires where shards once pinned in static stasis now float freely, humming warm golden frequencies.
   - **Act II (Ch. 617–622):** The Southern Quadrant: encountering the severed remnants of the Causal Spindle. The companions discover millions of liberated universes celebrating their release from scripted tragic fates. They hear alien myths of the "Sovereign in the Soot Coat who broke our chains and vanished without taking a throne."
   - **Act III (Ch. 623–628):** First contact with an alien mortal crew that has ventured out onto their shard's margin. A profound exchange of stories, tea, and music between Calderis scholars and an insectoid civilization freed from the Puppet Strings. Shanli records their songs: *"He saved us all, yet he walks alone."*
-  - **Act IV (Ch. 629–634):** The meeting with **Aethelgard the Unbroken**, one of the rare **True Absolutes (Ascended Mortals)** wandering the void. Aethelgard manifests as a towering, star-draped warrior who punched through her universe two million eons ago. She confronts the *Hearth-Farer*, stunned that frail mortals have stepped onto the mirror floor together in a wooden boat: *"An Absolute walks alone. How do you insects survive here?"*
-  - **Act V (Ch. 635–638):** Brian steps forward with his clear-water soul: *"We survive because we love each other. We are not here to ascend. We are here to bring our brother home."* Aethelgard is shaken to her core; she points them toward the center: *"Go. He has held the center against the entire sky, but his heart is starving."*
+  - **Act IV (Ch. 629–634):** The Encounter with **The Ascended One (The True Absolute)**.
+    - *The Lore of the Ascended:* The Ascended Ones were once ordinary humans in distant, forgotten realities who faced cosmic trials so extreme that their spiritual presence became *too heavy for their home worlds*—their sheer mass risked collapsing their realities from within. An anonymous savior—**The First Architect**—intervened eons ago, caused them to ascend, and gave them an enigmatic purpose to be discovered later. The Ascended Ones revere the First Architect with deep, quiet respect, though they have never seen his face.
+    - *The Curiosity of the Immortal:* One of these ancient Ascended wanderers intercepts the *Hearth-Farer*. He does not attack—why would an immortal crush insects? He is struck by profound, impossible curiosity: *These travelers have not ascended.* They are still frail, bleeding mortals in a wooden boat, yet they walk the mirror floor carrying an inexplicable, harmonious power!
+    - *The Hobbs Cadence:* The Ascended One talks **just like Hobbs**—immortal, weary, knowing things, casually measuring universes like they are ordinary pebbles (*"That spiral galaxy three leagues to the left burned out two minutes ago; about eighty billion lives had breakfast, fought four wars, and turned to dust while I was watching you hoist your sail"*). He has that same ancient, slightly detached, bone-deep experienced demeanor that chills Brian, Dax, and Shanli to their souls.
+    - *The Mark of the First Architect:* Leaning over the gunwale, the Ascended One senses the modified Runes and the Clear-Water Soul. His casual demeanor shatters into stunned reverence: *"You carry the handwriting of the First Architect. The First Absolute... the one who vanished into the dark. Where did fragile dust like you find his signature?"*
+  - **Act V (Ch. 635–638):** Brian steps forward with his clear-water soul: *"He's not a myth to us. He's our brother. We shared bread on Harrow Street, and we are here to bring him home."* The Ascended One looks at the nine companions in quiet awe, murmuring: *"The First Architect threw his throne away to live with mortals... and the mortals built a boat to cross eternity for him. Incredible."* He points them toward the geometric center: *"Go. The Sovereigns made a cage of the center, and he is holding the sky alone. Don't let him starve."*
 
 ---
 
@@ -163,7 +168,7 @@ flowchart TD
     - Brian does not stop. He walks directly through the field of stillness—his clear-water soul and White Rune matching Hobbs's frequency with zero friction.
     - Brian grabs Hobbs by the lapels of his torn student coat, tears pouring down his face, and screams:
       > **"You told us we were brothers! You sat on Harrow Street and ate our bread! Brothers don't leave each other behind to rot in the dark, Hobbs! What kind of peace did you think you gave us? A peace where we laugh while our brother bleeds alone for eternity?! We refuse it! We are taking you home!"**
-    - Dax slams his massive arms around both of them, sobbing into Hobbs's neck: *"You stubborn, arrogant idiot teacher! You think you're the only one who gets to carry something?!"*
+    - Dax slams his massive arms around both of them, sobbing into Hobbs's neck: *"You stubborn, arrogant idiot brother! You think you're the only one who gets to carry something?!"*
     - Shanli strikes Hobbs's chest with her notebook, weeping: *"Page four hundred and fourteen was not the end of the story, Hobbs! We wrote four hundred and fifteen together!"*
     - Ryo, Cassian, Ilyria, Selwyn, Amyas, and Corvo step forward, placing their hands on Hobbs's shoulders. Ryo whispers: *"The war is won, brother. Put the cleaver down. Let us sit with you."*
   - **Act V (Ch. 691–694):** The breakdown of the Absolute. For the first time since the Final Loop, Hobbs drops `Niang` to the floor. The immovable sovereign collapses to his knees, burying his face in Brian's shoulder, weeping uncontrollably as ten souls embrace at the center of infinity. The Fortress of Stillness blazes with radiant, unbroken hearth-light.
@@ -171,7 +176,10 @@ flowchart TD
 ---
 
 ## 3. SAGA 6: THE OUROBOROS CONVERGENCE & THE UNWRITTEN DAWN (Books 26–30+)
-*Chapters 695–834+ (140+ Chapters Total)*
+*Chapters 695–834+ (Initial Speculative Architecture)*
+
+> [!NOTE]
+> **Status of Saga 6:** The concepts below serve as an initial speculative horizon. Per author mandate, Saga 6 and beyond are kept intentionally open, fluid, and flexible. Sagas 4 and 5 are locked first, and Saga 6 will be finalized and refined in detail after Saga 4 and 5 have progressed.
 
 ### 1. The Ultimate Crisis: The Great Unmaking (The Zero-Tide)
 The reunion is not the end of the story. The pacification of the Four Sovereigns and the breaches of the mirror floor have exposed a deeper, primordial horror.
