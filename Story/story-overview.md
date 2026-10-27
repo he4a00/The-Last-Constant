@@ -46,10 +46,7 @@
 >     - **Dedicated Saga Blueprint:** See [saga-04-overview.md](saga-04-overview.md) for the complete volume-by-volume and act-by-act master breakdown of Saga 4.
 >   - **Books 21–25 (Saga 5: The Odyssey Beyond Reality, Ch. 555–694):**
 >     - **Core Focus & POV:** Brian, Shanli, Dax, and the Six former Sigils discover Hobbs never died; build the *Hearth-Farer* to punch out of their shard; cross the mirror floor; liberate alien civilizations; and reach Hobbs in the Fortress of Stillness for an overwhelming, tear-soaked reunion (*"Brothers don't leave each other behind"*).
->     - **Dedicated Saga Blueprint:** See [saga-05-and-06-blueprint.md](saga-05-and-06-blueprint.md).
->   - **Books 26–30+ (Saga 6: The Ouroboros Convergence & The Unwritten Dawn, Ch. 695–834+):**
->     - **Core Focus & POV:** The ultimate existential threat: the **Great Unmaking / Zero-Tide** rising from the Outer Abyss. Unearthing the Primordial Blueprint; Hobbs and the Nine Companions descending into the pre-cosmic origin together; forging the Hall of Mirrors as ten to transmute the closed Ouroboros loop into an ascending spiral of free will; Hobbs renouncing omnipotence to live a single, ordinary mortal life on Harrow Street.
->     - **Dedicated Saga Blueprint:** See [saga-05-and-06-blueprint.md](saga-05-and-06-blueprint.md).
+>     - **Dedicated Saga Blueprint:** See [saga-05-overview.md](saga-05-overview.md) for the complete volume-by-volume and act-by-act master breakdown of Saga 5.
 
 ---
 
@@ -90,13 +87,6 @@ flowchart TD
         B22 --> B23["Book 23: Voyage of the Shattered Sky (Ch. 611–638)"]
         B23 --> B24["Book 24: The Footsteps of Stillness (Ch. 639–666)"]
         B24 --> B25["Book 25: The Hearth at the Center of Eternity (Ch. 667–694)"]
-    end
-    subgraph SAGA6["Saga 6: The Ouroboros Convergence (Books 26–30+, Ch. 695–834+)"]
-        B25 --> B26["Book 26: The Tide of the Zero-State (Ch. 695–722)"]
-        B26 --> B27["Book 27: The Foundations of the Uncreated (Ch. 723–750)"]
-        B27 --> B28["Book 28: The Descent to the Pre-Cosmic Dawn (Ch. 751–778)"]
-        B28 --> B29["Book 29: Forging the First Mirror (Ch. 779–806)"]
-        B29 --> B30["Book 30: The Unwritten Dawn (Ch. 807–834+)"]
     end
 ```
 
