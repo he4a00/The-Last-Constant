@@ -1,60 +1,72 @@
-# Current Story State (End of Chapter 414 / Book 15 Finale — 15-Book Foundational Saga Completed!)
+# Current Story State: The Master Series Trajectory (Books 1–25)
 
 > [!IMPORTANT]
-> **Milestone Achieved: Completion of the 15-Book Foundational Saga!**
-> This document records the **exact confirmed narrative state at the end of Chapter 414 (Book 15 Grand Finale: *The World of Scattered Stories*)**, marking the 100% completion of the entire 15-book foundational saga (*The Last Constant*, Chapters 1–414).
+> **Milestone Status: Books 1–15 Written & Books 16–25 Fully Planned and Outlined!**
+> This document records the comprehensive canon, story state, and architectural roadmap for *The Last Constant* across Sagas 1 through 5 (Chapters 1–694).
 
 ---
 
-## 1. Grand Status of the 15-Book Saga (Chapters 1–414)
+## 1. Grand Status of the Series Architecture
 
-- **Books 1–15 are 100% Written, Formatted, and Verified:**
-  - **Book 15 (*The Shattered Constant & The Eternal Dawn*, Chapters 387–414):** 28 chapters, 36,669 words in `Main Chapters/Book 15/`, 36,697 words in `WebNovel_Upload_Book_15/`, strictly 0 asterisks, all chapters >= 1,150 words.
-  - **All 15 Books Complete:** Chapters 1 through 414 are fully realized, grounded in mortal texture, novel-first pacing, and master canon continuity.
-
----
-
-## 2. Summary of Book 15 Narrative Acts (Chapters 387–414)
-
-### Act I: The Strike & The Unmasking (Chapters 387–393)
-- **Ch 387 (*The Final Breath Before the Strike*):** Brian launches the Prismatic Chord; the friction of Absolute colliding with Absolute.
-- **Ch 388 (*The Leap of the Nine*):** The companions act as a single kinetic javelin; Dax heaves, Shanli vectors, Cassian folds space, Ryo provides vacuum; Hobbs lowers his arms.
-- **Ch 389 (*The Willing Opening*):** Hobbs deliberately extinguishes his sovereign aura of Niang; offers his chest; Brian tries to pull the blow but momentum is irreversible.
-- **Ch 390 (*The Piercing of the Sovereign Core*):** The Prismatic Chord strikes Hobbs's core; the Dark Mask shatters to dust, revealing Hobbs's bare, tired human face.
-- **Ch 391 (*The Great Stillness*):** Kinetic energy drops to zero; Hobbs exhales a 412-loop breath; falls into Brian's arms.
-- **Ch 392 (*The Face of the Quiet Constant*):** Completely unmasked face of the quiet student companion from the Closet Four; Hobbs explains why he had to be the wall so they would unite.
-- **Ch 393 (*The White Cascade*):** Clock strikes 00:00; pure white origin light pours from Hobbs's chest; Spire begins dissolving; companions hold hands bracing for what they believe is the end.
-
-### Act II: The Nine Tear-Soaked Farewells & The Final Present (Chapters 394–400)
-- **Ch 394 (*Farewell to Ryo and Cassian*):** Hobbs releases Ryo from Cold Mercy (Aoi and Yuna are proud; lay the blade down); releases Cassian from guarding the empty void (walk through the gate, go sit by the fire).
-- **Ch 395 (*Farewell to Ilyria and Selwyn*):** Hobbs releases Ilyria from the loom of fate (spin sheep's wool for ordinary shawls); releases Selwyn from the analytical cage (write a story where everyone lives).
-- **Ch 396 (*Farewell to Amyas and Corvo*):** Hobbs honors Amyas's common decency in the mud (the sun will rise without blood sacrifice); honors Corvo as the faithful hearthstone (sit by the bakery oven, eat warm stew).
-- **Ch 397 (*Farewell to Dax and Shanli*):** Hobbs honors Dax as Brian's mortal anchor (build strong garden gates with four-inch hinges); hands Shanli the courage of her scholarship (*"The work is finished, and the children may go home"*).
-- **Ch 398 (*The Final Present*):** Hobbs touches their chests; strips away all divine commands and violent burdens; turns the Seven Runes into warm, peaceful, permanent mortal blessings.
-- **Ch 399 (*Farewell to Brian Okafor-Lindqvist*):** Hobbs touches Brian's cheek: *"In 412 loops of blood, fire, and cosmic reset, nobody had ever offered me bread. You were the answer, Brian."* Brian weeps clinging to Hobbs's coat.
-- **Ch 400 (*The Dissolution into Light*):** Hobbs dissolves completely into golden-white motes; Spire dissolves; the universe goes into the great white silence.
-
-### Act III: The Noble Lie Revealed & The Morning Breeze (Chapters 401–407)
-- **Ch 401 (*The White Silence*):** Sensory stillness in the white void; rest without pain.
-- **Ch 402 (*The Morning Breeze*):** Smells of damp grass, clover, baking bread; starling chirping; Meridian clocktower chiming 8:00 AM.
-- **Ch 403 (*Awakening on Nova*):** Brian, Dax, Shanli awaken on the green lawn outside Calderis University; sixty gunners of the Tenth Battery cheer; all alive.
-- **Ch 404 (*The Intact Cosmos*):** Telegraphs pour in from Meridian, Aurence, Umbergate, Kethys, and Station Tul-9; 100% survival across all realms; not a single soul lost.
-- **Ch 405 (*The Weight of the Noble Lie*):** Shanli works through the math: the reset was never meant to erase mortals; the cosmos had an entropic debt of 12 centuries of sovereign extraction; Hobbs used the Prismatic Chord to siphon the entire debt into his own sovereign body, absorbing the unmaking alone to set them free forever.
-- **Ch 406 (*Tears for the Solitary Sovereign*):** The nine companions weep openly on the lawn in grief, awe, and love for their brother who carried the sky alone; Captain Vance and the gunners salute the empty sky.
-- **Ch 407 (*The Dormant Mark*):** Brian checks his chest; the White Rune is a gentle, warm birthmark; the companions stand together, ready to go home.
-
-### Act IV: The Eternal Dawn & The World of Scattered Stories (Chapters 408–414)
-- **Ch 408 (*The Porch on Harrow Street*):** Life resumes; Dax hammers garden hinges; tea and flatbread with Adaeze and baby Sean; remembering Hobbs and the Closet Four.
-- **Ch 409 (*The Treaty of Mortals*):** The Accord of Common Ground signed in the Great Hall; former Sigils step down to become guides, gardeners, weavers, and archivists; mortal self-determination begins.
-- **Ch 410 (*Sena's Scriptorium Hearth*):** On Kethys, Sena's bakery smells of caraway; Ryo sits with Amyas, eats warm bread, and smiles a genuine, peaceful smile for the first time in 600 years.
-- **Ch 411 (*The Last Constant in the Library*):** Shanli, Brian, and Dax bring the finished leather volume *The Last Constant* to the Great Library; dedicated to Hobbs; Selwyn logs it under Call Number One; young students enter to read.
-- **Ch 412 (*Sunset Over Calderis*):** Brian on the clocktower belfry at dusk; looks out at city lights and ordinary stars; sets down the willow whistle; whispers *"Thank you, brother. We've got the watch from here."*
-- **Ch 413 (*Out Past the Margin*):** Perspective pulls back past Nova, past the solar system, past Station Tul-9, out past the cosmic margin into the boundless exterior; Nova floats safely as an intact golden bubble.
-- **Ch 414 (*The World of Scattered Stories — Grand Saga Finale*):** The boundless mirror floor of silver glass reflecting infinite floating universe shards; Hobbs reforms in his gray coat; builds a small willow campfire; brews chicory tea; taps Nova's floating glass shard to wish his friends well; looks across the glittering horizon of scattered worlds, sips his tea, and whispers: *"I didn't think I would get here again."*
+| Saga | Books | Chapter Span | Status | Core Focus |
+| :--- | :--- | :--- | :--- | :--- |
+| **Saga 1–3: The Foundational Saga** | Books 1–15 | Chapters 1–414 (414 Ch.) | **100% Written & Upload Ready** | Mortal camaraderie, loop mysteries, 7 Sigils vs. 7 Ancients, the Spire climax, and the Noble Lie. |
+| **Saga 4: The Solitary Sovereign** | Books 16–20 | Chapters 415–554 (140 Ch.) | **100% Planned & Outlined** | Hobbs's solitary perspective; unsealed True Absolute combat; pacifying the Four Corrupted Sovereigns without cracking hostage worlds. |
+| **Saga 5: The Odyssey Beyond Reality** | Books 21–25 | Chapters 555–694 (140 Ch.) | **100% Planned & Outlined** | The Nine companions refuse false peace; *The Hearth-Farer* breaches the sky; Keystone relief; Coat Mending; and the Permanent Hearth Threshold. |
+| **Saga 6+: The Primordial Horizon** | Books 26+ | Chapters 695+ | **Future Scope** | The Ascended Ones; Hobbs's Final Awakening restoring memories of the **First Architect**. |
 
 ---
 
-## 3. Immediate Baseline for Book 16 (*The Solitary Absolute*)
-- **POV & Focus:** Centered strictly on **Hobbs (The Absolute)** inside the **World of Scattered Stories** (*The Hall of Unwritten Mirrors*).
-- **The Companions' State:** Peaceful, ordinary lives on Nova, believing Hobbs sacrificed himself into non-existence.
-- **Hobbs's State:** Innate Absolute, reformed upon the mirror floor, unsealed aura, facing the Four Sovereigns of the Mirror Quadrants across Books 16–20.
+## 2. Summary of Foundational Saga Climax (Book 15, Chapters 387–414)
+
+- **Act I: The Strike & Unmasking (Ch. 387–393):** Hobbs deliberately extinguishes `Niang` to absorb Brian's Prismatic Chord. The Dark Mask shatters to dust, revealing the quiet student companion from Calderis. Hobbs explains he had to become the immovable wall so mortal free will could unite.
+- **Act II: The Tear-Soaked Farewells & Final Present (Ch. 394–400):** Hobbs releases Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo, Dax, Shanli, and Brian. He converts the Seven Runes into warm, dormant mortal blessings. Hobbs dissolves into golden-white light, absorbing twelve centuries of entropic debt alone.
+- **Act III: The Noble Lie & The Morning Breeze (Ch. 401–407):** Nova wakes to an intact dawn. 100% survival across all realms. Shanli uncovers the Noble Lie: Hobbs did not destroy himself; he siphoned the unmaking into his sovereign body to free them.
+- **Act IV: The Eternal Dawn & Mirror Floor (Ch. 408–414):** Mortals build peaceful lives on Nova and Kethys. *The Last Constant* is logged in the Great Library. The perspective zooms past the cosmic margin onto the infinite obsidian mirror floor of the **World of Scattered Stories**: Hobbs reforms in his Calderis coat, kindles a small willow fire, brews chicory tea, and touches Nova's floating shard in silent vigil.
+
+---
+
+## 3. Saga 4 Story State: The Solitary Sovereign (Books 16–20, Chapters 415–554)
+
+- **POV & Focus:** Written strictly from **Hobbs's solitary perspective** (The Absolute).
+- **The True Absolute Scale:** Hobbs is an apex entity possessing infinite conceptual density. He does not fight with mortal brawling; he asserts **Absolute Stillness** through `Niang`.
+- **The Surgical Severance Principle:** Hobbs refuses to simply annihilate the Four Corrupted Watchers (styled "Sovereigns") because millions of living shards are grafted into their architecture. He systematically severs the puppets' cords, freezes the devouring mouths, and caps the void abysses to save every mortal life.
+- **The Four Quadrants Pacified:**
+  - *Book 16:* The Spires of Static Reflection (North) — breaking stasis and freeing pinned shards.
+  - *Book 17:* The Loom of Scripted Fates (South) — severing puppet strings and granting free will.
+  - *Book 18:* The Chasm of Nullity (West) — capping the creeping void abyss with solid starlight masonry.
+  - *Book 19:* The Maw of Devouring Stars (East) — bisecting Absolute Hunger with Loop 412 grief.
+  - *Book 20:* The Fortress of Stillness (Center) — defeating the Grand Convergence and seating himself at the bedrock Keystone.
+
+---
+
+## 4. Saga 5 Story State: The Odyssey Beyond Reality (Books 21–25, Chapters 555–694)
+
+- **The Discovery (Years 3–5 of the Dawn):** Hobbs's unsealed combat spikes in Saga 4 cause the dormant Seven Runes on Nova to vibrate in sympathetic harmonic resonance. Shanli and Selwyn deduce the truth: *Someone is actively fighting at the source. Hobbs is alive and bleeding alone.*
+- **The Vow on Harrow Street:** Brian, Dax, and Shanli declare: *"Brothers don't leave each other behind to rot in the dark. We refuse a peace bought by our brother bleeding alone in the dark."*
+- **The Expedition of the Nine:** The Closet Four and the Six former Sigils (Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo) construct *The Hearth-Farer*, a ginkgo-timber sledge-skiff, surgically piercing Nova's glass sky above Aldergrove without cracking the atmosphere.
+- **The Forensic Trail:** The Nine cross the pacified quadrants, discovering liberated civilizations singing folklore of the *"Nameless Sovereign in the Soot Coat"*, meeting the ancient, weary Ascended Wanderer, and following Hobbs's silver blood trail to the geometric center.
+- **The Climax at the Center (Book 25):**
+  - Hobbs kneels in the subterranean bedrock vault, clamping the reality-bleeding **Cosmic Keystone** with bare hands by sheer primordial density.
+  - The Seven Runes act as the Harmonic Key, opening the Fortress.
+  - Hobbs raises `Niang` in sovereign majesty, commanding them back to protect them from the cosmic rift. Brian walks through the Stillness with his clear-water Continuation soul.
+  - The Nine activate the Seven Runes, locking an unbreakable causal scaffold across the Keystone, gently lifting Hobbs's hands from the stone.
+  - **The Coat Mending:** Brian, Dax, and Shanli sit in silence on the black glass with a bone needle and silver thread, mending Hobbs's torn coat seams. Brian's declaration breaks Hobbs's deific trance into racking, healing tears. Ten souls embrace.
+  - **The Permanent Hearth Threshold:** A living open archway connects Nova's Aldergrove sky directly to the Fortress terrace. The Ascended Observers bow in reverence. Brian pours tea by the willow fire: *"Drink your tea, brother. We've got the watch."*
+
+---
+
+## 5. Master Continuity & Locked Metaphysical Rules
+
+1. **Hobbs is a Colossal True Absolute:**
+   - He is the apex entity of reality. He anchors existence through sheer primordial density. He never cowers, panics, or displays physical frailty. His actions are defined by sovereign majesty, quiet wit, and boundless protective love.
+2. **The Nine Companions:**
+   - Hobbs holds all Nine companions in his heart equally as his family: **Brian, Dax, Shanli, Ryo, Cassian, Ilyria, Selwyn, Amyas, and Corvo** (along with Adaeze and Sean).
+3. **Decoupled Temporal Dilation:**
+   - 3,000–5,000 subjective years for Hobbs in the World of Scattered Stories equals **exactly 3 to 5 years** on Nova.
+   - When Brian, Dax, and Shanli set out, they are ~24–25 years old in their prime.
+4. **Macro-Canon Lock: The Final Awakening of the First Architect (Future Saga):**
+   - In a later saga, Hobbs will undergo his Final Awakening, restoring his primordial memories as the **First Architect** who designed the World of Scattered Stories and guided the Ascended Ones eons ago.
+   - In Saga 5, this awakening does **not** occur; Hobbs remains the student brother who ascended through love, whose isolation is healed by mortal brotherhood.
+5. **Formatting Constraint:**
+   - Strictly plain text formatting: ZERO asterisks (`*` or `**`) in prose, dialogue, or chapter titles across all `.txt` and `.md` files.

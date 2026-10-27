@@ -2,10 +2,10 @@
 
 > **Cosmic Designation:** The World of Scattered Stories (*The Hall of Unwritten Mirrors*)  
 > **Location:** Hyper-Cosmic Horizon (Beyond the Outer Margins of Space-Time, Seams, and Universes)  
-> **Primary Saga:** Saga 4 (*The War of the Four Sovereigns*, Books 16–20)  
-> **Key Sovereign:** Hobbs (The Absolute / The Rebel Absolute)  
+> **Primary Sagas:** Saga 4 (*The War of the Four Sovereigns*, Books 16–20) & Saga 5 (*The Odyssey Beyond Reality*, Books 21–25)  
+> **Key Sovereign:** Hobbs (The Absolute / The First Architect — Awakening in Future Saga)  
 > **Rival Sovereigns:** The Sovereign of the Static Mirror, The Sovereign of Puppet Strings, The Sovereign of the Endless Void, The Sovereign of Absolute Hunger  
-> **Foundational Metaphysics:** Glass-Resonance, Ontological Mass, Non-Mortal Conceptual Combat, and The Fortress of Stillness
+> **Foundational Metaphysics:** Glass-Resonance, Ontological Mass, Non-Mortal Conceptual Combat, The Cosmic Keystone, and The Permanent Hearth Threshold
 
 ---
 
@@ -80,22 +80,28 @@ In Saga 4, Hobbs fights for the first time without the suppressing damper of the
 
 ---
 
-## 4. The Center: The Fortress of Stillness
+## 4. The Center: The Fortress of Stillness & The Cosmic Keystone
 
-At the geometric center of the mirror floor lies the exact point where Hobbs was originally born:
+At the geometric center of the mirror floor lies the foundational axis of reality:
 
-- **The Sanctuary of Rest:** An impenetrable circular domain of absolute quiet where time, foreign reality-warping, and hostile conceptual attacks cease to function.
-- **The Mortal Anchors:** The perimeter is anchored not by cosmic weapons, but by humble keepsakes gathered from Hobbs's four years on Nova: his soot-colored student coat, cracked ceramic teacups from Harrow Street, pressed yellow ginkgo leaves from Calderis, and old transit receipts.
-- **The Pedestal of Nova:** At the center of the Fortress rests the glass shard of **Nova**, glowing with radiant golden warmth. Hobbs sits cross-legged before this shard, watching his loved ones live peaceful lives, drawing from their quiet mortal warmth the strength to stand sentinel against the entire multiverse.
+### A. The Upper Terrace & Willow Hearth
+- A sheltered open-air flagstone terrace surrounded by low parapets.
+- **The Hearth:** In the center sits Hobbs's small willow campfire, his dented tin kettle boiling chicory tea, and three upside-down mugs resting on the stones—his physical tether to mortal brotherhood.
+- **The Permanent Hearth Threshold (Book 25):** An open, living archway connecting the terrace directly to the Aldergrove pine ridge on Nova, allowing the family to share tea and companionship across realms.
+
+### B. The Subterranean Keystone Vault
+- Beneath the shattered Central Throne, steep granite stairs descend into the deep bedrock.
+- **The Cosmic Keystone:** A jagged, reality-bleeding fissure in the bedrock. If left unanchored, the entire World of Scattered Stories collapses into irreversible nullity.
+- For 5,000 subjective years, Hobbs anchored the fissure with his bare hands by sheer primordial density. In Book 25, the Nine companions activate the **Seven Runes** to form a permanent, self-sustaining causal scaffold, relieving Hobbs's hands forever.
 
 ---
 
-## 5. The Ouroboros Mystery: The Primordial Architect
+## 5. The Ouroboros Mystery: The First Architect
 
 - **The Ancient Boundary Law:** Written into the foundation stones of the mirror floor is the sacred prohibition: *No Absolute may leave the realm to enter a story.*
-- **The Seeded Truth (Planted Mystery):** Throughout Saga 4, Hobbs encounters ancient foundation carvings, broken chalk marks, and forgotten ledgers in the deepest sanctums of the realm.
-- **The Locked Revelation (Reserved for Later Saga):** The mysterious **Primordial Architect** who created the World of Scattered Stories, crafted the mirror floor, and wrote the boundary law to test his own capacity to love... is **Hobbs's own future-past self**—a closed causal hyper-loop that binds the beginning and end of eternity together.
-
+- **The Seeded Truth:** Throughout Saga 4, Hobbs encounters ancient foundation carvings and chisel cuts that match his own handwriting and carpentry grip notches.
+- **The Locked Macro-Canon Revelation (Reserved for a Future Saga):** The mysterious **First Architect** who created the World of Scattered Stories, crafted the mirror floor, and gave purpose to the Ascended Ones... is **Hobbs himself**!
+- **Awakening Timing:** In a future saga (NOT in Saga 5), Hobbs will undergo his Final Awakening where his ancient, primordial memories as the First Architect are fully restored.
 
 ---
 
@@ -105,26 +111,20 @@ Beyond the manufactured Watchers, the cosmos holds the rarest and most awe-inspi
 
 1. **Origin of True Absolutes:**
    - A genuine Absolute is **not** an artificial construct of the mirror realm.
-   - Every true Absolute was originally a **mortal** born inside a distant, individual universe who faced impossible cosmic suffering, shattered the metaphysical limits of their reality, and **punched through their glass shard from the inside out onto the mirror floor**.
-2. **The Beautiful Cosmic Symmetry:**
-   - **Hobbs's Anomaly:** Hobbs is the singular Absolute who broke *in*—descending from the mirror floor into a mortal story out of love.
-   - **Ascended Absolutes:** The mythical mortals who broke *out*—ascending from a mortal story onto the mirror floor through sheer will.
-3. **Mythical Rarity (Only 3 to 5 in All Infinity):**
-   - True Absolutes are so unimaginably rare that perhaps only **three to five exist across the entire infinite expanse** of the multiverse.
-   - Encountering another true Absolute is a reality-shattering cosmic event.
-   - The corrupted Watchers live in mortal terror of true Absolutes, because an Absolute carries the authentic fire of mortal will, grief, and unyielding Intent that manufactured cosmic laws cannot bind.
-4. **Current Status of Other Absolutes (The Void Wanderers):**
-   - The remaining 2 to 4 True Absolutes departed the mirror floor eons ago to explore the boundless, uncharted outer void beyond the hall of mirrors.
-   - They regard the mirror floor as a quiet nursery, remaining indifferent to the Watchers—until Hobbs's colossal war across the four quadrants begins to send massive conceptual shockwaves echoing into the outer darkness.
+   - Every true Absolute was originally a **mortal** born inside a distant, individual universe who faced impossible cosmic trials, shattered the metaphysical limits of their reality, and **punched through their glass shard from the inside out onto the mirror floor**.
+2. **The Ascended Ones (Sagas 5 & 6):**
+   - Mortals who ascended eons ago when their spiritual presence became too heavy for their home universes.
+   - Revere the First Architect with deep reverence.
+   - In Book 25, they bow their heads from the celestial colonnade in profound awe, witnessing mortal brotherhood rescue an Absolute.
 
 ---
 
-## 7. Operational Principles of Saga 4
+## 7. Operational Principles of Sagas 4 & 5
 
 ### A. The Hostage & Surgical Severance Principle
-- **Why Hobbs Cannot Instantly Erase the Watchers:** Although Hobbs possesses the raw omnipotence to obliterate the corrupted Watchers with `Niang`, millions of living, fragile glass shards are directly tethered into the Watchers' domain architecture.
-- **Surgical Liberation:** An all-out shockwave of Absolute erasure would detonate and shatter millions of innocent universes. Hobbs is forced to wage a meticulous surgical campaign across each quadrant—carefully severing the metaphysical tethers and freeing the shards without cracking their realities.
+- Although Hobbs possesses the raw omnipotence to obliterate the corrupted Watchers with `Niang`, millions of living, fragile glass shards are directly tethered into the Watchers' domain architecture.
+- Hobbs is forced to wage a meticulous surgical campaign across each quadrant—carefully severing the metaphysical tethers and freeing the shards without cracking their realities.
 
 ### B. Dilated Temporal Ratio (Decoupled Time)
 - **Cosmic Scale vs. Planetary Time:** Time in the World of Scattered Stories is decoupled from individual shard timelines.
-- **The 3–5 Year Horizon:** The grueling, seemingly eternal campaigns Hobbs fights across Books 16–20 translate to **only three to five years** on Nova, preserving Brian, Shanli, Dax, and the Sigils in their physical and mental prime.
+- **The 3–5 Year Horizon:** The grueling, 5,000 subjective years Hobbs endures across Books 16–25 translate to **exactly three to five years** on Nova, preserving Brian, Shanli, Dax, and the Sigils in their physical and mental prime (~24–25 years old).

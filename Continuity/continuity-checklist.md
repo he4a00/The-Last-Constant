@@ -1,42 +1,43 @@
-# Continuity Checklist for Future Chapters (Chapter 64+)
+# Master Continuity Checklist for Chapter Drafting (Book 16+)
 
-Use this pre-writing and post-writing verification checklist before proposing or drafting **any** future chapter of ***The Last Constant***.
-
----
-
-## 1. Strict Naming & Terminology Locks
-
-- [ ] **No `*text*` or `**text**` Markdown Asterisks in Chapter Prose (STRICT FORMATTING LOCK):** Never use `*text*` (italics) or `**text**` (bold) inside the `.txt` chapter files in `Main Chapters/`. Write all prose, internal thoughts, emphasis, and Kethys Clauses cleanly in normal plain text without asterisks.
-- [ ] **No `"god"` (lowercase):** Did you verify that the word `"god"` never appears in narration or dialogue? Always use **`the Absolute`**.
-- [ ] **Planet Name Lock:** Is the planet strictly called **`Nova`** (never `"Earth"`)? Are all idioms free of Earth-specific geography or history?
-- [ ] **Antagonist Name Lock:** Is the Darkness fragment strictly called **`Ithar`** (never `"Magneto"`)? Is he depicted in the corpse of **Astoth** (pointed hat and staff)?
-- [ ] **Seven Runes Scarcity Lock:** Are the **Seven Runes (`Sigils`)** treated as the **only seven in the entire universe** (never seven per planet), with **Jokins** as Nova's distinct local power system?
-- [ ] **Off-Page Sigil Lock (Until Ithar is Defeated):** If Ithar has not yet been erased on the ridge, did you ensure that **Ryo** and the **five off-world Sigils** (**Cassian Thorne**, **Ilyria Sorne**, **Selwyn Vask**, **Amyas Kell**, **Corvo Ashwake**) are **NOT** mentioned by name or brought on-page prematurely?
+Use this pre-writing and post-writing verification checklist before drafting, formatting, or uploading **any** chapter of ***The Last Constant*** from Book 16 onward.
 
 ---
 
-## 2. Character Identity & Relationship Locks
+## 1. Strict Formatting & Platform Rules
 
-- [ ] **Hobbs $\neq$ Okehuang:** Are **Hobbs (the Absolute)** and **Okehuang (the White King / `"White"` inside Brian's Rune)** kept strictly separate in voice, memory, and identity?
-- [ ] **Soul-Echo Rule (Shanli & Dax):** Are **Shanli** (soul-echo of Ilyria/Fate) and **Dax** (soul-echo of Amyas/Bond) depicted as **unempowered** mortal students (who do *not* hold the Fate or Bond Runes), while preserving their subtle soul-resonance?
-- [ ] **Brian's Peaceful Loop Origin:** Is Brian's nature consistent with being the central soul of the anomalous peaceful loop (*Book Four — An Ordinary Peace*) and the vessel of the **White Rune**?
-- [ ] **Four-Year Calderis Timeline:** Are all references to the quartet's college friendship anchored to **four years** (since the freshman orientation coat-closet incident)?
-- [ ] **Manuscript Authorship:** Does Hobbs maintain his quiet, unspoken authorship of *The White King's War* without ever making a formal public confession aloud?
-- [ ] **Historical Pronouns:** If referencing Okehuang's era, are **Kael** (female), **Vess** (male), and the dragon **Rhae** (female) referenced with their correct canonical genders?
+- [ ] **ZERO Asterisks Policy (STRICT PLAIN TEXT):** Never use `*` or `**` for italics, bold, or emphasis in chapter prose, dialogue, internal monologues, or chapter titles. All text must be clean plain text.
+- [ ] **Word Count Threshold:** Every chapter must be **at least 1,150 words** (strictly never below 1,150; target window is **1,200–1,450 words**).
+- [ ] **Dual Directory Storage (Book 16+):** Every completed chapter file must be saved in both designated folders:
+  - `Main Chapters/Book XX/####_Chapter XXX Title.txt`
+  - `WebNovel_Upload_Book_XX/Chapter XXX Title.md`
 
 ---
 
-## 3. Scene & Epistemic Continuity Checks (For Chapter 64 Specifically)
+## 2. Character & Canonical Relationship Locks
 
-- [ ] **Location:** Does Chapter 64 open directly on the **Aldergrove Preserve limestone ridge** at night/pre-dawn following Chapter 63?
-- [ ] **Present Cast:** Are all eight characters accounted for on the ridge (**Hobbs**, **Brian**, **Shanli**, **Dax**, **Mira**, **Corwin**, **Vit**, **Dawn**) as **Ithar** arrives from the western timberline?
-- [ ] **Epistemic Guardrail:**
-  - Before Hobbs stops time at the climax of the Ithar battle, **Brian does NOT know Hobbs is the Absolute** (do not repeat the Ch. 54 draft bleed).
-  - During and after Hobbs's time-stop reveal to Brian, **Shanli, Dax, Mira, and Corwin remain frozen in time** and do **not** witness Hobbs's mask, `Niang`, or erasure of Ithar.
-- [ ] **Pacing & Narrative Progression:** Did you avoid copying raw Outline summary beats directly into prose? Every beat must be earned with the full sensory, emotional, and tactical depth of the written chapters (~1,150–1,400 words per chapter).
-- [ ] **Proactive Creative Proposals & Timing Audit (Mandatory in EVERY Pre-Chapter MCQ):**
-  - Did you include a dedicated **Proactive Proposals / World & Character Expansion** question or option set in the `ask_question` (MCQ) call before writing this chapter?
-  - Did you check whether any existing characters (Consul Rask, Prof. Farrow, Wren Castellan, Adaeze, Kesi, Idris, Mira, Corwin, etc.) or subplots can be woven into the upcoming sequence?
-  - Did you evaluate whether a new character, event, or power mechanic could enrich the world right now and propose it to the author?
-  - Did you ask yourself: *"Is the next Outline event actually ready to happen right now in this place and time?"* If it feels rushed or out of place, flag it to the author immediately and propose the bridge scenes needed first.
-  - Are all actions by the Seven Sigils, the Seven Ancients, and Hobbs written with **overwhelming cosmic scale**?
+- [ ] **Hobbs is a Fellow Student Brother (NEVER a Teacher):** Hobbs is strictly the fourth student brother of the Closet Four at Calderis University—never a professor, lecturer, or condescending mentor.
+- [ ] **Hobbs is a Colossal True Absolute (NEVER Weak):** Hobbs is the apex entity in existence. He possesses fathomless conceptual mass and anchors reality by sheer primordial density. He never cowers, freezes in terror, or appears physically frail. His demeanor is immovable, deadpan, and fiercely protective.
+- [ ] **The Nine Companions:** Hobbs carries all Nine companions in his heart equally: **Brian, Dax, Shanli, Ryo, Cassian, Ilyria, Selwyn, Amyas, and Corvo** (along with Adaeze and Sean).
+- [ ] **Brian's Clear-Water Soul:** Brian's soul originates from the single Peaceful Loop. He carries zero knots of ego. His White Rune governs Continuation and alignment; he walks through `Niang`'s stillness with zero friction because he matches Hobbs's frequency.
+- [ ] **The Closet Four Brotherhood:** The bond between Hobbs, Brian, Dax, and Shanli is sacred and grounded in their four years living and studying together at Calderis.
+
+---
+
+## 3. Metaphysical & World Mechanics
+
+- [ ] **Decoupled Temporal Dilation:**
+  - 3,000–5,000 subjective years for Hobbs inside the World of Scattered Stories equals **exactly 3 to 5 years** on Nova.
+  - When the expedition sets out in Book 21, the mortals on Nova are ~24–25 years old in their prime.
+- [ ] **Sovereign Combat vs. Mortal Warfare:**
+  - True Absolutes do not brawl with conventional physical strikes; they assert ontological definitions, conceptual rest (Stillness), and boundary laws.
+  - The Four Sovereigns are corrupted Primordial Watchers, not True Absolutes; their authority crumples before unsealed `Niang`.
+- [ ] **The Surgical Severance Principle:** Hobbs never detonates an enemy or universe if innocent living shards are grafted into it; he endures solitary strain to sever connections cleanly and protect all life.
+- [ ] **Working-Class Sensory Texture:** Every chapter must be anchored in tangible, mortal sensory details: boiled chicory root tea, dented tin kettles, crackling willow smoke, caraway bread, bone needles, coarse silver-waxed thread, and rough Calderis wool.
+- [ ] **Macro-Canon Lock (The First Architect):** Hobbs's Final Awakening (restoring his primordial memories as the First Architect) is strictly locked for a **future saga** (does not occur in Sagas 4 or 5).
+
+---
+
+## 4. Pre-Drafting Author Consultation Mandate
+
+- [ ] **Author Consultation Rule:** If any chapter beat, world rule, or character divergence requires a new design choice, **always ask questions first** before writing or locking the text!
