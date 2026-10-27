@@ -64,8 +64,10 @@ flowchart LR
 ```
 
 ### A. The Vessel Architecture
-- **Materials:** Keel shaped from hundred-year-old Calderis ginkgo timber, hull clad in non-reactive meteoric star-stone, and copper-gold superconducting conduction trusses forged jointly by Corvo and Dax.
-- **The Engine:** Powered not by violent divine combustion, but by the harmonious resonance of the Seven dormant Runes working in concert.
+- **The Design:** A hybrid star-stone and ginkgo-timber sledge-skiff engineered by Dax and Corvo, built to glide soundlessly across the frictionless polished obsidian on sound-dampened magnetic runners.
+- **Materials:** Keel shaped from hundred-year-old Calderis ginkgo timber, hull reinforced with non-reactive meteoric star-stone, and copper-gold superconducting conduction trusses forged jointly by Corvo and Dax.
+- **The Engine:** Powered not by violent divine combustion, but by the sympathetic harmonic resonance of the Seven dormant Runes working in concert.
+- **The Crew (Exactly Nine):** Brian, Shanli, Dax, and the Six former Sigils (Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo). Wren Castellan remains on Nova's surface as mission controller, monitoring spatial telemetry.
 
 ### B. The Four-Stage Surgical Piercing Method
 1. **The Seam-Key (Shanli & Selwyn):** Shanli and Selwyn calculate the exact microscopic coordinate where Hobbs originally entered Nova eons ago—the "pulled stitch" in the upper atmosphere above Aldergrove.
@@ -89,11 +91,11 @@ Stepping onto the **World of Scattered Stories** (*The Hall of Unwritten Mirrors
 - The civilizations within remember Hobbs not as a conquering god, but as the *"Nameless Sovereign in the Soot Coat"* who severed their puppet strings and broke their stasis without ever demanding a throne or a temple.
 
 ### C. The Ascended Mortal Encounter (The True Absolute)
-- **The Lore of the Ascended:** The Ascended Ones were once ordinary humans in distant, forgotten realities who faced cosmic trials so extreme that their spiritual presence became *too heavy for their home worlds*—their sheer mass risked collapsing their realities from within. An anonymous savior—**The First Architect**—intervened eons ago, caused them to ascend, and gave them an enigmatic purpose to be discovered later. The Ascended Ones revere the First Architect with deep, quiet respect, though they have never seen his face in person.
-- **The Encounter (Book 23, Acts IV–V):** An ancient Ascended wanderer intercepts the *Hearth-Farer*. He does not attack mortals—he is captivated by sheer, impossible curiosity: *These travelers have not ascended.* They are still frail, bleeding mortals in a wooden boat, yet they walk the mirror floor carrying an inexplicable, harmonious power!
+- **The Lore of the Ascended:** The Ascended Ones were once ordinary humans in distant, forgotten realities who faced cosmic trials so extreme that their spiritual presence became *too heavy for their home worlds*—their sheer mass risked collapsing their realities from within. An anonymous savior—**The First Architect**—intervened eons ago, caused them to ascend, and gave them an enigmatic purpose to be discovered later. The Ascended Ones revere the First Architect with deep, quiet respect, though they have never seen his face in person and do not know his name.
+- **The Encounter (Book 23, Acts IV–V): Pure Philosophical Curiosity.** An ancient Ascended wanderer steps aboard the *Hearth-Farer*. He does not attack mortals, nor does he offer magical compasses or grand cosmic revelations. He is captivated by pure, bewildered curiosity: *These travelers have not ascended.* They are still frail, bleeding mortals traveling on a wooden sledge-skiff, yet they walk the mirror floor carrying an inexplicable, harmonious power!
 - **The Hobbs Cadence:** The Ascended One talks **just like Hobbs**—immortal, weary, knowing things, casually measuring universes like ordinary pebbles (*"That spiral galaxy three leagues to the left burned out two minutes ago; about eighty billion lives had breakfast, fought four wars, and turned to dust while I was watching you hoist your sail"*). He has that same ancient, slightly detached, bone-deep experienced demeanor that chills Brian, Dax, and Shanli to their souls.
-- **The Mark of the First Architect:** Leaning over the gunwale, the Ascended One senses the modified Runes and the Clear-Water Soul. His casual demeanor shatters into stunned reverence: *"You carry the handwriting of the First Architect. The First Absolute... the one who vanished into the dark. Where did fragile dust like you find his signature?"*
-- **The Mortal Answer:** Brian steps forward with his clear-water soul: *"He's not a myth to us. He's our brother. We shared bread on Harrow Street, and we are here to bring him home."* The Ascended One looks at the nine companions in quiet awe, murmuring: *"The First Architect threw his throne away to live with mortals... and the mortals built a boat to cross eternity for him. Incredible."* He points them toward the geometric center: *"Go. The Sovereigns made a cage of the center, and he is holding the sky alone. Don't let him starve."*
+- **The Quiet Realization:** When the companions tell him they are crossing infinity simply to rescue their student brother from the Fortress of Stillness, the immortal is quietly shaken. The concept of unascended mortals daring to cross the void out of ordinary love pierces his ancient detachment:
+  > *"I had forgotten what mortals sound like when they care. Go then. Remind him what a voice sounds like."*
 
 ---
 
@@ -142,8 +144,8 @@ flowchart TD
   - **Act I (Ch. 611–616): The Thawed Northern Spires.** Sailing along the wake of stillness left by Hobbs. Passing crystal spires where shards once frozen in static stasis now drift peacefully, humming golden frequencies.
   - **Act II (Ch. 617–622): The Severed Loom of the South.** Encountering the severed remnants of Puppet Strings' Causal Spindle. Millions of freed universes celebrate their liberation from scripted tragic fates, singing folklore of the "Sovereign in the Soot Coat who snapped our strings and refused a throne."
   - **Act III (Ch. 623–628): Parley with Alien Mortals.** Meeting an alien crew of scholars and insectoid weavers who have ventured onto their shard's perimeter. An exchange of tea, bread, and songs. Shanli logs their accounts into the Great Ledger.
-  - **Act IV (Ch. 629–634): Encounter with the Ascended One.** An ancient Ascended wanderer (an elder human elevated eons ago by the First Architect because his mass was too heavy for his world) intercepts the ship. He speaks with Hobbs's exact weary, universe-measuring cadence and is astonished to find mortals carrying the First Architect's signature power.
-  - **Act V (Ch. 635–638): "He Is Our Brother."** Brian steps forward, declaring that the First Architect is their student brother from Harrow Street whom they have come to take home. The Ascended One is humbled and awed, pointing them toward the geometric center: *"Go. He is holding the sky alone. Don't let him starve."*
+  - **Act IV (Ch. 629–634): Encounter with the Ascended One (Pure Curiosity).** An ancient Ascended wanderer steps aboard the sledge-skiff to study them. Bewildered to find mortals who never ascended walking the mirror floor, he speaks with Hobbs's exact dry, weary cadence. He shares no magical tools or lore secrets, simply listening in quiet fascination.
+  - **Act V (Ch. 635–638): "Remind Him What a Voice Sounds Like."** When Brian and Shanli explain they are crossing the mirror floor to bring back their brother, the ancient immortal is deeply moved by the tenacity of mortal love: *"I had forgotten what mortals sound like when they care. Go then. Remind him what a voice sounds like."*
 
 ---
 
@@ -164,15 +166,18 @@ flowchart TD
 - **Core Theme:** The Supreme Climax of Saga 5 — *Brothers Don't Leave Each Other Behind*.
 - **Narrative Arc:**
   - **Act I (Ch. 667–672): The Solitary Vigil.** Inside the Fortress of Stillness, Hobbs sits alone cross-legged before Nova's glowing shard. Bruised, exhausted, wearing his torn student coat, his forehead resting against the glass. He whispers his quiet daily vigil, believing he will sit here alone for eternity.
-  - **Act II (Ch. 673–678): Footsteps in the Stillness.** The boundary barrier creaks. Hobbs smells damp wool, Calderis clover, chalk dust, and Sena's caraway bread. He freezes in horror, terrified his mind is hallucinating: *"I gave you peace... why am I hearing your footsteps?"*
+  - **Act II (Ch. 673–678): Footsteps in the Stillness.** The boundary barrier creaks. Hobbs smells damp wool, Calderis clover, blackboard chalk dust, and the wood shavings of Harrow Street. He freezes in horror, terrified his mind is hallucinating: *"I gave you peace... why am I hearing your footsteps?"*
   - **Act III (Ch. 679–684): The Confrontation at the Threshold.** Hobbs turns. Standing at the threshold are Brian, Shanli, Dax, and the Six Sigils, bruised, road-worn, weeping. Hobbs panics, raising `Niang` and erecting a wall of absolute rest: *"Why are you here?! Go back! This realm is forbidden! I bore the erasure so you could have the morning breeze!"*
-  - **Act IV (Ch. 685–690): The Raw Emotional Climax.**
+  - **Act IV (Ch. 685–690): The Coat Mending & The Shared Labor (Breaking the Stillness).**
     - Brian does not stop. He walks directly through the field of stillness—his clear-water soul and White Rune matching Hobbs's frequency with zero friction.
-    - Brian grabs Hobbs by the lapels of his torn coat, tears streaming down his face, screaming:
-      > **"You told us we were brothers! You sat on Harrow Street and ate our bread! Brothers don't leave each other behind to rot in the dark, Hobbs! What kind of peace did you think you gave us? A peace where we laugh while our brother bleeds alone for eternity?! We refuse it! We are taking you home!"**
-    - Dax slams his massive arms around both of them, sobbing into Hobbs's neck: *"You stubborn, arrogant idiot brother! You think you're the only one who gets to carry something?!"*
-    - Shanli strikes Hobbs's chest with her notebook, weeping: *"Page four hundred and fourteen was not the end of the story, Hobbs! We wrote four hundred and fifteen together!"*
-    - Ryo, Cassian, Ilyria, Selwyn, Amyas, and Corvo step forward, placing their hands on Hobbs's shoulders. Ryo whispers: *"The war is won, brother. Put the cleaver down. Let us sit with you."*
+    - Hobbs sits paralyzed in sovereign shock, trembling, convinced they are an entropic hallucination born of deific exhaustion.
+    - Instead of delivering grand speeches or offering food, Brian, Dax, and Shanli sit down beside him on the black glass in total silence. Dax pulls a bone needle and coarse silver-waxed thread from his pocket.
+    - Together, the Closet Four quietly begin **mending the torn seams and frayed cuffs of Hobbs's ragged coat**—grounding him through the exact quiet household chore they used to share on Harrow Street.
+    - As Brian stitches the shoulder seam and Dax tightens the hem, the tactile reality of their calloused mortal fingers passes into Hobbs. The sovereign trance cracks.
+    - Brian whispers through hot tears:
+      > **"Brothers don't leave each other behind to rot in the dark, Hobbs. What kind of peace did you think you gave us? We refuse it. We came to fix your coat, and we are taking you home."**
+    - Dax wraps his massive arms around both of them, burying his face in Hobbs's neck; Shanli holds his hand against her cheek.
+    - Ryo, Cassian, Ilyria, Selwyn, Amyas, and Corvo step forward, resting their hands on Hobbs's shoulders. Ryo whispers: *"The war is won, brother. Put the cleaver down. Let us sit with you."*
   - **Act V (Ch. 691–694): The Breakdown of the Absolute.** Hobbs drops `Niang` to the obsidian floor. The immovable sovereign collapses to his knees, burying his face in Brian's shoulder, weeping uncontrollably as ten souls embrace at the center of infinity. The Fortress of Stillness blazes with radiant, unbroken hearth-light.
 
 ---
