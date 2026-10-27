@@ -18,7 +18,7 @@ flowchart TD
         Act1["Act I: The Surgical Piercing (Ch. 583–588)<br/>Stratosphere above Aldergrove; acoustic softening; mantle grounding; fluid glass suture; touchdown on obsidian floor."]
         Act2["Act II: Vertigo of the Obsidian Mirror (Ch. 589–594)<br/>Shoreless black glass; crushing silence; Nova glowing like a golden pearl; testing magnetic runners; thought-vapor."]
         Act3["Act III: Mnemonic Decompression & Tactile Anchors (Ch. 595–600)<br/>Memory fading; caraway bread crusts; chalk on slate; Dax's neural bond circuit; Sean's river pebble anchors the soul."]
-        Act4["Act IV: The Automated Sentinels & The First Trial (Ch. 601–606)<br/>Clockwork colossi attack; Ascended Observers watch from above; acoustic folds and star-stone barriers; sentinels bow."]
+        Act4["Act IV: The Automated Sentinels & The Distant Watchers (Ch. 601–606)<br/>Clockwork colossi attack; anonymous silhouettes watch from the void; acoustic folds and star-stone barriers; sentinels bow."]
         Act5["Act V: Finding the First Footprint (Ch. 607–610)<br/>Silver wake; Calderis bootprint in the glass; soot stain from Hobbs's kettle; heading north into the dark."]
 
         Act1 --> Act2 --> Act3 --> Act4 --> Act5
@@ -120,9 +120,9 @@ flowchart TD
 - **POV & Setting:** Corvo; Forward battlements.
 - **Narrative:** Ancient automated Sentinels left behind by the primordial Architect rise from the obsidian floor. Towering bronze and mirror-prism colossi advance to enforce the non-trespass law.
 
-#### Chapter 602: *The Gaze of the Observers*
+#### Chapter 602: *The Distant Silhouettes*
 - **POV & Setting:** Cassian; The lookout.
-- **Narrative:** High above the battlements, Cassian notices motionless, impossible stars watching them. The **Ascended Observers** have gathered in the twilight sky, watching to see if mortal love will break under conceptual terror.
+- **Narrative:** High above the battlements, Cassian notices something chilling: in the dead space between drifting shards, there are several motionless, impossible points of cold light. Looking through his spyglass, they are not stars, but distant, solitary silhouettes standing silently in the void without vessels or tethers. They have no names, no banners, and no voices. They simply watch the mortal skiff with ancient, unreadable detachment, vanishing when looked at directly.
 
 #### Chapter 603: *The Acoustic Fold*
 - **POV & Setting:** Cassian; Port rail.

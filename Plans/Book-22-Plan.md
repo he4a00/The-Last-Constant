@@ -5,7 +5,7 @@
 > **Chapter Span:** Chapters 583–610 (28 Chapters Total)  
 > **Target Word Count:** ~1,200–1,450 words per chapter (~35,000 words total, strictly $\ge$ 1,150 words)  
 > **Primary Protagonist & POV:** Brian Okafor-Lindqvist (with supporting POVs from Dax Ferro, Shanli Okoro-Venn, Cassian Thorne, and Corvo Ashwake)  
-> **Key Supporting Cast:** The Closet Four (Brian, Shanli, Dax), The Six Former Sigils (Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo), Wren Castellan (over radio telemetry), and The Ascended Observers (distant watchers)  
+> **Key Supporting Cast:** The Closet Four (Brian, Shanli, Dax), The Six Former Sigils (Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo), Wren Castellan (over radio telemetry), and Anonymous Watchers (silent, distant silhouettes in the deep void)  
 > **Core Settings:** The Upper Stratosphere above Aldergrove, The Threshold Membrane of Nova's Celestial Crystal, The Infinite Obsidian Mirror Floor (*The Hall of Unwritten Mirrors* / The World of Scattered Stories), and the Border of the Northern Quadrant  
 > **Pacing & Style Constraints:** Strictly plain text formatting (ZERO asterisks `*` or `**`), grounded working-class sensory textures, novel-first emotional depth, cosmic vertigo, and rigorous non-mortal survival dynamics.
 
@@ -19,7 +19,7 @@ Poised in the freezing stratosphere above the pine ridges of Aldergrove, the Nin
 
 Touching down upon the infinite obsidian mirror floor, the mortals confront the terrifying reality of a realm without physical laws: non-mortal physics, crushing silence where sound does not travel, and *mnemonic decompression* that threatens to dissolve mortal memories into white static. Shanli and Dax enforce tactile grounding using mundane keepsakes—blackboard chalk, crusts of caraway bread, and Dax's neural bond circuit.
 
-When ancient automated Sentinels attack and the distant **Ascended Observers** begin testing their spiritual resolve, the Nine prevail through synchronized mortal teamwork rather than godlike brawling. The volume concludes with an unforgettable discovery: Brian steps onto the black glass and finds Hobbs's first footprint, beside a scorched ring of soot from his tin kettle smelling of chicory tea. The trail is found.
+When ancient automated Sentinels attack while mysterious, anonymous silhouettes watch from the deep void, the Nine prevail through synchronized mortal teamwork rather than godlike brawling. The volume concludes with an unforgettable discovery: Brian steps onto the black glass and finds Hobbs's first footprint, beside a scorched ring of soot from his tin kettle smelling of chicory tea. The trail is found.
 
 ### Thematic & Emotional Pillars:
 1. **The Audacity of Mortal Love:** Breaking out of a closed universe is an act reserved for True Absolutes. Frail mortals accomplish it not through world-shattering violence, but through surgical science, careful carpentry, and unbroken brotherhood.
@@ -36,7 +36,7 @@ When ancient automated Sentinels attack and the distant **Ascended Observers** b
 3. **Hobbs Canon:** Fellow student brother of the Closet Four at Calderis University, never a teacher or professor.
 4. **Working-Class Texture:** Crusts of caraway bread, blackboard chalk, river pebbles, ginkgo timber, brass tools, bone needles, chicory soot, and heavy wool coats.
 5. **No Mortal Ascension in Book 22:** The crew remains 100% mortal. They survive the non-mortal physics through ingenuity, teamwork, and the Seven Runes acting as protective harmonic shields.
-6. **The Presence of the Ascended Observers:** High in the twilight expanse, the Ascended Ones silently monitor the expedition, intrigued by mortals walking the mirror floor.
+6. **The Anonymous Watchers:** In the far reaches of the twilight expanse, silent, unnamed silhouettes watch the mortal skiff from afar. Their identity and origin remain completely mysterious, with zero lore exposition—preserving their enigma for their own future saga.
 
 ---
 
@@ -49,7 +49,7 @@ flowchart TD
         Act1["Act I: The Surgical Piercing (Ch. 583–588)<br/>Stratosphere above Aldergrove; acoustic softening; mantle grounding; fluid glass suture; touchdown on obsidian floor."]
         Act2["Act II: Vertigo of the Obsidian Mirror (Ch. 589–594)<br/>Shoreless black glass; crushing silence; Nova glowing like a golden pearl; testing magnetic runners; thought-vapor."]
         Act3["Act III: Mnemonic Decompression & Tactile Anchors (Ch. 595–600)<br/>Memory fading; caraway bread crusts; chalk on slate; Dax's neural bond circuit; Sean's river pebble anchors the soul."]
-        Act4["Act IV: The Automated Sentinels & The First Trial (Ch. 601–606)<br/>Clockwork colossi attack; Ascended Observers watch from above; acoustic folds and star-stone barriers; sentinels bow."]
+        Act4["Act IV: The Automated Sentinels & The Distant Watchers (Ch. 601–606)<br/>Clockwork colossi attack; anonymous silhouettes watch from the void; acoustic folds and star-stone barriers; sentinels bow."]
         Act5["Act V: Finding the First Footprint (Ch. 607–610)<br/>Silver wake; Calderis bootprint in the glass; soot stain from Hobbs's kettle; heading north into the dark."]
 
         Act1 --> Act2 --> Act3 --> Act4 --> Act5
@@ -149,9 +149,9 @@ flowchart TD
   - **POV & Setting:** Corvo; Forward battlements.
   - **Narrative:** Ancient automated Sentinels left behind by the primordial Architect rise from the obsidian floor. Towering bronze and mirror-prism colossi advance to enforce the non-trespass law.
 
-- **Chapter 602: The Gaze of the Observers**
+- **Chapter 602: The Distant Silhouettes**
   - **POV & Setting:** Cassian; The lookout.
-  - **Narrative:** High above the battlements, Cassian notices motionless, impossible stars watching them. The **Ascended Observers** have gathered in the twilight sky, watching to see if mortal love will break under conceptual terror.
+  - **Narrative:** High above the battlements, Cassian notices something chilling: in the dead space between drifting shards, there are several motionless, impossible points of cold light. Looking through his spyglass, they are not stars, but distant, solitary silhouettes standing silently in the void without vessels or tethers. They have no names, no banners, and no voices. They simply watch the mortal skiff with ancient, unreadable detachment, vanishing when looked at directly.
 
 - **Chapter 603: The Acoustic Fold**
   - **POV & Setting:** Cassian; Port rail.
