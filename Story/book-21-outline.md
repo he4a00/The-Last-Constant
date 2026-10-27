@@ -19,7 +19,7 @@ flowchart TD
         Act2["Act II: The Forensic Deduction (Ch. 561–566)<br/>Selwyn arrives; Wren's deep-sky spectrographs in Aurence; proving the tremors are active combat spikes; Hobbs is alive."]
         Act3["Act III: The Vow on Harrow Street (Ch. 567–572)<br/>Grief turns to furious love; Brian's legendary vow; summoning the former Sigils to the Door-World."]
         Act4["Act IV: The Concord Conclave & Laying the Keel (Ch. 573–578)<br/>Unanimous decree to breach the sky; crafting The Hearth-Farer from Calderis ginkgo timber, star-stone trusses, and runner blades."]
-        Act5["Act V: The Final Farewells & Ascent to Aldergrove (Ch. 579–582)<br/>Quiet goodbyes with Adaeze and Sean; towing the skiff to the stratosphere; poised before the pulled stitch of the sky."]
+        Act5["Act V: The Final Farewells & Ascent to Aldergrove (Ch. 579–582)<br/>Quiet goodbyes with Adaeze and Sean; towing the skiff to the stratosphere; poised before the Dissolution Seam."]
 
         Act1 --> Act2 --> Act3 --> Act4 --> Act5
     end
@@ -44,9 +44,9 @@ flowchart TD
 - **POV & Setting:** Dax; The Calderis Municipal Foundry & Riverbank.
 - **Narrative:** At the foundry, Dax is inspecting a newly cast bridge girder when his forearm anvil-mark flares cherry-red, burning through his heavy leather work sleeve. Dax smells ozone and crushed stone. He clutches his arm in shock, recognizing the frequency.
 
-#### Chapter 558: *The Letter from Kethys*
+#### Chapter 558: *The Dispatch from Kethys*
 - **POV & Setting:** Shanli; The Great Archives of Calderis University.
-- **Narrative:** A priority carrier pigeon from Kethys arrives at the archives. Shanli unrolls a handwritten note from Ryo: yesterday at precisely 4:12 PM, his sword shoulder seized with icy stiffness, frosted with silver crystals smelling of bitter chicory. Amyas felt an identical jolt in his ribs.
+- **Narrative:** A Concord express dispatch courier gallops through the Meridian Doorway from Kethys, arriving at the Great Archives with a sealed leather message cylinder. Shanli unrolls a handwritten note from Ryo: yesterday at precisely 4:12 PM, his sword shoulder seized with icy stiffness, frosted with silver crystals smelling of bitter chicory. Amyas felt an identical jolt in his ribs.
 
 #### Chapter 559: *The Timestamps of Kethys and Meridian*
 - **POV & Setting:** Shanli; The Great Archives.
@@ -100,9 +100,9 @@ flowchart TD
 - **POV & Setting:** Dax; Harrow Street kitchen.
 - **Narrative:** Dax slams his heavy fist onto the table, rattling the tea mugs: *"If he's bleeding, I'm building whatever it takes to breach the sky. Count me in until the marrow cracks."*
 
-#### Chapter 570: *Shanli's Seam-Key*
+#### Chapter 570: *Shanli's Seam-Key (The Dissolution Scar)*
 - **POV & Setting:** Shanli; Harrow Street parlor.
-- **Narrative:** Shanli opens her ancient Calderis research ledgers detailing Hobbs's original arrival on Nova. There is a structural flaw in Nova's celestial crystal—a microscopic "pulled stitch" in the stratosphere above Aldergrove where Hobbs entered eons ago.
+- **Narrative:** Shanli does not rely on ancient mythology—she uses live telemetry and acoustic geometry. Triangulating Wren's high-altitude spectrographs with the precise timestamps of Brian's and Dax's rune spikes, Shanli pinpoints the focal point where the harmonic resonance enters Nova: the exact microscopic exit coordinate where Hobbs unsealed his Absolute power and breached Nova's celestial crystal four years ago (the Dissolution Flare at the end of Book 15). The sky above the pine peaks of Aldergrove bears a fresh, permeable scar: the Dissolution Seam.
 
 #### Chapter 571: *The Summoning of the Sigils*
 - **POV & Setting:** Brian; Meridian Central Telegraph Office.
@@ -158,6 +158,6 @@ flowchart TD
 
 #### Chapter 582: *Poised at the Seam*
 - **POV & Setting:** Brian; The deck of the *Hearth-Farer*, suspended in the violet stratosphere.
-- **Narrative:** The Nine stand together on the wooden deck in heavy wool coats. Below, Nova glows like a serene jewel of amber lights. Ahead, the sky turns crystalline and cold—the microscopic seam where the glass of the world was once stitched. Wren's voice crackles over the radio: *"Telemetry locked. We are ready when you are, Captain."*
+- **Narrative:** The Nine stand together on the wooden deck in heavy wool coats. Below, Nova glows like a serene jewel of amber lights. Ahead, the sky turns crystalline and cold—the microscopic Dissolution Seam where Hobbs breached the sky four years ago. Wren's voice crackles over the radio: *"Telemetry locked. We are ready when you are, Captain."*
 - **Closing Beat:** Brian rests his hand on the ginkgo mast, draws a deep breath, and looks at his eight companions:
   > *"Hold fast. We're going to get Hobbs."*

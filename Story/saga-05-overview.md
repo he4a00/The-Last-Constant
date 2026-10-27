@@ -70,7 +70,7 @@ flowchart LR
 - **The Crew (Exactly Nine):** Brian, Shanli, Dax, and the Six former Sigils (Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo). Wren Castellan remains on Nova's surface as mission controller, monitoring spatial telemetry.
 
 ### B. The Four-Stage Surgical Piercing Method
-1. **The Seam-Key (Shanli & Selwyn):** Shanli and Selwyn calculate the exact microscopic coordinate where Hobbs originally entered Nova eons ago—the "pulled stitch" in the upper atmosphere above Aldergrove.
+1. **The Seam-Key (Shanli & Selwyn):** Shanli and Selwyn triangulate the exact microscopic exit coordinate where Hobbs ascended through Nova's celestial crystal four years ago at the end of Book 15—the "Dissolution Seam" in the upper stratosphere above Aldergrove, pinpointed by the incoming acoustic resonance of the Seven Runes.
 2. **Acoustic Membrane Thinning (Wren Castellan):** Using supercooled silver-wired quartz sensors, Wren generates a localized counter-vibration that temporarily softens the celestial glass from rigid crystal into malleable, molecular gel.
 3. **Tectonic Recoil Grounding (Dax & Corvo):** Dax drives massive superconducting magnetic anchors into Nova's planetary mantle, absorbing and dispersing the kinetic backlash so Nova experiences zero earthquakes, atmospheric venting, or celestial turbulence.
 4. **Fluid Continuation Suture (Brian):** As the *Hearth-Farer* breaches the thinned threshold, Brian threads his fluid Continuation light around the hull like liquid glass, instantly sealing the incision behind them. Nova remains a pristine, unbroken golden bubble.
