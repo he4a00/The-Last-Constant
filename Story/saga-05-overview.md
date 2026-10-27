@@ -3,7 +3,7 @@
 > **Series Title:** *The Last Constant*  
 > **Saga Designation:** Saga 5 (Books 21–25)  
 > **Chapter Span:** Chapters 555–694 (140 Chapters Total across Books 21, 22, 23, 24, and 25)  
-> **Primary Protagonists & POV:** Brian Okafor-Lindqvist, Shanli Okoro-Venn, Dax Ferro, and the Six Former Sigils (Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo)  
+> **Primary Protagonists & POV:** Brian Okafor-Lindqvist, Shanli Okoro-Venn, Dax Ferro, and the Six Former Sigils (Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo), with Hobbs as POV in Book 25 Act I  
 > **Core Setting:** Nova (Years 3–5 of the Eternal Dawn), The Aldergrove Stratosphere, and The World of Scattered Stories (*The Hall of Unwritten Mirrors*)  
 > **Master Thematic Arc:** The Refusal of False Peace & The Debt of Love — *"Brothers don't leave each other behind to rot in the dark."*
 
@@ -29,7 +29,7 @@ flowchart TD
         E["Book 21: The Echo of Harrow Street<br/>Laying the Keel of The Hearth-Farer"] --> F["Book 22: The Membrane Piercers<br/>Surgically Piercing Nova's Shard & Stepping onto Mirror Floor"]
         F --> G["Book 23: Voyage of the Shattered Sky<br/>Meeting Liberated Shards & The Ascended One"]
         G --> H["Book 24: The Footsteps of Stillness<br/>Tracking Hobbs's Ichor & Bypassing Residual Traps"]
-        H --> I["Book 25: The Hearth at the Center of Eternity<br/>Breaching Fortress of Stillness & The Tear-Soaked Reunion"]
+        H --> I["Book 25: The Hearth at the Center of Eternity<br/>Breaching Fortress of Stillness, Keystone Relief & Coat Mending"]
     end
 
     PREMISE --> EXPEDITION
@@ -107,7 +107,7 @@ flowchart TD
         B21["Book 21: The Echo of Harrow Street (Ch. 555–582)<br/>Forensic Discovery, The Concord Conclave, & Assembling the Keel"] --> B22["Book 22: The Membrane Piercers (Ch. 583–610)<br/>Breaching Nova's Shard & First Steps on the Obsidian Mirror"]
         B22 --> B23["Book 23: Voyage of the Shattered Sky (Ch. 611–638)<br/>Liberated Shards, Alien Mortals, & The Ascended One"]
         B23 --> B24["Book 24: The Footsteps of Stillness (Ch. 639–666)<br/>Forensic Trail of Niang through Void Chasm & Eastern Craters"]
-        B24 --> B25["Book 25: The Hearth at the Center of Eternity (Ch. 667–694)<br/>Breaching Fortress of Stillness & The Tear-Soaked Reunion"]
+        B24 --> B25["Book 25: The Hearth at the Center of Eternity (Ch. 667–694)<br/>Breaching Fortress of Stillness, Keystone Relief & Coat Mending"]
     end
 ```
 
@@ -162,23 +162,24 @@ flowchart TD
 ---
 
 ### Book 25: *The Hearth at the Center of Eternity* (Chapters 667–694)
-- **Primary Setting:** The Fortress of Stillness (Center of the World of Scattered Stories).
+- **Primary Setting:** The Fortress of Stillness (The Upper Terrace, Subterranean Keystone Vault, and The Permanent Hearth Threshold).
 - **Core Theme:** The Supreme Climax of Saga 5 — *Brothers Don't Leave Each Other Behind*.
 - **Narrative Arc:**
-  - **Act I (Ch. 667–672): The Solitary Vigil.** Inside the Fortress of Stillness, Hobbs sits alone cross-legged before Nova's glowing shard. Bruised, exhausted, wearing his torn student coat, his forehead resting against the glass. He whispers his quiet daily vigil, believing he will sit here alone for eternity.
-  - **Act II (Ch. 673–678): Footsteps in the Stillness.** The boundary barrier creaks. Hobbs smells damp wool, Calderis clover, blackboard chalk dust, and the wood shavings of Harrow Street. He freezes in horror, terrified his mind is hallucinating: *"I gave you peace... why am I hearing your footsteps?"*
-  - **Act III (Ch. 679–684): The Confrontation at the Threshold.** Hobbs turns. Standing at the threshold are Brian, Shanli, Dax, and the Six Sigils, bruised, road-worn, weeping. Hobbs panics, raising `Niang` and erecting a wall of absolute rest: *"Why are you here?! Go back! This realm is forbidden! I bore the erasure so you could have the morning breeze!"*
-  - **Act IV (Ch. 685–690): The Coat Mending & The Shared Labor (Breaking the Stillness).**
-    - Brian does not stop. He walks directly through the field of stillness—his clear-water soul and White Rune matching Hobbs's frequency with zero friction.
-    - Hobbs sits paralyzed in sovereign shock, trembling, convinced they are an entropic hallucination born of deific exhaustion.
-    - Instead of delivering grand speeches or offering food, Brian, Dax, and Shanli sit down beside him on the black glass in total silence. Dax pulls a bone needle and coarse silver-waxed thread from his pocket.
-    - Together, the Closet Four quietly begin **mending the torn seams and frayed cuffs of Hobbs's ragged coat**—grounding him through the exact quiet household chore they used to share on Harrow Street.
-    - As Brian stitches the shoulder seam and Dax tightens the hem, the tactile reality of their calloused mortal fingers passes into Hobbs. The sovereign trance cracks.
-    - Brian whispers through hot tears:
-      > **"Brothers don't leave each other behind to rot in the dark, Hobbs. What kind of peace did you think you gave us? We refuse it. We came to fix your coat, and we are taking you home."**
-    - Dax wraps his massive arms around both of them, burying his face in Hobbs's neck; Shanli holds his hand against her cheek.
-    - Ryo, Cassian, Ilyria, Selwyn, Amyas, and Corvo step forward, resting their hands on Hobbs's shoulders. Ryo whispers: *"The war is won, brother. Put the cleaver down. Let us sit with you."*
-  - **Act V (Ch. 691–694): The Breakdown of the Absolute.** Hobbs drops `Niang` to the obsidian floor. The immovable sovereign collapses to his knees, burying his face in Brian's shoulder, weeping uncontrollably as ten souls embrace at the center of infinity. The Fortress of Stillness blazes with radiant, unbroken hearth-light.
+  - **Act I (Ch. 667–672): The Solitary Vigil of the Absolute (Strictly Hobbs POV).** For 5,000 subjective years, Hobbs has knelt in the freezing subterranean vault beneath the Central Throne, clamping the Cosmic Keystone—a reality-bleeding fissure—with his bare, shredded hands to prevent total collapse. His Calderis coat is in tatters, silver ichor pools on the obsidian, his voice is atrophying into slate scrape, and his only link to mortality is the faint scent of chicory tea boiled above with deific mass. He gazes up through the shard at Nova, whispering his quiet daily prayer: *"Stay safe. Drink your tea. Don't look for me."*
+  - **Act II (Ch. 673–678): Parting of the Light & The Blood Trail.** The Nine reach the golden wall. The Seven Runes act as the Harmonic Key, parting the barrier like silk curtains. On the quiet terrace, they find his smoldering willow campfire, dented tin kettle, and three upside-down mugs. Shanli weeps: *"He kept the fire burning for four years."* Behind the ruined throne, Ryo finds fresh drops of petrified silver blood leading down the dark granite stairs into the vault.
+  - **Act III (Ch. 679–684): Confrontation & The Keystone Relief.** Hobbs senses intruders and violently recoils in defensive panic, raising `Niang` and unleashing Absolute Stillness: *"Stay back! Don't cross the threshold! Why did you leave your peace?! I bore this so you wouldn't have to!"* Brian walks directly through the Stillness with his clear-water Continuation soul. The Nine encircle the tear, activating the Seven Runes in harmonic concert to forge an unbreakable causal scaffold. Brian gently lifts Hobbs's bleeding, trembling hands from the stone.
+  - **Act IV (Ch. 685–690): The Coat Mending & Tear-Soaked Reunion.**
+    - Hobbs sits paralyzed in sensory shock, shivering on the cold obsidian.
+    - Brian, Dax, and Shanli sit cross-legged beside him in total silence. Dax pulls a bone needle and coarse silver thread from his pocket.
+    - Quietly, the Closet Four mend his torn sleeves, shredded elbow, and split shoulder seams. The tactile sensation of living knuckles, rough thread, and caraway bread seeps into Hobbs.
+    - Brian ties the knot, grabs Hobbs's lapels, and weeps furiously:
+      > **"Brothers don't leave each other behind to rot in the dark, Hobbs. What kind of peace did you think you gave us? We refuse it. We came to fix your coat, and we are not leaving you."**
+    - Dax buries his face in Hobbs's neck, weeping like a child; Shanli holds his bloody hand to her cheek. Hobbs drops `Niang` with a clatter, collapsing forward into his brothers' arms and breaking down into violent, racking sobs. Ten souls embrace at the center of infinity.
+  - **Act V (Ch. 691–694): The Hearth Threshold & The Watch Shared.**
+    - Brian and Dax help Hobbs up the granite stairs to the terrace in his freshly mended Calderis coat.
+    - The distant, anonymous Ascended Observers along the celestial colonnade bow in silent reverence: mortal brotherhood has rescued an Absolute.
+    - Dax and Corvo stabilize the permanent Hearth Threshold: an open living archway connecting Nova's Aldergrove sky directly to this terrace. Hobbs remains an Absolute—his godhood intact—with the Seven Runes buffering the cosmos so he can share life with his family.
+    - Beside the crackling willow fire, Brian pours tea from the dented kettle and hands a mug to Hobbs: *"Drink your tea, brother. We've got the watch."* Hobbs smiles with tears in his eyes: *"The tea is good, Brian. It's really good."*
 
 ---
 
@@ -186,18 +187,18 @@ flowchart TD
 
 | Character | Saga 4 Baseline | Saga 5 Arc (The Odyssey) | Climax & Reunion State (End of Book 25) |
 | :--- | :--- | :--- | :--- |
-| **Hobbs (The Absolute / The Solitary Brother)** | Solitary guardian fighting unmasked cold war; fueled only by silent glimpses of loved ones through glass. | Discovered; confronted in Fortress of Stillness; broken out of solitary martyrdom by Brian's furious love. | Drops `Niang`; weeps in Brian's and Dax's arms; embraces all nine companions; no longer alone. |
-| **Brian Okafor-Lindqvist (The Seventh / Clear-Water Soul)** | Peaceful life on Harrow Street; believes Hobbs dissolved forever; honors his memory. | Leads forensic search; engineers *Hearth-Farer*; pierces shard; walks through `Niang` stillness. | Grabs Hobbs's lapels, declares brothers never abandon each other; brings his brother home. |
-| **Shanli Okoro-Venn (Chief Scribe / Mortal Echo of Fate)** | Cataloging histories at Calderis; preserving human truth without divine warping. | Deciphers astronomical and acoustic clues; calculates seam-key; logs liberated alien worlds. | Strikes Hobbs's chest with her ledger; proves history is written together. |
-| **Dax Ferro (Chief Engineer / Mortal Echo of Bond)** | Building earthquake-proof bridges and garden gates; laughing over tavern stew. | Superconducting bond-anchor; absorbs tectonic recoil of shard piercing; neural bridge for crew. | Wraps massive arms around Hobbs and Brian, sobbing with ferocious brotherly joy. |
-| **Ryo (Former Bearer of Destruction)** | Peaceful farmer and baker on Kethys; freed from Cold Mercy. | Joins expedition; weeps over Hobbs's blood in Western Chasm; demands Hobbs lay down the cleaver. | Gently places hand on Hobbs's shoulder: *"The war is won, brother. Let us sit with you."* |
-| **Cassian Thorne (Former Bearer of Void)** | Acoustic tea master in Umbergate; relaxed, undrawn blade. | Navigates non-mortal spatial folds on mirror floor; shields ship from vacuum collapse. | Stands beside Hobbs in quiet, wordless companionship, healed of ancient sorrow. |
-| **Ilyria Sorne (Former Bearer of Fate)** | Weaver of wool shawls; enjoying quiet, unscripted days. | Guides *Hearth-Farer* through severed causal cords of Southern Quadrant. | Affirms that free will brought them across eternity to save their brother. |
-| **Selwyn Vask (Former Bearer of Mind)** | Archivist in Ilmere; dry, quiet, savoring individual thought. | Assesses forensic data; cross-references telemetry with Shanli; deciphers Sovereign movements. | Smiles softly as the burden of centuries lifts from the family. |
-| **Amyas Kell (Former Bearer of Bond)** | Carpenter and house-builder on Vael and Kethys. | Works shoulder-to-shoulder with Dax, uniting ancient Bond with Dax's fresh mortal warmth. | Reinforces the sacred covenant of brotherhood across the void. |
-| **Corvo Ashwake (Former Bearer of Form)** | Community blacksmith; faithful hearthstone by the forge. | Forges star-stone conduction trusses of *Hearth-Farer*; stabilizes ship's physical frame. | Anchors physical reality against the conceptual void. |
-| **Wren Castellan** | Leading scientist in Aurence. | Engineers acoustic spatial resonators that allow ship to pierce shard without shattering it. | Watches from Nova's observatories, knowing science and love breached the sky. |
-| **Adaeze, Sean & Sena** | Loving family anchors on Harrow Street and Kethys. | Keep porch candle burning; pack caraway bread and dried fruit for the voyage. | The warm mortal hearth waiting on the other side of the glass. |
+| **Hobbs (The Absolute / The Solitary Brother)** | Solitary guardian fighting unmasked cold war; holding Cosmic Keystone with bare bleeding hands in subterranean vault. | Discovered; confronted in Fortress of Stillness; coat mended on black glass; relieved of solitary Keystone strain. | Remains an Absolute, godhood intact; breaks down weeping in brothers' arms; shares watch via permanent Hearth Threshold. |
+| **Brian Okafor-Lindqvist (The Seventh / Clear-Water Soul)** | Peaceful life on Harrow Street; believes Hobbs dissolved forever; honors his memory. | Leads forensic search; engineers *Hearth-Farer*; pierces shard; walks through `Niang` stillness. | Grabs Hobbs's lapels; declares brothers never abandon each other; hands Hobbs tea by the willow fire. |
+| **Shanli Okoro-Venn (Chief Scribe / Mortal Echo of Fate)** | Cataloging histories at Calderis; preserving human truth without divine warping. | Deciphers astronomical and acoustic clues; calculates seam-key; logs liberated alien worlds. | Weeps over Hobbs's upside-down mugs on the terrace; stitches his coat collar; records the true reunion. |
+| **Dax Ferro (Chief Engineer / Mortal Echo of Bond)** | Building earthquake-proof bridges and garden gates; laughing over tavern stew. | Superconducting bond-anchor; absorbs tectonic recoil of shard piercing; neural bridge for crew. | Pulls out bone needle and silver thread to mend Hobbs's coat; locks Keystone scaffold; wraps arms around his brothers. |
+| **Ryo (Former Bearer of Destruction)** | Peaceful farmer and baker on Kethys; freed from Cold Mercy. | Joins expedition; weeps over Hobbs's blood in Western Chasm; demands Hobbs lay down the cleaver. | Gently places hand on Hobbs's shoulder; embraces his savior-brother; carves ginkgo figurines by the willow fire. |
+| **Cassian Thorne (Former Bearer of Void)** | Acoustic tea master in Umbergate; relaxed, undrawn blade. | Navigates non-mortal spatial folds on mirror floor; shields ship from vacuum collapse. | Follows blood trail down vault stairs; witnesses the Ascended Observers bow; drinks tea in quiet peace. |
+| **Ilyria Sorne (Former Bearer of Fate)** | Weaver of wool shawls; enjoying quiet, unscripted days. | Guides *Hearth-Farer* through severed causal cords of Southern Quadrant. | Affirms that free will and love crossed the void; helps anchor the Sevenfold scaffold. |
+| **Selwyn Vask (Former Bearer of Mind)** | Archivist in Ilmere; dry, quiet, savoring individual thought. | Assesses forensic data; cross-references telemetry with Shanli; deciphers Sovereign movements. | Smiles softly as the deific burden is lifted and shared forever. |
+| **Amyas Kell (Former Bearer of Bond)** | Carpenter and house-builder on Vael and Kethys. | Works shoulder-to-shoulder with Dax, uniting ancient Bond with Dax's fresh mortal warmth. | Channels Bond authority to lock the Keystone scaffold into bedrock. |
+| **Corvo Ashwake (Former Bearer of Form)** | Community blacksmith; faithful hearthstone by the forge. | Forges star-stone conduction trusses of *Hearth-Farer*; stabilizes ship's physical frame. | Anchors physical reality; stabilizes the permanent Hearth Threshold archway. |
+| **Wren Castellan** | Leading scientist in Aurence. | Engineers acoustic spatial resonators that allow ship to pierce shard without shattering it. | Watches from Nova's observatories as the Hearth Threshold opens to Aldergrove sky. |
+| **Adaeze, Sean & Sena** | Loving family anchors on Harrow Street and Kethys. | Keep porch candle burning; pack caraway bread and dried fruit for the voyage. | The warm mortal hearth now directly connected to Hobbs through the living threshold. |
 
 ---
 
@@ -212,3 +213,6 @@ flowchart TD
 3. **Mortal Teamwork vs. Omnipotent Brawling:**
    - The mortals and former Sigils do not gain godlike omnipotence. They cross the mirror floor as *mortals* using ingenuity, science (Wren Castellan), conductive magnetic bond (Dax), fluid Continuation (Brian), and causal navigation (Shanli).
    - This validates Hobbs's original faith in humanity: mortals do not need to be pets or worshippers; their shared love can cross the void and rescue a god.
+4. **Permanent Keystone Stabilization & The Open Hearth:**
+   - Hobbs remains an Absolute; he does not lose his divinity. The Seven Runes act as the permanent shock-absorbing scaffold across the Keystone, allowing Hobbs's hands to be lifted without reality crumbling.
+   - The Hearth Threshold is a permanent open bridge linking the Fortress terrace to Nova, fulfilling the promise of shared watch: *"Drink your tea, brother. We've got the watch."*
