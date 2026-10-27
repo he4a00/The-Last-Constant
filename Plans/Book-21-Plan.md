@@ -129,13 +129,13 @@ flowchart TD
   - **POV & Setting:** Dax; Harrow Street kitchen.
   - **Narrative:** Dax slams his heavy fist onto the table, rattling the tea mugs: *"If he's bleeding, I'm building whatever it takes to breach the sky. Count me in until the marrow cracks."*
 
-- **Chapter 570: Shanli's Seam-Key (The Dissolution Scar)**
-  - **POV & Setting:** Shanli; Harrow Street parlor.
-  - **Narrative:** Shanli does not rely on ancient mythology—she uses live telemetry and acoustic geometry. Triangulating Wren's high-altitude spectrographs with the precise timestamps of Brian's and Dax's rune spikes, Shanli pinpoints the focal point where the harmonic resonance enters Nova: the exact microscopic exit coordinate where Hobbs unsealed his Absolute power and breached Nova's celestial crystal four years ago (the Dissolution Flare at the end of Book 15). The sky above the pine peaks of Aldergrove bears a fresh, permeable scar: the Dissolution Seam.
+- **Chapter 570: Ryo's Memory of Loop 1 (The Black Glass Hollow)**
+  - **POV & Setting:** Ryo & Shanli; Harrow Street parlor.
+  - **Narrative:** Shanli and Wren's acoustic data indicates the northern mountains. Hearing this, Ryo and Cassian recall a dormant memory from Loop 1 eons ago: tracking winter deer in the high pine ridges of Aldergrove, hearing thunder without clouds, and finding an amnesiac boy lying unconscious in the frost inside an anomalous, thirty-foot circle of scorched black glass where moss and grass never grew. That was the day they pulled Hobbs from the mud eons ago.
 
-- **Chapter 571: The Summoning of the Sigils**
-  - **POV & Setting:** Brian; Meridian Central Telegraph Office.
-  - **Narrative:** Brian sends priority telegraphs across the Concord: to Kethys, Umbergate, Ilmere, and the frontier. The message is only three words: *He is alive.*
+- **Chapter 571: The Vertical Pillar of Aldergrove**
+  - **POV & Setting:** Brian; The Black Glass Hollow in Aldergrove pines.
+  - **Narrative:** The Nine travel directly to the ancient obsidian crater in the Aldergrove forest. When all nine step into the black glass circle together, the Seven Runes in their chests ignite in blinding, synchronized harmonic resonance. A soundless golden pillar of light shoots straight up into the heavens, pinpointing the exact vertical axis in the stratosphere where Hobbs entered in Loop 1 and exited at the end of Book 15: the Dissolution Seam.
 
 - **Chapter 572: The Gathering at the Door-World**
   - **POV & Setting:** Brian; The Council Chamber of the Door-World.
