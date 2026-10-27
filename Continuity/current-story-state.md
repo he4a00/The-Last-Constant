@@ -1,7 +1,7 @@
 # Current Story State: The Master Series Trajectory (Books 1–25)
 
 > [!IMPORTANT]
-> **Milestone Status: Books 1–15 Written & Books 16–25 Fully Planned and Outlined!**
+> **Milestone Status: Books 1–17 Written & Books 18–25 Fully Planned and Outlined!**
 > This document records the comprehensive canon, story state, and architectural roadmap for *The Last Constant* across Sagas 1 through 5 (Chapters 1–694).
 
 ---
@@ -11,7 +11,7 @@
 | Saga | Books | Chapter Span | Status | Core Focus |
 | :--- | :--- | :--- | :--- | :--- |
 | **Saga 1–3: The Foundational Saga** | Books 1–15 | Chapters 1–414 (414 Ch.) | **100% Written & Upload Ready** | Mortal camaraderie, loop mysteries, 7 Sigils vs. 7 Ancients, the Spire climax, and the Noble Lie. |
-| **Saga 4: The Solitary Sovereign** | Books 16–20 | Chapters 415–554 (140 Ch.) | **100% Planned & Outlined** | Hobbs's solitary perspective; unsealed True Absolute combat; pacifying the Four Corrupted Sovereigns without cracking hostage worlds. |
+| **Saga 4: The Solitary Sovereign** | Books 16–20 | Chapters 415–554 (140 Ch.) | **Books 16 & 17 Written (56 Ch.), Books 18–20 Planned** | Hobbs's solitary perspective; unsealed True Absolute combat; pacifying the Four Corrupted Sovereigns without cracking hostage worlds. |
 | **Saga 5: The Odyssey Beyond Reality** | Books 21–25 | Chapters 555–694 (140 Ch.) | **100% Planned & Outlined** | The Nine companions refuse false peace; *The Hearth-Farer* breaches the sky; Keystone relief; Coat Mending; and the Permanent Hearth Threshold. |
 | **Saga 6+: The Primordial Horizon** | Books 26+ | Chapters 695+ | **Future Scope** | The Ascended Ones; Hobbs's Final Awakening restoring memories of the **First Architect**. |
 
@@ -32,11 +32,11 @@
 - **The True Absolute Scale:** Hobbs is an apex entity possessing infinite conceptual density. He does not fight with mortal brawling; he asserts **Absolute Stillness** through `Niang`.
 - **The Surgical Severance Principle:** Hobbs refuses to simply annihilate the Four Corrupted Watchers (styled "Sovereigns") because millions of living shards are grafted into their architecture. He systematically severs the puppets' cords, freezes the devouring mouths, and caps the void abysses to save every mortal life.
 - **The Four Quadrants Pacified:**
-  - *Book 16:* The Spires of Static Reflection (North) — breaking stasis and freeing pinned shards.
-  - *Book 17:* The Loom of Scripted Fates (South) — severing puppet strings and granting free will.
-  - *Book 18:* The Chasm of Nullity (West) — capping the creeping void abyss with solid starlight masonry.
-  - *Book 19:* The Maw of Devouring Stars (East) — bisecting Absolute Hunger with Loop 412 grief.
-  - *Book 20:* The Fortress of Stillness (Center) — defeating the Grand Convergence and seating himself at the bedrock Keystone.
+  - *Book 16 (Chapters 415–442) [COMPLETED]:* The Spires of Static Reflection (North) — breaking stasis and freeing pinned shards. Hobbs anchors the northern perimeter and returns to the Hearth.
+  - *Book 17 (Chapters 443–470) [COMPLETED]:* The Loom of Scripted Fates (South) — unraveling the Sovereign of Puppet Strings, shattering the master spindle, lifting the false guilt of Loop 412, and witnessing the unscripted peace of his nine companions.
+  - *Book 18 (Chapters 471–498) [PLANNED]:* The Chasm of Nullity (West) — capping the creeping void abyss with solid starlight masonry.
+  - *Book 19 (Chapters 499–526) [PLANNED]:* The Maw of Devouring Stars (East) — bisecting Absolute Hunger with Loop 412 grief.
+  - *Book 20 (Chapters 527–554) [PLANNED]:* The Fortress of Stillness (Center) — defeating the Grand Convergence and seating himself at the bedrock Keystone.
 
 ---
 
