@@ -36,13 +36,13 @@ flowchart TD
 - **Narrative:** Sailing north into the perimeter where Hobbs clashed with Static Mirror in Book 16. Miles of towering, petrified crystal spires that once held universes in stasis are now cracked open, bathed in warm golden light.
 - **Sensory Details:** The faint chime of vibrating crystal; the smooth hum of the magnetic runners; the reflection of golden shards in the dark obsidian floor.
 
-#### Chapter 612: *The Golden Frequency*
-- **POV & Setting:** Shanli; The chartroom.
-- **Narrative:** Shanli monitors acoustic telemetry from the thawed shards. Each world vibrates at its own unforced, natural frequency. Hobbs did not impose an empire; he simply removed the clamps and let reality breathe.
+#### Chapter 612: *The Golden Frequency & The Sigils' Mastery*
+- **POV & Setting:** Shanli & Selwyn; The chartroom and deck.
+- **Narrative:** Shanli monitors acoustic telemetry from the thawed shards, but decoding non-mortal frequencies requires the ancient experience of the Six Sigils. Selwyn steps forward, channeling his Mind authority to translate the overlapping psychic dialects of hundreds of alien worlds. Cassian uses his Void authority to tune the skiff's acoustic baffles, preventing harmonic feedback from vibrating the ginkgo hull. Ilyria reads the unscripted causal threads radiating from the shards, pointing the ship toward sectors where free will is blooming brightest. Shanli and Brian openly credit the Six: without their centuries of mastery, mortals could never navigate the mirror sea.
 
-#### Chapter 613: *Docking at the Amber Shard*
-- **POV & Setting:** Dax; The port runner.
-- **Narrative:** The *Hearth-Farer* moors alongside a hovering glass shard containing an ancient civilization of crystalline humanoids. Dax extends the magnetic gangplank, stepping onto the threshold.
+#### Chapter 613: *Docking at the Amber Shard (Threshold Mechanics)*
+- **POV & Setting:** Dax & Brian; The port runner and threshold portal.
+- **Narrative:** The *Hearth-Farer* approaches a hovering glass shard containing an ancient civilization of crystalline humanoids. Dax locks the magnetic winches onto the **Celestial Threshold Aperture**—the golden starlight buffer ring left by Hobbs when he severed Static Mirror's siphon. Brian threads his White Rune Continuation light across the opening, establishing a fluid atmospheric airlock between the cosmic vacuum and the shard's atmosphere. Dax extends the ginkgo gangplank, and the crew steps through the shimmering membrane, descending a starlight ramp into the mountain capital below.
 
 #### Chapter 614: *The Ballad of the Soot Coat*
 - **POV & Setting:** Brian; The central plaza of the crystalline shard.
@@ -68,9 +68,9 @@ flowchart TD
 - **POV & Setting:** Ilyria; Main deck.
 - **Narrative:** Ilyria gazes at the floating shards. In her former role as Bearer of Fate, she feels the total absence of predestination. Every civilization is writing its own history second by second, completely unscripted.
 
-#### Chapter 619: *The Insectoid Haven*
+#### Chapter 619: *The Insectoid Haven & The Harbor Gate*
 - **POV & Setting:** Shanli; Approaching the amber hive shard.
-- **Narrative:** The skiff encounters the very insectoid civilization Hobbs saved in Book 17 (Chapter 448). Their spires are fully repaired, their skies clear and vibrant.
+- **Narrative:** The skiff encounters the very insectoid civilization Hobbs saved in Book 17 (Chapter 448). Corvo and Amyas secure the mooring lines to the shard's celestial buffer gate. The insectoids have built an open-air sky-harbor around Hobbs's starlight incision. Brian sutures the airlock, and the Nine walk across the threshold into warm, fragrant floral winds.
 
 #### Chapter 620: *Boil Some Tea*
 - **POV & Setting:** Brian & Shanli; The hive council chamber.
@@ -118,15 +118,15 @@ flowchart TD
 
 #### Chapter 629: *The Lone Figure on the Obsidian*
 - **POV & Setting:** Cassian; The crow's nest.
-- **Narrative:** Standing alone on the bare black glass, far from any shard or vessel, is a single humanoid figure. He wears no coat, no armor, carrying only a walking staff carved from dead starlight.
+- **Narrative:** Standing alone on the bare black glass, far from any shard or vessel, is a single figure. He appears strikingly young—a calm youth in his early twenties with tousled dark hair, wearing simple, dark traveler's clothes and carrying an unadorned staff of pale starlight. But reality itself warps around him: the obsidian floor beneath his boots turns to liquid mirror, and the fabric of space bows in his presence.
 
-#### Chapter 630: *The Step Aboard*
+#### Chapter 630: *The Step Aboard & The Crushing Presence*
 - **POV & Setting:** Brian; Main deck.
-- **Narrative:** The stranger takes one unhurried step across a league of empty void, stepping soundlessly onto the wooden deck of the *Hearth-Farer*. The vessel doesn't shudder; his weight is entirely conceptual.
+- **Narrative:** The youth takes one casual step across a league of empty void, stepping soundlessly onto the wooden deck of the *Hearth-Farer*. The moment his foot touches the timber, the Seven Runes inside all nine companions scream in violent sympathetic resonance! Dax's bond-sensors overload; Ryo and Cassian drop into low, defensive stances with drawn breath. The crew senses his immense, suffocating ontological density: **his power is so vast, ancient, and terrifying that they instantly recognize it as rivaling Hobbs in unsealed Absolute scale!**
 
-#### Chapter 631: *The Ancient Eyes*
+#### Chapter 631: *The Ancient Eyes in a Youthful Face*
 - **POV & Setting:** Shanli; Deck.
-- **Narrative:** The wanderer is an **Ascended mortal** from an ancient, forgotten universe. His eyes reflect billions of years of cosmic silence. Yet he looks at their ginkgo timber, brass fittings, and rough wool coats with quiet, baffled wonder.
+- **Narrative:** Despite his youthful face, the wanderer's eyes hold the quiet weight of billions of dead stars. Yet this godlike being—capable of pulverizing a quadrant with a flick of his fingers—looks at their ginkgo planks, copper nails, and rough Calderis wool coats with genuine, curious bewilderment. Reality bends to his will, but he chooses to stand peacefully on their mortal deck.
 
 #### Chapter 632: *The Cadence of the Quiet*
 - **POV & Setting:** Brian; Facing the Wanderer.

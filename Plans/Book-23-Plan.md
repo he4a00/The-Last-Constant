@@ -19,7 +19,7 @@ Sailing across the frictionless obsidian mirror floor, the Nine companions trave
 
 Mooring alongside these liberated worlds, the crew meets alien mortals who celebrate their deliverance. The crew discovers that Hobbs never gave them a name, never wore a crown, and bluntly refused all worship—telling them instead to *"fix your roofs and boil some tea."* The alien civilizations revere him as **The Nameless Sovereign in the Soot Coat**. Listening to alien weavers and scholars describe a boy in a frayed Calderis wool coat carrying a dented kettle, Brian, Dax, Shanli, and Ryo weep and laugh with overwhelming joy: Hobbs never changed; his working-class heart remained true even as an Absolute.
 
-At the boundary of the Western Margin, the crew encounters **The Ascended Wanderer**—a solitary, immortal traveler who ascended eons ago after being saved by the First Architect. Speaking in Hobbs's exact dry, weary cadence, the Wanderer steps aboard out of pure philosophical bewilderment: why are unascended mortals crossing infinity in a wooden sledge-skiff? When Brian explains they are simply bringing bread and mending thread to their brother, the ancient immortal is deeply humbled, delivering his unforgettable blessing: *"I had forgotten what mortals sound like when they care. Go then. Remind him what a voice sounds like."*
+At the boundary of the Western Margin, the crew encounters **The Ascended Wanderer**—a solitary, youthful-looking immortal who ascended eons ago after being saved by the First Architect. Radiating an overwhelming, terrifying presence that the crew recognizes as rivaling Hobbs's own unsealed Absolute power, the Wanderer steps aboard out of pure philosophical bewilderment: why are unascended mortals crossing infinity in a wooden sledge-skiff? Speaking in Hobbs's exact dry, weary cadence, he is deeply humbled by Brian's devotion, delivering his unforgettable blessing: *"I had forgotten what mortals sound like when they care. Go then. Remind him what a voice sounds like."*
 
 ### Thematic & Emotional Pillars:
 1. **The Legend of the Nameless Sovereign:** Hobbs's legacy across the multiverse is not conqueror or deity, but the quiet traveler who severed chains and told people to fix their roofs. Discovering this folklore proves to Brian and the crew that their brother remained pure and human in the dark.
@@ -34,9 +34,10 @@ At the boundary of the Western Margin, the crew encounters **The Ascended Wander
 1. **Strictly Plain Text:** ZERO asterisks (`*` or `**`) in any chapter prose, dialogue, or titles.
 2. **Word Count Strictness:** Every chapter must be between 1,200 and 1,450 words (strictly never below 1,150 words).
 3. **Hobbs Canon:** Fellow student brother of the Closet Four at Calderis University, never a teacher or professor.
-4. **Working-Class Texture:** Repaired clay roofs, caraway bread, crystal salt jars, dried meat, star-fruit cider, bone needles, rough ginkgo timber, and kettle soot.
-5. **Anonymous Ascended Order:** The Ascended Wanderer is solitary, mysterious, and anonymous; no grand order names or hierarchies are exposed, preserving their full enigma for their future saga.
-6. **No Combat Boss Battles:** Book 23 is a voyage of discovery, sociology, folklore, and philosophical encounter—pacing the journey before the harsh environmental trials of Book 24.
+4. **The Six Sigils' Active Leadership:** The Six Former Sigils are not passive passengers. Their distinct masteries (Selwyn's Mind decoding, Cassian's Void acoustic dampening, Ilyria's Fate pathfinding, Corvo's Form barriers, Amyas's structural anchoring, and Ryo's tactical judgment) are actively credited by Brian and Shanli as the indispensable foundation of the voyage.
+5. **Celestial Threshold Docking Mechanics:** Mortals cannot simply walk through universe glass without rupturing atmospheres. Instead, they dock at the **Celestial Threshold Apertures**—the circular, golden starlight buffer gates Hobbs stabilized when severing the Sovereigns' siphons. Brian uses his fluid Continuation light as a non-venting airlock suture, allowing the crew to walk across magnetic gangplanks through the shimmering portal into planetary atmospheres.
+6. **The Ascended Wanderer's Youth & Immense Power:** The Wanderer appears as a calm, mysterious young man in his early twenties, but radiates an ontological density and power so colossal that the crew instantly recognizes him as rivaling Hobbs in Absolute scale.
+7. **Anonymous Ascended Order:** No grand order names or hierarchies are exposed, preserving their full enigma for their future saga.
 
 ---
 
@@ -65,13 +66,13 @@ flowchart TD
   - **Narrative:** Sailing north into the perimeter where Hobbs clashed with Static Mirror in Book 16. Miles of towering, petrified crystal spires that once held universes in stasis are now cracked open, bathed in warm golden light.
   - **Sensory Details:** The faint chime of vibrating crystal; the smooth hum of the magnetic runners; the reflection of golden shards in the dark obsidian floor.
 
-- **Chapter 612: The Golden Frequency**
-  - **POV & Setting:** Shanli; The chartroom.
-  - **Narrative:** Shanli monitors acoustic telemetry from the thawed shards. Each world vibrates at its own unforced, natural frequency. Hobbs did not impose an empire; he simply removed the clamps and let reality breathe.
+- **Chapter 612: The Golden Frequency & The Sigils' Mastery**
+  - **POV & Setting:** Shanli & Selwyn; The chartroom and deck.
+  - **Narrative:** Shanli monitors acoustic telemetry from the thawed shards, but decoding non-mortal frequencies requires the ancient experience of the Six Sigils. Selwyn steps forward, channeling his Mind authority to translate the overlapping psychic dialects of hundreds of alien worlds. Cassian uses his Void authority to tune the skiff's acoustic baffles, preventing harmonic feedback from vibrating the ginkgo hull. Ilyria reads the unscripted causal threads radiating from the shards, pointing the ship toward sectors where free will is blooming brightest. Shanli and Brian openly credit the Six: without their centuries of mastery, mortals could never navigate the mirror sea.
 
-- **Chapter 613: Docking at the Amber Shard**
-  - **POV & Setting:** Dax; The port runner.
-  - **Narrative:** The *Hearth-Farer* moors alongside a hovering glass shard containing an ancient civilization of crystalline humanoids. Dax extends the magnetic gangplank, stepping onto the threshold.
+- **Chapter 613: Docking at the Amber Shard (Threshold Mechanics)**
+  - **POV & Setting:** Dax & Brian; The port runner and threshold portal.
+  - **Narrative:** The *Hearth-Farer* approaches a hovering glass shard containing an ancient civilization of crystalline humanoids. Dax locks the magnetic winches onto the **Celestial Threshold Aperture**—the golden starlight buffer ring left by Hobbs when he severed Static Mirror's siphon. Brian threads his White Rune Continuation light across the opening, establishing a fluid atmospheric airlock between the cosmic vacuum and the shard's atmosphere. Dax extends the ginkgo gangplank, and the crew steps through the shimmering membrane, descending a starlight ramp into the mountain capital below.
 
 - **Chapter 614: The Ballad of the Soot Coat**
   - **POV & Setting:** Brian; The central plaza of the crystalline shard.
@@ -97,9 +98,9 @@ flowchart TD
   - **POV & Setting:** Ilyria; Main deck.
   - **Narrative:** Ilyria gazes at the floating shards. In her former role as Bearer of Fate, she feels the total absence of predestination. Every civilization is writing its own history second by second, completely unscripted.
 
-- **Chapter 619: The Insectoid Haven**
+- **Chapter 619: The Insectoid Haven & The Harbor Gate**
   - **POV & Setting:** Shanli; Approaching the amber hive shard.
-  - **Narrative:** The skiff encounters the very insectoid civilization Hobbs saved in Book 17 (Chapter 448). Their spires are fully repaired, their skies clear and vibrant.
+  - **Narrative:** The skiff encounters the very insectoid civilization Hobbs saved in Book 17 (Chapter 448). Corvo and Amyas secure the mooring lines to the shard's celestial buffer gate. The insectoids have built an open-air sky-harbor around Hobbs's starlight incision. Brian sutures the airlock, and the Nine walk across the threshold into warm, fragrant floral winds.
 
 - **Chapter 620: Boil Some Tea**
   - **POV & Setting:** Brian & Shanli; The hive council chamber.
@@ -147,15 +148,15 @@ flowchart TD
 
 - **Chapter 629: The Lone Figure on the Obsidian**
   - **POV & Setting:** Cassian; The crow's nest.
-  - **Narrative:** Standing alone on the bare black glass, far from any shard or vessel, is a single humanoid figure. He wears no coat, no armor, carrying only a walking staff carved from dead starlight.
+  - **Narrative:** Standing alone on the bare black glass, far from any shard or vessel, is a single figure. He appears strikingly young—a calm youth in his early twenties with tousled dark hair, wearing simple, dark traveler's clothes and carrying an unadorned staff of pale starlight. But reality itself warps around him: the obsidian floor beneath his boots turns to liquid mirror, and the fabric of space bows in his presence.
 
-- **Chapter 630: The Step Aboard**
+- **Chapter 630: The Step Aboard & The Crushing Presence**
   - **POV & Setting:** Brian; Main deck.
-  - **Narrative:** The stranger takes one unhurried step across a league of empty void, stepping soundlessly onto the wooden deck of the *Hearth-Farer*. The vessel doesn't shudder; his weight is entirely conceptual.
+  - **Narrative:** The youth takes one casual step across a league of empty void, stepping soundlessly onto the wooden deck of the *Hearth-Farer*. The moment his foot touches the timber, the Seven Runes inside all nine companions scream in violent sympathetic resonance! Dax's bond-sensors overload; Ryo and Cassian drop into low, defensive stances with drawn breath. The crew senses his immense, suffocating ontological density: **his power is so vast, ancient, and terrifying that they instantly recognize it as rivaling Hobbs in unsealed Absolute scale!**
 
-- **Chapter 631: The Ancient Eyes**
+- **Chapter 631: The Ancient Eyes in a Youthful Face**
   - **POV & Setting:** Shanli; Deck.
-  - **Narrative:** The wanderer is an **Ascended mortal** from an ancient, forgotten universe. His eyes reflect billions of years of cosmic silence. Yet he looks at their ginkgo timber, brass fittings, and rough wool coats with quiet, baffled wonder.
+  - **Narrative:** Despite his youthful face, the wanderer's eyes hold the quiet weight of billions of dead stars. Yet this godlike being—capable of pulverizing a quadrant with a flick of his fingers—looks at their ginkgo planks, copper nails, and rough Calderis wool coats with genuine, curious bewilderment. Reality bends to his will, but he chooses to stand peacefully on their mortal deck.
 
 - **Chapter 632: The Cadence of the Quiet**
   - **POV & Setting:** Brian; Facing the Wanderer.
