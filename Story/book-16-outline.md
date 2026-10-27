@@ -94,8 +94,8 @@ flowchart TD
 
 #### Chapter 425: *The Caretakers in Their Youth*
 - **POV & Setting:** Hobbs (Primordial Flashback); The Four Quadrant Nexus.
-- **Core Event:** Hobbs meets the original Primordial Watchers before their corruption. At this era, they are humble, obedient archivist constructs assigned to tend the quadrants and polish the glass.
-- **Lore Context:** They bow before Hobbs as their master. Hobbs gives them simple, practical instructions: *"Keep the floor swept and leave the shards alone."*
+- **Core Event:** Hobbs meets the original Primordial Watchers before their corruption. In this early era, their primary and true purpose was actually looking after Hobbs (the First Absolute). They know his true identity even if Hobbs—having awakened without memory at the zero-point—does not.
+- **Lore Context & Hints:** They treat him with profound, quiet reverence. They drop subtle hints in their speech without revealing the truth directly: *"Our only charge has always been to watch over your rest,"* and *"Even if it is you, the silence cannot be hurried."* Hobbs gives them simple instructions: *"Keep the floor swept and leave the shards alone."*
 
 #### Chapter 426: *The Numbness of the Equation*
 - **POV & Setting:** Hobbs (Primordial Flashback); The Central Observation Pylon.
@@ -131,25 +131,26 @@ flowchart TD
 - **Core Event:** Hobbs resolves to enter Nova and live with them. But his deific mass would crush their universe instantly.
 - **The Creation of the Dark Mask:** Hobbs chips a slab of obsidian bedrock and carves the Dark Mask. The mask is a **voluntary cognitive guillotine**: it excises 99.9% of his power and seals away his deific memories, allowing him to be genuinely human, vulnerable, and capable of love.
 
-#### Chapter 432: *The Law of the Wardens*
+#### Chapter 432: *The Law of the Wardens & The Warning*
 - **POV & Setting:** Hobbs (Primordial Flashback); The Outer Boundary Gates.
-- **Core Event:** Ancient maintenance wardens and boundary constructs rise to block his exit, citing the fundamental law: *No Absolute may leave the mirror floor.*
-- **The Conflict:** The Watchers plead with Hobbs not to abandon his post. Hobbs refuses: *"What good is keeping a museum of stars if no one inside can be loved?"*
+- **Core Event:** The uncorrupted Watchers plead with Hobbs not to abandon his post and descend into mortality, speaking out of genuine concern for their master.
+- **Dialogue Hint:** They warn him of the irreversible agony of physical vulnerability: *"Even if it is you... to descend as mortal dust is to bleed. You cannot take back a life once you give it away."* Hobbs refuses to stay a bystander: *"What good is keeping a museum of stars if no one inside can be loved?"*
 
-#### Chapter 433: *The Violent Fracture*
-- **POV & Setting:** Hobbs (Primordial Flashback); The Shattered Gates.
-- **Core Event:** The First Breakout. Hobbs summons raw conceptual stillness and batters his way through the boundary wardens and guardian constructs.
-- **Combat Feat:** Slicing through dimensional pylons with `Niang`, breaking the perimeter laws by raw, violent force.
+#### Chapter 433: *The Sovereign Will & The Watchers' Obedience*
+- **POV & Setting:** Hobbs (Primordial Flashback); The Threshold Gates.
+- **Core Event:** Seeing Hobbs's immovable resolve to descend into mortality, the original Watchers do not wage mindless war against him. Recognizing his supreme authority, they bow their heads in sorrowful reverence:
+- **Iconic Line:** *"If you have decided, we shall obey."*
+- **Lore Context:** They step aside and unseal the boundary for him. (Their tragic corruption into tyrannical 'Sovereigns' occurs eons later during his absence, when The Bleed begins and their master is no longer there to anchor them).
 
-#### Chapter 434: *The Leap into the Shard*
-- **POV & Setting:** Hobbs (Primordial Flashback); Above the Pulled Stitch of Aldergrove.
-- **Core Event:** Battered and bleeding starlight, Hobbs stands over the celestial breach above Nova. He places the Dark Mask over his face.
-- **The Agony of Forgetting:** The terrifying sensation of voluntary amnesia: his omnipotence collapses, his memories dissolve into black water, his invulnerability falls away.
+#### Chapter 434: *The Leap into the First Loop*
+- **POV & Setting:** Hobbs (Primordial Flashback); Above the Celestial Breach of the Mortal World.
+- **Core Event:** Standing above the threshold of the mortal realm, Hobbs places the Dark Mask over his face—the voluntary cognitive guillotine.
+- **The Agony of Forgetting:** His omnipotence collapses; his deific memories dissolve into darkness; his invulnerability falls away. He plunges into **Loop 1**.
 
-#### Chapter 435: *An Ordinary Boy*
-- **POV & Setting:** Hobbs (Flashback); The rainy lawn outside Calderis University.
-- **Core Event:** Hobbs wakes up as an amnesiac mortal boy, shivering in the damp grass, knees scraped and bleeding real crimson blood, tasting cold rain on his lips.
-- **Ending Beat:** He looks up to see three students waving from across the quad. The loops begin.
+#### Chapter 435: *An Ordinary Boy & The Six Friends (The Origin of the Loops)*
+- **POV & Setting:** Hobbs (Flashback); The rain-drenched grass of the First Loop.
+- **Core Event:** Hobbs wakes up in the mud of the mortal world as an amnesiac child, knees bleeding real crimson blood, shivering in the cold rain. He meets the young **Six Friends** (Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo).
+- **The Bridge to the Present:** The chapter chronicles their shared mortal youth, laughter, and brotherhood across the 412 loops of war. It tracks through Loop 412 when the tragedy of Aoi and Yuna shatters Ryo, triggering Hobbs's deific awakening. Awakened, Hobbs saves the Six, manifests **Nova** (crystallized from his primordial tear) to give them an unburdened dawn, and enrolls at Calderis University as a fellow student brother of the Closet Four with Brian, Shanli, and Dax—bringing the past directly into the living present.
 
 ---
 
