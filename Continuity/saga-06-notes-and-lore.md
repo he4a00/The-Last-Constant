@@ -43,3 +43,35 @@ This document serves as the permanent canonical repository for notes, directives
 ## 2. Master Trajectory for Saga 6: The Primordial Horizon
 - **Official Title:** *The Primordial Horizon* (Books 26–30, Chapters 695–834).
 - **Core Narrative:** Hobbs, Anathea, and the Nine rise to face the Ascended Council to protect Nova's dawn and defend the Hearth Threshold.
+
+---
+
+## 3. The Road of Realization: The Suffering & Humbling of the Nine (Locked Author Mandate)
+- **The Core Dynamic:** Saga 6 is the beginning of the road where the Nine mortals (Brian, Dax, Shanli, Cassian, Ilyria, Ryo, Selwyn, Amyas, Corvo) learn **how small and insignificant they truly are**.
+- **The Suffering:**
+  - They must suffer in this saga. The triumphs of the lower strata (building *The Hearth-Farer*, descending the cable, driving cramps into the Keystone) gave them immense pride, but on the Primordial Horizon, they are exposed to forces that operate far beyond mortal physics.
+  - The radiation of pure unwritten light scorches mortal skin and clouds mortal vision.
+  - The dimensional weight of the diamond plains crushes mortal joints and lungs; every breath feels like inhaling pulverized glass.
+  - Their mortal tools bend, fatigue, and shatter under higher-order tension.
+  - Mentally and emotionally, they experience the terrifying existential dread of realizing they are tiny, fragile specks of dust in an uncaring, infinite cosmos.
+  - This suffering is essential: it strips away mortal hubris and reveals the staggering, horrifying price Hobbs has paid every second for twelve centuries to keep them alive.
+
+---
+
+## 4. Hobbs's Cosmic Identity: The First of Them (Locked Author Mandate)
+- **Identity Lock:** From now on, Hobbs explicitly identifies as **The First of Them**—the First who entered the scattered shards realities.
+- **Putting Everyone in Their Rightful Place:**
+  - **Apex Sovereign:** Hobbs is **The First**. He is an Absolute Primordial, the original entity who descended into the scattered shards before any of the mortals existed, before the Council closed their doors. When he speaks or moves on the Primordial Horizon, his presence is ancient, unyielding, and terrifying in its supreme authority.
+  - **The First Ascended Peer:** Anathea is the first mortal who ascended eons ago, possessing Absolute Cohesion. She walks at Hobbs's side as his near-equal and sworn artisan, recognizing him as The First and seeing the unmistakable imprint of her master, the First Architect.
+  - **The Mortals in Their True Place:** The Nine companions are deeply loved, but they are mortals. They are not equals to Absolutes; they must accept their place, endure their trials, and understand the vast chasm between mortal craftsmanship and Primordial power.
+
+---
+
+## 5. Book 26: The Calipers of the Law-Giver (Chapters 695–722)
+- **Core Arc:**
+  - The Ten march across the diamond plains of the Primordial Horizon toward the Great Spire.
+  - The Law-Giver deploys the full Vanguard of the Loom—three hundred crystalline arbiters armed with the Calipers of Erasure.
+  - The Nine attempt to engage with their sky-iron tools and survey transits, only to be overwhelmed by the crushing pressure of higher geometry; their brass melts, their iron snaps, and Brian and Dax suffer brutal physical backlash.
+  - Hobbs steps forward as **The First of Them**, asserting his primordial absolute authority to shield his broken companions.
+  - Anathea unleashes Absolute Cohesion, weaving a protective perimeter around the battered mortals while Hobbs confronts the Law-Giver's heralds head-on.
+  - The Nine witness the horrifying gulf between mortal ability and Absolute power, beginning their painful realization of their true insignificance.
