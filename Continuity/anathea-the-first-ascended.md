@@ -13,44 +13,23 @@
 
 ## 1. Physical Presence & Aesthetic Design
 
-- **The Mortal Heritage Beneath the Light:**
-  - Unlike the cold, abstract geometry of the other Ascended Ones, Anathea retains the undeniable posture and grounded weight of someone who was once mortal.
-  - She does not float detached from reality; when she steps upon stone, there is a soft, physical cadence.
-- **Attire & Silhouette:**
-  - Cloaked in simple, unadorned fabrics that seem to shift between deep twilight indigo and spun starlight, fastened with a single bronze pin shaped like a builder's plumb-line (a gift from the First Architect).
-  - Hands that appear delicate and warm, yet beneath the skin lies the density of a collapsing galaxy.
-- **The Gaze:**
-  - Eyes that hold no arrogance or divine disdain—only the quiet, devastating warmth of someone who has watched stars ignite and die for eons, yet remembers what it felt like to freeze in a winter rain.
+- **Genuinely a Human Woman:**
+  - Anathea does not possess exaggerated, alien, or celestial ornamentation. She looks like a real, living human woman—carrying the undeniable warmth, posture, and grounded reality of someone who walked the earth before she ascended.
+  - Her look is simple, timeless, and completely unassuming at first glance: a woman of quiet grace, dark hair loosely gathered, wearing simple twilight-weave garments fastened by a small bronze builder's plumb-bob pin.
+  - When she steps onto stone, her boots click with a real, solid mortal cadence. There is no floating or divine detachment.
+  - However, beneath that human exterior lies a cosmic mass that can warp space: Hobbs instantly senses that her density is almost equal to his own.
 
 ---
 
-## 2. Speaking Style & Voice
+## 2. Narrative Arc Across Sagas 5 & 6
 
-- **Cadence:** Calm, measured, and disarmingly gentle. She speaks without raising her voice, but when she commands a physical law, space bends to accommodate her words.
-- **To Hobbs:** She speaks with a mixture of immense respect, sorrow, and gentle familiarity that deeply unsettles him. She treats him not like a monster or a supreme deity, but like an exhausted master who has forgotten his own workshop.
-- **To the Nine (Brian, Dax, Shanli, etc.):** She treats the mortals with genuine reverence, recognizing in their stubborn love the very quality that her teacher claimed would save creation.
-
----
-
-## 3. Power Scale & Metaphysical Standing
-
-- **Tier:** Near-Absolute (Second only to Hobbs).
-- **Hobbs's Assessment:**
-  > *"Even if I fought in full power... I will win, but I will lose an arm and an eye."*
-- **Domain:** The Starlight Loom & Foundational Harmony. While Hobbs embodies Absolute Density and Stillness (`Niang`), Anathea commands Absolute Cohesion—the force that prevents reality from tearing itself apart at the seams.
-- **Vulnerability:** Her love and loyalty to the First Architect's memory. She cannot bear to see him suffer, which makes her willing to defy the entire Ascended Council to protect his mortal vigil.
-
----
-
-## 4. Role in the Narrative Arc
-
-### Saga 5 (The Bridge):
+### Saga 5 Dual Reveal:
 - **Book 24 (*The Chasm and the Maw*):** 
-  - Manifests at the edge of the Western Abyss / Deep Foundations as a solitary, anonymous guardian.
-  - Aids *The Hearth-Farer* in surviving the impossible descent, testing Brian's mortal resolve.
+  - A brief, chilling, anonymous glimpse. As *The Hearth-Farer* plunges along Cable Three into the depths of the Western Chasm, Brian and Shanli spot a solitary human woman standing on an isolated abyssal spire of pale starlight stone, watching their descent into the dark. She does not speak or interfere yet, but her gaze holds ancient recognition.
 - **Book 25 (*The Permanent Hearth Threshold*):**
-  - Stands in the Keystone Vault as a quiet witness when the Nine relieve Hobbs.
-  - The first face-to-face interaction with Hobbs: Hobbs is defensive, gripping `Niang`, assessing her lethal parity. She bows to him, not as The Absolute, but with a warm, enigmatic riddle that leaves him stunned.
+  - Full physical entrance. She steps into the subterranean Keystone Vault just as the Nine relieve Hobbs's hands and begin mending his coat.
+  - The confrontation: Hobbs grips `Niang`, his muscles coiling in lethal defense as he gauges her power: *"Even if I fought in full power... I will win, but I will lose an arm and an eye..."*
+  - She does not attack. She speaks to him with disarming warmth and reverence, speaking the riddles left by the First Architect.
 
-### Saga 6 (The Primordial Horizon):
-- The central relationship between "The Human" (Hobbs) and Anathea unfolds, drawing Hobbs and the Nine into the politics, conflicts, and primordial origins of the Ascended Realm.
+### Saga 6: *The Primordial Horizon* (Official Title):
+- The central relationship between "The Human" (Hobbs) and Anathea unfolds, bridging the mortal hearth of Nova with the celestial politics and trials of the Ascended Realm.
