@@ -12,7 +12,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **Saga 1–3: The Foundational Saga** | Books 1–15 | Chapters 1–414 (414 Ch.) | **100% Written & Upload Ready** | Mortal camaraderie, loop mysteries, 7 Sigils vs. 7 Ancients, the Spire climax, and the Noble Lie. |
 | **Saga 4: The Solitary Sovereign** | Books 16–20 | Chapters 415–554 (140 Ch.) | **100% Written & Upload Ready (140 Ch. Total)** | Hobbs's solitary perspective; unsealed True Absolute combat; pacifying the Four Corrupted Sovereigns without cracking hostage worlds; the Grand Convergence and Keystone relief. |
-| **Saga 5: The Odyssey Beyond Reality** | Books 21–25 | Chapters 555–694 (140 Ch.) | **Book 21 Written (28 Ch.), Books 22–25 Planned** | The Nine companions refuse false peace; *The Hearth-Farer* breaches the sky; Keystone relief; Coat Mending; and the Permanent Hearth Threshold. |
+| **Saga 5: The Odyssey Beyond Reality** | Books 21–25 | Chapters 555–694 (140 Ch.) | **Books 21–22 Written (56 Ch.), Books 23–25 Planned** | The Nine companions refuse false peace; *The Hearth-Farer* breaches the sky; Keystone relief; Coat Mending; and the Permanent Hearth Threshold. |
 | **Saga 6+: The Primordial Horizon** | Books 26+ | Chapters 695+ | **Future Scope** | The Ascended Ones; Hobbs's Final Awakening restoring memories of the **First Architect**. |
 
 ---
@@ -41,6 +41,13 @@
 ---
 
 ## 4. Saga 5 Story State: The Odyssey Beyond Reality (Books 21–25, Chapters 555–694)
+
+- **Books Structure & Status:**
+  - *Book 21 (Chapters 555–582) [COMPLETED]:* The Echo of Harrow Street — The Nine companions deduce the Noble Lie through seismic, galvanic, and optical telemetry; refuse false peace; construct The Hearth-Farer from Calderis ginkgo and sky-iron; assemble at Aldergrove; and breach the vertical Dissolution Seam.
+  - *Book 22 (Chapters 583–610) [COMPLETED]:* The Spires of Unfrozen Time — The Nine cross the northern perimeter; witness the liberated city of Kael-Vaelen singing the folklore of the Soot Coat; find the chipped horn button relic; navigate the bisected amethyst avalanche; examine the petrified Sovereign of Cold Reflection; and turn south.
+  - *Book 23 (Chapters 611–638) [PLANNED]:* The Loom of Severed Threads (South).
+  - *Book 24 (Chapters 639–666) [PLANNED]:* The Chasm and the Maw (West and East).
+  - *Book 25 (Chapters 667–694) [PLANNED]:* The Permanent Hearth Threshold (Center).
 
 - **The Discovery (Years 3–5 of the Dawn):** Hobbs's unsealed combat spikes in Saga 4 cause the dormant Seven Runes on Nova to vibrate in sympathetic harmonic resonance. Shanli and Selwyn deduce the truth: *Someone is actively fighting at the source. Hobbs is alive and bleeding alone.*
 - **The Vow on Harrow Street:** Brian, Dax, and Shanli declare: *"Brothers don't leave each other behind to rot in the dark. We refuse a peace bought by our brother bleeding alone in the dark."*
