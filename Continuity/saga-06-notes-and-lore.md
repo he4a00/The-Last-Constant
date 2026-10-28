@@ -13,6 +13,7 @@ This document serves as the permanent canonical repository for notes, directives
   - Formerly a Master Builder / Artisan who understood stone, joinery, and woven tension.
   - The First Architect did not formally recruit an apprentice; he guided and taught her how to survive and master her ascension, and she acknowledged herself as his student out of deep reverence.
   - The First Architect told her: *"Before you, there is one. He is not yet here, but he is already here."*
+  - The First Architect's Riddle: *"To build an eternal house, you must hire a carpenter who is willing to bleed when the timber splinters."*
   - She does NOT know for certain that Hobbs is the First Architect; she suspects hints of her master in him (mannerisms, stubbornness, density).
   - She addresses Hobbs as **"The Sovereign Outside the Bench"**.
   - Hobbs does NOT know her and is instinctively wary of her terrifying power parity (*"Even if I fought in full power... I will win, but I will lose an arm and an eye..."*).
@@ -29,6 +30,13 @@ This document serves as the permanent canonical repository for notes, directives
   - Nova is not an ordinary celestial creation; it is the physical embodiment of a Primordial Absolute's sorrow, love, and rogue will.
   - The Council views Nova as an intolerable metaphysical anomaly that birthed mortals capable of defying cosmic law, breaking 412 loops, and constructing tools to stabilize the Keystone itself.
   - By seeking to destroy or seal Nova, the Council seeks to erase the proof that mortal love and endurance can surpass divine detachment.
+
+---
+
+### Note 3: The Ascended Council Leadership (The Triumvirate of High Observers)
+1. **The Law-Giver:** Pure, unbending static order; despises entropy and mortal imperfection.
+2. **The Unwritten Light:** Pure celestial energy hostile to physical bodies and mortal feeling.
+3. **The Arbiter of Forms:** Views Nova as an illegal, rogue metaphysical anomaly that must be purged.
 
 ---
 

@@ -23,6 +23,8 @@ Whenever the First Architect is remembered by Anathea or recorded in ancient sto
 2. **Temporal Paradox:** He speaks of past, present, and future as if they are a single room.
 3. **The Prophecy Given to Anathea:**
    > *"Before you, little spark, there is another. The first of us. He is not yet here, but he is already here. When you meet him, he will not know your name, he will smell of woodsmoke and wet wool, and he will hold up the ceiling with broken hands while thinking he is merely a student who forgot to close the door."*
+4. **The Riddle of the Builder:**
+   > *"To build an eternal house, you must hire a carpenter who is willing to bleed when the timber splinters."*
 
 ---
 

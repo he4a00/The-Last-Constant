@@ -8,13 +8,14 @@
 > 4. **Title for Hobbs:** She addresses Hobbs with deep, equal respect as: **"The Sovereign Outside the Bench"**.
 > 5. **Suspecting the First Architect in Hobbs:** She does NOT know for certain that Hobbs is the First Architect; she only **suspects hints of her teacher** in him (his stubbornness, mannerisms, impossible primordial density, and the presence of the one she feared and revered).
 > 6. **The Prophecy of Her Teacher:** The First Architect told her before vanishing: *"Before you, there is one. He is not yet here, but he is already here."* When she sees Hobbs, she is haunted by this riddle, wondering if he is that one.
-> 7. **Hobbs's Wariness:** Hobbs does not know her. Because of her terrifying proximity in power and her strange familiarity, Hobbs is instinctively wary and defensive.
-> 8. **Power Parity & Domain:** 
+> 7. **The Riddle of the Builder:** She remembers her master's central teaching: *"To build an eternal house, you must hire a carpenter who is willing to bleed when the timber splinters."*
+> 8. **Hobbs's Wariness:** Hobbs does not know her. Because of her terrifying proximity in power and her strange familiarity, Hobbs is instinctively wary and defensive.
+> 9. **Power Parity & Domain:** 
 >    - **Domain:** **Absolute Cohesion / The Primordial Loom** (while Hobbs commands Absolute Density and Stillness via `Niang`, Anathea commands the binding force that weaves matter and concepts together, able to mend or dissolve reality's fabric).
 >    - **Power Gauge:** Hobbs's internal assessment: *"Even if I fought in full power... I will win, but I will lose an arm and an eye..."*
-> 9. **Personality:** Warm, yet Absolute. Reverence and fascination toward Hobbs, mixed with lingering awe and terror of the First Architect.
-> 10. **The Emotional Bond (Saga 6):** A subtle, deep romance and mutual longing between two Primordial equals—the first mortal builder who ascended eons ago, and the Absolute who loved his mortal creations so much he wept a world (Nova) into existence.
-> 11. **Reverence for The Nine:** Anathea treats Hobbs's **Nine companions** (Brian, Dax, Shanli, Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo) with profound reverence and protective loyalty, recognizing that their mortal brotherhood is the true anchor of Hobbs's soul.
+> 10. **Personality:** Warm, yet Absolute. Reverence and fascination toward Hobbs, mixed with lingering awe and terror of the First Architect.
+> 11. **The Emotional Bond (Saga 6):** A subtle, deep romance and mutual longing between two Primordial equals—the first mortal builder who ascended eons ago, and the Absolute who loved his mortal creations so much he wept a world (Nova) into existence.
+> 12. **Reverence for The Nine:** Anathea treats Hobbs's **Nine companions** (Brian, Dax, Shanli, Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo) with profound reverence and protective loyalty, understanding they are the sacred anchors of his soul.
 
 ---
 
@@ -32,7 +33,7 @@
 
 ### Saga 5 Dual Reveal:
 - **Book 24 (*The Chasm and the Maw*):** 
-  - A brief, chilling, anonymous glimpse. As *The Hearth-Farer* plunges along Cable Three into the depths of the Western Chasm, Brian and Shanli spot a solitary human woman standing on an isolated abyssal spire of pale starlight stone, watching their descent into the dark. She does not speak or interfere yet, but her gaze holds ancient recognition and sorrow.
+  - **The Silent Imprint:** As *The Hearth-Farer* plunges along Cable Three into the depths of the Western Chasm, Brian and Shanli catch a clear, breathtaking glimpse of a solitary human woman standing on an isolated abyssal spire of pale starlight stone, watching their descent into the dark. She does not speak or interfere yet, but her gaze holds ancient recognition and sorrow.
 - **Book 25 (*The Permanent Hearth Threshold*):**
   - Full physical entrance into the subterranean Keystone Vault just as the Nine relieve Hobbs's hands and begin mending his coat.
   - The confrontation: Hobbs grips `Niang`, his muscles coiling in lethal defense as he gauges her power: *"Even if I fought in full power... I will win, but I will lose an arm and an eye..."*
@@ -44,6 +45,10 @@
 
 ## 3. The Catalyst for Saga 6: The Primordial Horizon
 
+- **The Leadership of the Ascended Council (The Triumvirate of High Observers):**
+  1. **The Law-Giver:** Embodies pure, unbending static order; despises entropy and mortal imperfection.
+  2. **The Unwritten Light:** Pure celestial energy hostile to material bodies and mortal feeling.
+  3. **The Arbiter of Forms:** Views Nova as an illegal, rogue metaphysical anomaly that must be purged.
 - **Why Nova Specifically (Created from Hobbs's First Tear):**
   - Nova was born directly from Hobbs's First Tear in the World of Scattered Stories.
   - The Council views Nova as an intolerable metaphysical anomaly that birthed mortals capable of defying cosmic law, breaking 412 loops, and constructing tools to stabilize the Keystone itself.
