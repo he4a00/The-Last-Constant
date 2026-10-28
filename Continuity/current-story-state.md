@@ -1,4 +1,4 @@
-# Current Story State: The Master Series Trajectory (Books 1–25)
+﻿# Current Story State: The Master Series Trajectory (Books 1–25)
 
 > [!IMPORTANT]
 > **Milestone Status: Books 1–18 Written & Books 19–25 Fully Planned and Outlined!**
@@ -11,8 +11,8 @@
 | Saga | Books | Chapter Span | Status | Core Focus |
 | :--- | :--- | :--- | :--- | :--- |
 | **Saga 1–3: The Foundational Saga** | Books 1–15 | Chapters 1–414 (414 Ch.) | **100% Written & Upload Ready** | Mortal camaraderie, loop mysteries, 7 Sigils vs. 7 Ancients, the Spire climax, and the Noble Lie. |
-| **Saga 4: The Solitary Sovereign** | Books 16–20 | Chapters 415–554 (140 Ch.) | **100% Written & Upload Ready (140 Ch. Total)** | Hobbs's solitary perspective; unsealed True Absolute combat; pacifying the Four Corrupted Sovereigns without cracking hostage worlds; the Grand Convergence and Keystone relief. | Books 16–20 | Chapters 415–554 (140 Ch.) | **Books 16–19 Written (112 Ch. Total), Book 20 Planned** | Hobbs's solitary perspective; unsealed True Absolute combat; pacifying the Four Corrupted Sovereigns without cracking hostage worlds. |
-| **Saga 5: The Odyssey Beyond Reality** | Books 21–25 | Chapters 555–694 (140 Ch.) | **100% Planned & Outlined** | The Nine companions refuse false peace; *The Hearth-Farer* breaches the sky; Keystone relief; Coat Mending; and the Permanent Hearth Threshold. |
+| **Saga 4: The Solitary Sovereign** | Books 16–20 | Chapters 415–554 (140 Ch.) | **100% Written & Upload Ready (140 Ch. Total)** | Hobbs's solitary perspective; unsealed True Absolute combat; pacifying the Four Corrupted Sovereigns without cracking hostage worlds; the Grand Convergence and Keystone relief. |
+| **Saga 5: The Odyssey Beyond Reality** | Books 21–25 | Chapters 555–694 (140 Ch.) | **Book 21 Written (28 Ch.), Books 22–25 Planned** | The Nine companions refuse false peace; *The Hearth-Farer* breaches the sky; Keystone relief; Coat Mending; and the Permanent Hearth Threshold. |
 | **Saga 6+: The Primordial Horizon** | Books 26+ | Chapters 695+ | **Future Scope** | The Ascended Ones; Hobbs's Final Awakening restoring memories of the **First Architect**. |
 
 ---
@@ -35,8 +35,8 @@
   - *Book 16 (Chapters 415–442) [COMPLETED]:* The Spires of Static Reflection (North) — breaking stasis and freeing pinned shards. Hobbs anchors the northern perimeter and returns to the Hearth.
   - *Book 17 (Chapters 443–470) [COMPLETED]:* The Loom of Scripted Fates (South) — unraveling the Sovereign of Puppet Strings, shattering the master spindle, lifting the false guilt of Loop 412, and witnessing the unscripted peace of his nine companions.
   - *Book 18 (Chapters 471–498) [COMPLETED]:* The Chasm of Nullity (West) — anchoring seven falling worlds with Niang as an iron mooring spike, descending into the pale void, unearthing ancient Calderis foundations and the B-20 Carpenter's Chisel, shattering the null-beasts, neutralizing the Endless Void, sealing the abyss with starlight masonry, healing the shards into golden orbits, and returning to the Hearth.
-  - *Book 19 (Chapters 499–526) [PLANNED]:* The Maw of Devouring Stars (East) — bisecting Absolute Hunger with Loop 412 grief.
-  - *Book 20 (Chapters 527–554) [PLANNED]:* The Fortress of Stillness (Center) — defeating the Grand Convergence and seating himself at the bedrock Keystone.
+  - *Book 19 (Chapters 499–526) [COMPLETED]:* The Maw of Devouring Stars (East) — bisecting Absolute Hunger with Loop 412 grief.
+  - *Book 20 (Chapters 527–554) [COMPLETED]:* The Fortress of Stillness (Center) — defeating the Grand Convergence and seating himself at the bedrock Keystone.
 
 ---
 
