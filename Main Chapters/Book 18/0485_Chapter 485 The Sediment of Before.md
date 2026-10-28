@@ -70,7 +70,7 @@ Hobbs's hand began to tremble. Just a fraction of a millimeter. The first tremor
 
 "That's impossible," Hobbs whispered.
 
-Calderis University had been built twelve centuries ago on Nova. It had lived, burned, and reset four hundred and twelve times inside the mortal loop before Hobbs had broken the spindle and absorbed the entropic debt into his own chest.
+Calderis University stood on Nova—the young, peaceful mortal world where Hobbs had lived four precious years of student brotherhood with Brian, Shanli, and Dax after the four hundred and twelve loops of ancient war had finally been brought to an end. Nova was a young realm, a sanctuary he had held in his heart so his mortal siblings could study, argue, and laugh in peace.
 
 Nova was a speck of living amber floating hundreds of thousands of leagues above in the sky of the World of Scattered Stories.
 

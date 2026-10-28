@@ -22,7 +22,7 @@ The draft margin along the bottom edge had been cut first. It was two inches wid
 
 Then came the telltale flaw.
 
-Along the right-hand corner of the panel, every sixth stroke hitched upward by a thirty-second of an inch. It was not a mistake; it was an accommodation. In loop fourteen, during the winter artillery bombardment of the Calderis rail yards, an iron shrapnel splinter had taken a bite out of Hobbs's left deltoid. The wound had healed clean enough under Brian's field dressings, but the muscle had developed a knot of scar tissue that caught slightly whenever he raised his left elbow above the level of his clavicle.
+Along the right-hand corner of the panel, every sixth stroke hitched upward by a thirty-second of an inch. It was not a mistake; it was an accommodation. During his freshman year apprenticeship on Harrow Street, a flying iron splinter from a sheared crane cable in the lower timber yard had taken a bite out of Hobbs's left deltoid. The wound had healed clean enough under Brian's careful field dressings in their drafty student quarters, but the muscle had developed a knot of scar tissue that caught slightly whenever he raised his left elbow above the level of his clavicle.
 
 When Hobbs swung a two-pound hammer with his right hand while holding a cold chisel with his left, that knot of scar tissue caused his left wrist to rotate a fraction of a millimeter on the sixth stroke of every series.
 
@@ -48,9 +48,9 @@ Hobbs opened his eyes, staring at the gray mineral grain.
 
 "How?" he asked the empty room.
 
-The mortal loops on Nova had been twelve hundred years of agony, but they had been finite. They had occurred within the closed sphere of Nova's timeline. Loop one through loop four hundred and twelve. Every time the Spire fell, the causal wave reset, washing the world back to the morning on Harrow Street where the tea was on the stove and the ledger was open.
+The mortal loops in the ancient era had been twelve hundred years of agony, lived alongside Ryo, Cassian, Ilyria, Selwyn, Amyas, and Corvo through four hundred and twelve iterations of war. And then had come Nova—the young, unburdened mortal era where he had walked four precious years as a student alongside Brian, Shanli, and Dax.
 
-Those loops had never touched the deep cosmos. They had been trapped inside the nursery jar of Nova's sky.
+Neither the loops nor Nova had ever touched this deep cosmos. They had been sheltered inside their own distant horizons.
 
 This basement was not Nova.
 
@@ -68,7 +68,7 @@ No. Hobbs shook his head immediately, dismissing the thought.
 
 If there had been an earlier cosmic loop, the architecture would not look like this. A repeating universe was a cycle of decay; every reset left entropic sediment, scars, and echoes. This basement was not an echo. It was an original foundation. It was clean, intentional, and singular.
 
-Furthermore, he remembered loop fourteen with absolute, surgical clarity. He remembered the smell of the burning rail cars. He remembered the blood on his coat. That shrapnel wound had happened to him—the mortal student from Harrow Street. It had not happened to a primordial god.
+Furthermore, he remembered that freshman year with absolute, surgical clarity. He remembered the smell of the damp river fog on Harrow Street. He remembered Brian bandaging his shoulder by the green student lamp while Dax heated water on the stove. That wound had happened to him—the mortal student from Harrow Street. It had not happened to a primordial god.
 
 He looked around the workshop.
 

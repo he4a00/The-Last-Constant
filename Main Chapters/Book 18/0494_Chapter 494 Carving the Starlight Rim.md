@@ -2,7 +2,7 @@
 
 A masonry joint that relied entirely on the glue of mortar was a joint waiting for a frost heave.
 
-Master Vaelen had taught Hobbs during the reconstruction of the lower canal locks in loop thirty-six: stone had to talk to stone. If you wanted a wall to withstand the spring ice floes coming off the high peaks, you had to cut interlocking keyways—dovetails, tenons, and tongue-and-groove pockets—so that even if every grain of mortar turned to sand, the sheer geometry of the stone would lock the courses together against the current.
+Master Vaelen had taught Hobbs during his second-year apprenticeship on the lower canal locks: stone had to talk to stone. If you wanted a wall to withstand the spring ice floes coming off the high peaks, you had to cut interlocking keyways—dovetails, tenons, and tongue-and-groove pockets—so that even if every grain of mortar turned to sand, the sheer geometry of the stone would lock the courses together against the current.
 
 Hobbs walked along the five-mile circumference of the rebate ledge he had cut, his boots crunching lightly through the chips of gray river granite.
 
@@ -38,7 +38,7 @@ To the Sovereigns who ruled the upper reaches of the cosmos, power was a thing o
 
 Hobbs did not deal in decrees. He was an apprentice of Harrow Street who had learned that the only things that endured were the things you paid for with the skin of your palms.
 
-He remembered the winter of loop eighty-nine, when the river wall below Calderis had given way under three days of freezing rain. The high council had held emergency meetings in the gilded chambers of the parliament, drafting resolutions and weeping over the tragedy of the flooding tenements. While they were passing their resolutions, Hobbs, Brian, and Dax had been down in the icy brown water up to their armpits, hauling fifty-pound sandbags and driving oak pilings into the mud until their fingernails were black with hematoma.
+He remembered the winter of their junior year at Calderis, when the river wall below Harrow Street had given way under three days of freezing rain. The high council had held emergency meetings in the gilded chambers of the parliament, drafting resolutions and weeping over the tragedy of the flooding tenements. While they were passing their resolutions, Hobbs, Brian, and Dax had been down in the icy brown water up to their armpits, hauling fifty-pound sandbags and driving oak pilings into the mud until their fingernails were black with hematoma.
 
 They had saved the lower ward not because they were divine, but because they refused to drop the shovels until the water stopped rising.
 

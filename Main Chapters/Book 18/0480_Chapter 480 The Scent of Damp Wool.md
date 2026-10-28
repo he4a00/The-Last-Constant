@@ -18,17 +18,17 @@ He did not fight the void with divine abstractions. He did not counter the pale 
 
 Hobbs anchored reality with the concrete, unvarnished specifics of mortal friction.
 
-"Burnt oatmeal," Hobbs recited aloud, his baritone voice ringing out across the colossal marble colonnades that drifted past his descent. "Third company mess hall, winter of loop one hundred and fourteen. The orderly was half-blind and used soft coal instead of dry birch. Every bowl tasted like sulfur and scorch. Dax ate three bowls anyway because he was nineteen years old and had a hole in his stomach the size of a beer barrel."
+"Burnt oatmeal," Hobbs recited aloud, his baritone voice ringing out across the colossal marble colonnades that drifted past his descent. "Calderis dormitory kitchen, our sophomore winter on Harrow Street. Dax burnt the porridge black over the iron stove because he was trying to read a folklore almanac by firelight. Every bowl tasted like scorch and smoke. Dax ate three bowls anyway because he had a hole in his stomach the size of a beer barrel and laughed until his ribs ached."
 
 A ripple of black static tore through the pale mist twenty yards to his right, the milk-white medium shuddering as if struck by a physical fist.
 
 Hobbs did not stop. He was a clerk auditing an overdue account, and he was not leaving a single copper coin uncounted.
 
-"Ink on fingertips," Hobbs continued, his boots cutting through the gelatinous pale with increasing velocity. "Shanli's left index finger, permanently stained purple from the iron-gall ink they used in the district registry. She had a habit of biting the end of her cedar pen when the casualty lists came in from the southern front. When she was angry, she pressed the nib so hard into the paper that the steel split and tore the vellum. She broke forty-two pens in loop two hundred and six alone."
+"Ink on fingertips," Hobbs continued, his boots cutting through the gelatinous pale with increasing velocity. "Shanli's left index finger, permanently stained purple from the iron-gall ink during our third-year municipal archive audit. She had a habit of biting the end of her cedar pen when the budget deficits came in from the council. When she was angry, she pressed the nib so hard into the paper that the steel split and tore the vellum. She broke forty-two pens that winter alone."
 
 The marble pillars below began to vibrate. Deep hairline cracks appeared in the colossal arches of the bleached colonnade, black fractures of reality splitting the dead white stone as Hobbs's memories hammered against the architecture of non-existence.
 
-"Bitter chicory," Hobbs said, his eyes burning with dark grey fire. "Brian sitting at the foot of the brass bed on Harrow Street, wrapping his raw knuckles with dirty linen after twelve hours of hauling sandbags to the river levee. The tin mug had a dent in the rim where Sean dropped it down the cellar stairs. The tea was lukewarm, bitter as hemlock, and had three pine needles floating on the surface. Brian drank it down to the dregs, wiped his mustache with the back of his hand, and said, 'Tomorrow we patch the breach, Hobbs. Tomorrow we finish the wall.'"
+"Bitter chicory," Hobbs said, his eyes burning with dark grey fire. "Brian sitting at the foot of the brass bed on Harrow Street, wrapping his raw knuckles with clean linen after twelve hours of hauling sandbags to the river levee during our senior spring. The tin mug had a dent in the rim where Sean dropped it down the cellar stairs. The tea was lukewarm, bitter as hemlock, and had three pine needles floating on the surface. Brian drank it down to the dregs, wiped his mustache with the back of his hand, and said, 'Tomorrow we patch the breach, Hobbs. Tomorrow we finish the wall.'"
 
 With every name, with every specific, pungent memory, Hobbs's physical mass doubled.
 

@@ -14,27 +14,21 @@ Along the underside of the ash grip, five shallow, half-round notches had been c
 
 Hobbs closed his right hand around the grip.
 
-His fingers fell into the wood without hesitation. His index finger settled into the first notch; his middle finger locked into the second, which was slightly wider to accommodate the thick knuckle he had broken in a scuffle behind the harbor docks in loop twenty-one; his ring finger took the third; his pinky rested in the fourth; and the fleshy ball at the base of his thumb pressed against the angled relief on the side of the socket.
+His fingers fell into the wood without hesitation. His index finger settled into the first notch; his middle finger locked into the second, which was slightly wider to accommodate the thick knuckle he had broken in a scuffle behind the harbor docks during freshman year; his ring finger took the third; his pinky rested in the fourth; and the fleshy ball at the base of his thumb pressed against the angled relief on the side of the socket.
 
 The grip had not been carved for a generic human hand.
 
-It had been carved for his hand. Specifically, for his right hand after loop forty-eight, when a falling roof slate on Harrow Street had sliced through the tendon of his thumb, forcing him to hollow out the side of every wooden handle he owned so his grip would not cramp during long shifts on the scaffold.
+It had been carved for his hand. Specifically, for his right hand after his sophomore autumn, when a falling roof slate on Harrow Street had sliced through the tendon of his thumb, forcing him to hollow out the side of every wooden handle he owned so his grip would not cramp during long shifts on the scaffold.
 
 Hobbs held the chisel suspended in the quiet air of the alcove.
 
-"My framing chisel," Hobbs said, his voice flat with disbelief. "I bought this steel from an old blacksmith in the lower yard of Calderis during the first autumn of the war. Dax traded two packages of pipe tobacco and an iron saucepan for the ash blank, and I turned the handle on the foot-lathe behind the woodshop."
+"My framing chisel," Hobbs said, his voice flat with disbelief. "I bought this steel from an old blacksmith in the lower yard of Calderis during our freshman year. Dax traded two packages of pipe tobacco and an iron saucepan for the ash blank, and I turned the handle on the foot-lathe behind the woodshop."
 
-He had used this chisel to frame the rafters of the field hospital outside Calderis. He had used it to notch the timbers of the trench revetments during the long winter of loop one hundred and two. He had used it to carve the replacement spokes for the wagon that carried Brian's medical supplies through the mud.
+He had used this chisel to frame the rafters of their garden shed on Harrow Street. He had used it to notch the heavy oak bookshelves in the university annex with Shanli. He had used it to carve the replacement spokes for the dray cart that carried Brian's municipal distribution boxes across the district.
 
-And in loop four hundred and twelve—the final, catastrophic cycle before the unmaking—he had lost it.
+And when he had dissolved into light at the end of the Spire to take his solitary vigil across the World of Scattered Stories, he had left his mortal tools resting in the pine chest beneath the stairs on Harrow Street.
 
-He remembered the morning of the collapse. The artillery had breached the university wall. The world was tearing at the seams, the golden light of the Spire turning black as the entropic wave washed over the quadrangle. Hobbs had shoved Dax and Shanli into the reinforced shelter beneath the archives, wedged the heavy cedar door shut with an oak timber, and dropped his tool bag in the muddy courtyard as he turned to face the descending sky.
-
-The tool bag had been swallowed by the mud. The chisel had vanished with the rest of the world when the loop reset.
-
-Except the loop had not reset.
-
-Hobbs had broken the spindle. He had absorbed the twelve centuries of entropic debt into his own sovereign body, dissolved the Spire, and cast himself past the cosmic margin into the World of Scattered Stories.
+He had absorbed the twelve centuries of entropic debt into his own sovereign body, broken the cycle, and cast himself past the cosmic margin into the World of Scattered Stories.
 
 So how was the chisel sitting on a slate shelf beneath the oldest void in the universe?
 
@@ -76,7 +70,7 @@ The geometric heart of the World of Scattered Stories, where the Four Quadrants 
 
 Hobbs's jaw set like an iron vise. The hair on his forearms rose beneath his canvas sleeves.
 
-The chisel had not been lost in the mud of loop four hundred and twelve and washed backward through time.
+The chisel had not been left in the tool chest on Harrow Street and washed backward through time.
 
 The chisel had not come from the past at all.
 

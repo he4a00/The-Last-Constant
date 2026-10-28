@@ -34,7 +34,7 @@ Twenty-five tally marks in all.
 
 Hobbs stared at the scratches.
 
-He remembered the morning he had carved them. It was during the great blizzard of loop seventy-two. The coal delivery had arrived three weeks late, the river barges frozen in the ice below the locks. The student union had sent Hobbs and Dax down to the annex cellar to ration the fuel for the infirmary and the library stoves. Dax had been wrapped in two patchy blankets, his teeth chattering so loud he could barely hold the shovel, while Hobbs counted the hundredweight sacks as the draymen dragged them down the chute.
+He remembered the morning he had carved them. It was during the great blizzard of their sophomore winter at Calderis. The coal delivery had arrived three weeks late, the river barges frozen in the ice below the locks. The student union had sent Hobbs and Dax down to the annex cellar to ration the fuel for the infirmary and the library stoves. Dax had been wrapped in two patchy blankets, his teeth chattering so loud he could barely hold the shovel, while Hobbs counted the hundredweight sacks as the draymen dragged them down the chute.
 
 Twenty-five sacks. Exactly enough to keep the pipes from freezing until the thaw.
 
@@ -42,7 +42,7 @@ Hobbs reached out and touched the scratches.
 
 The mortar was dry, crumbly with age, but the grooves were unmistakably his own. The fifth diagonal slash was longer than the others, trailing off downward because Dax had sneezed and bumped his elbow while he was pressing the nail into the joint.
 
-"Loop seventy-two," Hobbs muttered aloud. "Twelve hundred years ago. On Nova."
+"Our sophomore winter," Hobbs muttered aloud. "Four years of college on Nova."
 
 He stepped out of the coal vault and walked further down the corridor.
 
