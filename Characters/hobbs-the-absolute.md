@@ -1,4 +1,4 @@
-# Character Profile: Hobbs (The Absolute)
+﻿# Character Profile: Hobbs (The Absolute)
 
 ## 1. Identity & Cosmic Status
 - **Common Name on Nova:** Hobbs (registered at Calderis University as an orphan with no family).
@@ -39,7 +39,7 @@
 1. **True Primordial Origin: The World of Scattered Stories (Locked Author Ruling):**
    - **Innate Birth in the Mirror Plain:** Hobbs was born directly inside the **World of Scattered Stories** (*The Hall of Unwritten Mirrors*) as an innate, fully awakened Absolute. No parents, no explanation, no lineage. He emerged possessing boundless omnipotence from his very first instant.
    - **The Prison of Eternity & The Master Catalog:** Leaving the realm of mirrors was strictly forbidden by an ancient primordial law. For an eternity, Hobbs existed in absolute solitude surrounded only by floating glass shards reflecting living universes. To combat total numbness, he cataloged every universe and timeline from A to Z, knowing everything that has happened, is happening, and could ever happen.
-   - **The First Tear:** One day in that endless eternity, Hobbs looked into an unindexed glass shard of "what will be" in a small mortal universe: three university students laughing together, and six warriors weeping over a tomb. For the first time in an eternity, an unbearable ache bloomed in his chest, and the Absolute wept. He resolved to enter their reality, to share their grief, and to relieve their suffering.
+   - **The First Tear (Creation of Nova — Ironclad Locked Canon):** One day in that endless eternity, Hobbs looked out across the void of unindexed mirrors. For the first time in an eternity, an unbearable ache of longing and love bloomed in his chest, and the Absolute wept. That very first tear crystallized and condensed as it fell into the void, giving birth to the world of **Nova**. Nova was born directly from Hobbs's first tear—imbued with his primordial longing for peace, warmth, and unscripted mortal life. He resolved to enter this reality, to share their grief, to live as one of them, and to relieve their suffering.
    - **The Breakout by Force:** Defying the forbidden law, Hobbs summoned his primordial power, shattered the boundary chains, and fought his way out by violent force—overpowering the rival Absolutes and Wardens who attempted to restrain him—and plunged his soul into the glass shard of Nova.
 
 2. **The Reincarnation Loops & The Hesitation on the Broken Hill (*Book Three — The Last Loop*):**

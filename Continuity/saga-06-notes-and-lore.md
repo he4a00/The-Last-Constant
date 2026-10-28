@@ -1,4 +1,4 @@
-# Saga 6 & Beyond: Locked Canonical Notes & Outlines
+﻿# Saga 6 & Beyond: Locked Canonical Notes & Outlines
 
 This document serves as the permanent canonical repository for notes, directives, and lore provided by the Author for Saga 6 and beyond (*The Primordial Horizon*, Chapters 695+).
 
@@ -23,3 +23,10 @@ This document serves as the permanent canonical repository for notes, directives
 
 ## 2. Upcoming Saga Lore Pipeline (To Be Expanded as Notes Arrive)
 - Future lore notes, character relationships, and cosmic architecture from the Author will be locked here systematically before detailed planning of Saga 6.
+
+### Note 2: Why Nova Specifically (Ironclad Locked Canon)
+- **Origin of Nova:** Nova was literally created from **Hobbs's First Tear**. In the World of Scattered Stories, when Hobbs wept for the first time in an eternity from an ache of love and longing, that very tear crystallized and condensed into the world of Nova.
+- **Why the Ascended Council Targets Nova:**
+  - Nova is not an ordinary celestial creation; it is the physical embodiment of a Primordial Absolute's sorrow, love, and rogue will.
+  - The Council views Nova as an intolerable metaphysical anomaly that birthed mortals capable of defying cosmic law, breaking 412 loops, and constructing tools to stabilize the Keystone itself.
+  - By seeking to destroy or seal Nova, the Council seeks to erase the proof that mortal love and endurance can surpass divine detachment.
