@@ -2,12 +2,15 @@
 
 > [!IMPORTANT]
 > **Locked Author Directives:**
-> 1. **Identity:** Anathea was the very first mortal to ascend to the higher plane eons ago (time untracked by numbers; ancient beyond mortal calculation).
-> 2. **Connection to Hobbs:** She knows Hobbs is "the first of them" because the First Architect himself told her: *"Before you, there is one. He is not yet here, but he is already here."*
-> 3. **Hobbs's Wariness:** Hobbs does not know her, but she knows him intimately through the teachings of her master. Because of this, Hobbs is instinctively wary of her.
-> 4. **Power Parity:** Her power is almost equal to Hobbs. Hobbs's internal gauge: *"Even if I fought in full power... I will win, but I will lose an arm and an eye..."*
-> 5. **Personality:** Warm, yet Absolute. She carries profound reverence for Hobbs, mingled with the lingering awe and terror she once held for her teacher, the First Architect.
-> 6. **Reader Narrative Pacing:** Anonymous yet known. The reader should not receive a full lore dump immediately; she should feel enigmatic, legendary, and layered, revealing her depths across Saga 5 and Saga 6.
+> 1. **Identity & Appearance:** Anathea was the very first mortal to ascend to the higher plane eons ago (time untracked by numbers). She looks like a real, living human woman—carrying the undeniable warmth, posture, and grounded reality of someone who once walked the mortal earth.
+> 2. **Suspecting the First Architect:** She does NOT know for certain that Hobbs is the First Architect; she only **suspects hints of her teacher** in him (his stubbornness, mannerisms, impossible primordial density, and the lingering presence of the one she feared and revered).
+> 3. **The Prophecy of Her Teacher:** The First Architect told her before vanishing: *"Before you, there is one. He is not yet here, but he is already here."* When she sees Hobbs, she is haunted by this riddle, wondering if he is that one.
+> 4. **Hobbs's Wariness:** Hobbs does not know her. Because of her terrifying proximity in power and her strange familiarity, Hobbs is instinctively wary and defensive.
+> 5. **Power Parity & Domain:** 
+>    - **Domain:** **Absolute Cohesion / The Primordial Loom** (while Hobbs commands Absolute Density and Stillness via `Niang`, Anathea commands the binding force that weaves matter and concepts together, able to mend or dissolve reality's fabric).
+>    - **Power Gauge:** Hobbs's internal assessment: *"Even if I fought in full power... I will win, but I will lose an arm and an eye..."*
+> 6. **Personality:** Warm, yet Absolute. Reverence and fascination toward Hobbs, mixed with lingering awe and terror of the First Architect.
+> 7. **Reader Narrative Pacing:** Anonymous yet known. The reader should not receive a full lore dump immediately; she should feel enigmatic, layered, and legendary across Saga 5 and Saga 6.
 
 ---
 
@@ -27,9 +30,18 @@
 - **Book 24 (*The Chasm and the Maw*):** 
   - A brief, chilling, anonymous glimpse. As *The Hearth-Farer* plunges along Cable Three into the depths of the Western Chasm, Brian and Shanli spot a solitary human woman standing on an isolated abyssal spire of pale starlight stone, watching their descent into the dark. She does not speak or interfere yet, but her gaze holds ancient recognition.
 - **Book 25 (*The Permanent Hearth Threshold*):**
-  - Full physical entrance. She steps into the subterranean Keystone Vault just as the Nine relieve Hobbs's hands and begin mending his coat.
+  - Full physical entrance into the subterranean Keystone Vault just as the Nine relieve Hobbs's hands and begin mending his coat.
   - The confrontation: Hobbs grips `Niang`, his muscles coiling in lethal defense as he gauges her power: *"Even if I fought in full power... I will win, but I will lose an arm and an eye..."*
-  - She does not attack. She speaks to him with disarming warmth and reverence, speaking the riddles left by the First Architect.
+  - **The Messenger of the Horizon:** She does not attack. She brings a vital, urgent warning: The stabilization of the Keystone and the creation of the Permanent Hearth Threshold have sent a shockwave into the High Court of the Ascended. The Council is moving to reclaim the Keystone, setting up Saga 6.
 
-### Saga 6: *The Primordial Horizon* (Official Title):
-- The central relationship between "The Human" (Hobbs) and Anathea unfolds, bridging the mortal hearth of Nova with the celestial politics and trials of the Ascended Realm.
+---
+
+## 3. The Catalyst for Saga 6: The Primordial Horizon
+
+- **The Ascended Council's Stance:**
+  - The High Council abandoned the lower realms eons ago, believing mortal existence was doomed to entropy.
+  - Discovering that mortals have stabilized the foundational Keystone with sky-iron and mortal runes is considered an impossible heresy and a threat to higher cosmic order.
+  - The Council prepares to descend to dismantle the mortal threshold and confiscate the Keystone.
+- **Anathea's Warning to Hobbs:**
+  - Anathea steps forward not as an enemy, but as the only one from the higher realm who remembers the value of mortal endurance.
+  - She warns Hobbs that to defend Nova's dawn and the hearth he fought forty years to protect, he must eventually rise to face the High Court on the Primordial Horizon.
