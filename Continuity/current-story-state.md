@@ -1,7 +1,7 @@
 # Current Story State: The Master Series Trajectory (Books 1–25)
 
 > [!IMPORTANT]
-> **Milestone Status: Books 1–17 Written & Books 18–25 Fully Planned and Outlined!**
+> **Milestone Status: Books 1–18 Written & Books 19–25 Fully Planned and Outlined!**
 > This document records the comprehensive canon, story state, and architectural roadmap for *The Last Constant* across Sagas 1 through 5 (Chapters 1–694).
 
 ---
@@ -11,7 +11,7 @@
 | Saga | Books | Chapter Span | Status | Core Focus |
 | :--- | :--- | :--- | :--- | :--- |
 | **Saga 1–3: The Foundational Saga** | Books 1–15 | Chapters 1–414 (414 Ch.) | **100% Written & Upload Ready** | Mortal camaraderie, loop mysteries, 7 Sigils vs. 7 Ancients, the Spire climax, and the Noble Lie. |
-| **Saga 4: The Solitary Sovereign** | Books 16–20 | Chapters 415–554 (140 Ch.) | **Books 16 & 17 Written (56 Ch.), Books 18–20 Planned** | Hobbs's solitary perspective; unsealed True Absolute combat; pacifying the Four Corrupted Sovereigns without cracking hostage worlds. |
+| **Saga 4: The Solitary Sovereign** | Books 16–20 | Chapters 415–554 (140 Ch.) | **Books 16–18 Written (84 Ch. Total), Books 19–20 Planned** | Hobbs's solitary perspective; unsealed True Absolute combat; pacifying the Four Corrupted Sovereigns without cracking hostage worlds. |
 | **Saga 5: The Odyssey Beyond Reality** | Books 21–25 | Chapters 555–694 (140 Ch.) | **100% Planned & Outlined** | The Nine companions refuse false peace; *The Hearth-Farer* breaches the sky; Keystone relief; Coat Mending; and the Permanent Hearth Threshold. |
 | **Saga 6+: The Primordial Horizon** | Books 26+ | Chapters 695+ | **Future Scope** | The Ascended Ones; Hobbs's Final Awakening restoring memories of the **First Architect**. |
 
@@ -34,7 +34,7 @@
 - **The Four Quadrants Pacified:**
   - *Book 16 (Chapters 415–442) [COMPLETED]:* The Spires of Static Reflection (North) — breaking stasis and freeing pinned shards. Hobbs anchors the northern perimeter and returns to the Hearth.
   - *Book 17 (Chapters 443–470) [COMPLETED]:* The Loom of Scripted Fates (South) — unraveling the Sovereign of Puppet Strings, shattering the master spindle, lifting the false guilt of Loop 412, and witnessing the unscripted peace of his nine companions.
-  - *Book 18 (Chapters 471–498) [PLANNED]:* The Chasm of Nullity (West) — capping the creeping void abyss with solid starlight masonry.
+  - *Book 18 (Chapters 471–498) [COMPLETED]:* The Chasm of Nullity (West) — anchoring seven falling worlds with Niang as an iron mooring spike, descending into the pale void, unearthing ancient Calderis foundations and the B-20 Carpenter's Chisel, shattering the null-beasts, neutralizing the Endless Void, sealing the abyss with starlight masonry, healing the shards into golden orbits, and returning to the Hearth.
   - *Book 19 (Chapters 499–526) [PLANNED]:* The Maw of Devouring Stars (East) — bisecting Absolute Hunger with Loop 412 grief.
   - *Book 20 (Chapters 527–554) [PLANNED]:* The Fortress of Stillness (Center) — defeating the Grand Convergence and seating himself at the bedrock Keystone.
 
@@ -68,5 +68,24 @@
 4. **Macro-Canon Lock: The Final Awakening of the First Architect (Future Saga):**
    - In a later saga, Hobbs will undergo his Final Awakening, restoring his primordial memories as the **First Architect** who designed the World of Scattered Stories and guided the Ascended Ones eons ago.
    - In Saga 5, this awakening does **not** occur; Hobbs remains the student brother who ascended through love, whose isolation is healed by mortal brotherhood.
-5. **Formatting Constraint:**
-   - Strictly plain text formatting: ZERO asterisks (`*` or `**`) in prose, dialogue, or chapter titles across all `.txt` and `.md` files.
+5. **Formatting & Rendering Constraints:**
+   - **Markdown Only in Main Chapters:** From Book 18 onward, chapters in `Main Chapters/Book XX/` must strictly be rendered as `.md` files (e.g., `0471_Chapter 471 Title.md`), completely replacing `.txt`.
+   - Strictly plain text formatting: ZERO asterisks (`*` or `**`) in prose, dialogue, or chapter titles across all `.md` files.
+   - Word count: strictly $\ge 1,150$ words per chapter (target window: 1,200–1,450 words).
+
+6. **Ironclad Continuity & Numerical Precision Rule:**
+   - Absolute consistency across all past and future lore: no conflicting or misleading facts.
+   - Exact numbers must be rigorously maintained:
+     - **412 Loops:** Exactly 412 mortal loops endured on Nova prior to the unmaking.
+     - **Temporal Dilation:** 3,000–5,000 subjective years for Hobbs in the World of Scattered Stories equals exactly 3 to 5 years of mortal dawn on Nova.
+     - **The Nine Companions:** Brian, Dax, Shanli (Calderis student siblings, ages ~24–25 in prime); Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo (Six legendary warriors/sigils living peaceful civilian lives).
+     - **Sovereigns:** 4 corrupted watchers (North: Static Mirror, South: Puppet Strings, West: Endless Void, East: Absolute Hunger; Center: Grand Convergence / Keystone).
+
+---
+
+## 6. Saga 6 & Beyond: Canonical Seeds & Author Notes
+
+> [!IMPORTANT]
+> **Locked Author Mandate for Saga 6:**
+> - **The Human & The Ascended One:** The Human (Hobbs / Mortal Core) is deeply involved with one of the **Ascended Ones**.
+> - **Macro Mystery:** To be preserved and expanded when Saga 6 is reached, tying into Hobbs's First Architect memories and primordial relationships before Nova's creation.
