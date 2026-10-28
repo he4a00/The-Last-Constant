@@ -11,7 +11,7 @@
 | Saga | Books | Chapter Span | Status | Core Focus |
 | :--- | :--- | :--- | :--- | :--- |
 | **Saga 1–3: The Foundational Saga** | Books 1–15 | Chapters 1–414 (414 Ch.) | **100% Written & Upload Ready** | Mortal camaraderie, loop mysteries, 7 Sigils vs. 7 Ancients, the Spire climax, and the Noble Lie. |
-| **Saga 4: The Solitary Sovereign** | Books 16–20 | Chapters 415–554 (140 Ch.) | **Books 16–18 Written (84 Ch. Total), Books 19–20 Planned** | Hobbs's solitary perspective; unsealed True Absolute combat; pacifying the Four Corrupted Sovereigns without cracking hostage worlds. |
+| **Saga 4: The Solitary Sovereign** | Books 16–20 | Chapters 415–554 (140 Ch.) | **Books 16–19 Written (112 Ch. Total), Book 20 Planned** | Hobbs's solitary perspective; unsealed True Absolute combat; pacifying the Four Corrupted Sovereigns without cracking hostage worlds. |
 | **Saga 5: The Odyssey Beyond Reality** | Books 21–25 | Chapters 555–694 (140 Ch.) | **100% Planned & Outlined** | The Nine companions refuse false peace; *The Hearth-Farer* breaches the sky; Keystone relief; Coat Mending; and the Permanent Hearth Threshold. |
 | **Saga 6+: The Primordial Horizon** | Books 26+ | Chapters 695+ | **Future Scope** | The Ascended Ones; Hobbs's Final Awakening restoring memories of the **First Architect**. |
 
@@ -69,7 +69,8 @@
    - In a later saga, Hobbs will undergo his Final Awakening, restoring his primordial memories as the **First Architect** who designed the World of Scattered Stories and guided the Ascended Ones eons ago.
    - In Saga 5, this awakening does **not** occur; Hobbs remains the student brother who ascended through love, whose isolation is healed by mortal brotherhood.
 5. **Formatting & Rendering Constraints:**
-   - **Markdown Only in Main Chapters:** From Book 18 onward, chapters in `Main Chapters/Book XX/` must strictly be rendered as `.md` files (e.g., `0471_Chapter 471 Title.md`), completely replacing `.txt`.
+   - **Markdown Only in Main Chapters:** From Book 18 onward, chapters in `Main Chapters/Book XX/` must strictly be rendered as `.md` files, completely replacing `.txt`.
+   - **Clean Chapter Naming Standard:** File names must strictly follow the clean format without duplicate numbers or prefix underscores: `[ChapterNumber] [Chapter Title].md` (e.g., `499 The Boiling Mirror.md`).
    - Strictly plain text formatting: ZERO asterisks (`*` or `**`) in prose, dialogue, or chapter titles across all `.md` files.
    - Word count: strictly $\ge 1,150$ words per chapter (target window: 1,200–1,450 words).
 
