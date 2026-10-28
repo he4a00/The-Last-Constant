@@ -3,14 +3,16 @@
 > [!IMPORTANT]
 > **Locked Author Directives:**
 > 1. **Identity & Appearance:** Anathea was the very first mortal to ascend to the higher plane eons ago (time untracked by numbers). She looks like a real, living human woman—carrying the undeniable warmth, posture, and grounded reality of someone who once walked the mortal earth.
-> 2. **Suspecting the First Architect:** She does NOT know for certain that Hobbs is the First Architect; she only **suspects hints of her teacher** in him (his stubbornness, mannerisms, impossible primordial density, and the lingering presence of the one she feared and revered).
-> 3. **The Prophecy of Her Teacher:** The First Architect told her before vanishing: *"Before you, there is one. He is not yet here, but he is already here."* When she sees Hobbs, she is haunted by this riddle, wondering if he is that one.
-> 4. **Hobbs's Wariness:** Hobbs does not know her. Because of her terrifying proximity in power and her strange familiarity, Hobbs is instinctively wary and defensive.
-> 5. **Power Parity & Domain:** 
+> 2. **Relationship with the First Architect:** The First Architect did not formally seek an apprentice; when she ascended, overwhelmed by the crushing scale of higher existence, he taught her how to survive and master her Ascension. Anathea herself acknowledged him as her Master and Teacher out of profound gratitude and awe.
+> 3. **Hobbs is a Primordial Absolute:** Hobbs is NOT merely a human; he is an **Absolute, a Primordial entity on par with Anathea and the members of the Ascended Council**. He simply exists completely outside the Council's hierarchy and authority, choosing to anchor himself with mortal love and a student's coat.
+> 4. **Suspecting the First Architect in Hobbs:** She does NOT know for certain that Hobbs is the First Architect; she only **suspects hints of her teacher** in him (his stubbornness, mannerisms, impossible primordial density, and the presence of the one she feared and revered).
+> 5. **The Prophecy of Her Teacher:** The First Architect told her before vanishing: *"Before you, there is one. He is not yet here, but he is already here."* When she sees Hobbs, she is haunted by this riddle, wondering if he is that one.
+> 6. **Hobbs's Wariness:** Hobbs does not know her. Because of her terrifying proximity in power and her strange familiarity, Hobbs is instinctively wary and defensive.
+> 7. **Power Parity & Domain:** 
 >    - **Domain:** **Absolute Cohesion / The Primordial Loom** (while Hobbs commands Absolute Density and Stillness via `Niang`, Anathea commands the binding force that weaves matter and concepts together, able to mend or dissolve reality's fabric).
 >    - **Power Gauge:** Hobbs's internal assessment: *"Even if I fought in full power... I will win, but I will lose an arm and an eye..."*
-> 6. **Personality:** Warm, yet Absolute. Reverence and fascination toward Hobbs, mixed with lingering awe and terror of the First Architect.
-> 7. **Reader Narrative Pacing:** Anonymous yet known. The reader should not receive a full lore dump immediately; she should feel enigmatic, layered, and legendary across Saga 5 and Saga 6.
+> 8. **Personality:** Warm, yet Absolute. Reverence and fascination toward Hobbs, mixed with lingering awe and terror of the First Architect.
+> 9. **Reader Narrative Pacing:** Anonymous yet known. The reader should not receive a full lore dump immediately; she should feel enigmatic, layered, and legendary across Saga 5 and Saga 6.
 
 ---
 

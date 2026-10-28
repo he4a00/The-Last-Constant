@@ -6,16 +6,16 @@ This document serves as the permanent canonical repository for notes, directives
 
 ## 1. Locked Author Notes
 
-### Note 1: The Human and The Ascended One (Locked: 2026-10-28)
-- **Directive:** The Human (Hobbs) is involved with one of the **Ascended Ones**: **Anathea**.
+### Note 1: The Primordial Entity and The Ascended One (Locked: 2026-10-28)
+- **Directive:** Hobbs is an **Absolute, a Primordial entity on par with Anathea and the Ascended Council**; he simply exists outside the Council hierarchy, choosing mortal connection over detached divine authority.
 - **Anathea's Nature & Origin:**
   - The very first mortal to ascend to the higher plane eons ago (time untracked by numbers).
-  - Her teacher was the **First Architect** (whom she feared, respected, and served as his only student).
+  - The First Architect did not formally recruit an apprentice; he guided and taught her how to deal with her ascension, and she acknowledged herself as his student out of deep reverence.
   - The First Architect told her: *"Before you, there is one. He is not yet here, but he is already here."*
-  - She knows Hobbs is "the first of them" (the First Architect living in mortal flesh), though Hobbs does NOT know her.
-  - Hobbs is instinctively wary of her.
+  - She does NOT know for certain that Hobbs is the First Architect; she suspects hints of her master in him (mannerisms, stubbornness, density).
+  - Hobbs does NOT know her and is instinctively wary of her terrifying power parity.
   - **Power Parity:** Almost equal to Hobbs. Hobbs's internal monologue: *"Even if I fought in full power... I will win, but I will lose an arm and an eye..."*
-  - **Personality:** Warm, yet Absolute. Reverence for Hobbs, mixed with lingering awe and terror of the First Architect.
+  - **Personality:** Warm, yet Absolute. Reverence for Hobbs as a fellow Primordial Absolute, mixed with lingering awe and terror of the First Architect.
   - **Dialogue of the First Architect:** Whenever quoted or remembered, his words must feel like puzzles, paradoxes, and lies wrapped in absolute truths.
   - **Reader Presentation:** Anonymous yet known; layered mystery, gradually revealed across Saga 5 and Saga 6.
 

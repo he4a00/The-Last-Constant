@@ -28,7 +28,7 @@ Whenever the First Architect is remembered by Anathea or recorded in ancient sto
 
 ## 3. Relationship to Anathea
 
-- **The Master & The First Student:** Anathea was the first mortal to ascend to the higher plane eons ago. The First Architect took her as his only student.
+- **The Teacher & The Acknowledged Student:** Anathea was the first mortal to ascend to the higher plane eons ago. The First Architect did not formally recruit or seek an apprentice; when she ascended, overwhelmed by the crushing vastness of higher existence, he simply taught her how to survive, anchor, and master her Ascension. Because of this guidance, Anathea herself chose to revere and acknowledge him as her Master and Teacher.
 - **Suspecting the Teacher:** When Anathea encounters Hobbs in Saga 5, she does not know with absolute certainty that Hobbs is the First Architect; she only detects haunting hints, mannerisms, and terrifying echoes of her former master.
 - **Fear, Reverence, and Awe:** Anathea loved, revered, and deeply feared the First Architect. His intellect was infinite, his patience boundless, but his designs were terrifyingly absolute.
 - **The Departure:** The First Architect vanished from the Primordial Horizon eons ago, leaving the Ascended Ones to govern, warning them that reality would crack if it was not anchored by mortal heart.
