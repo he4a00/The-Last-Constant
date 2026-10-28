@@ -139,8 +139,9 @@ flowchart TD
 
 - **Chapter 516: The Indigestible Poison**
   - **POV & Setting:** Hobbs; Facing the internal consciousness of Hunger.
-  - **Narrative:** Hunger tries to sink its spiritual fangs into Hobbs's soul, expecting sweet radiant divinity. Instead, Hobbs unlocks the vault of his memories: the **raw, uncompressed weight of 412 loops of grief**.
-  - **The Agony of Loops:** Four hundred and twelve lifetimes of watching Brian, Shanli, Dax, Ryo, Cassian, and millions of comrades butchered in the trenches. The mud, the frostbite, the severed hands, the weeping in the dark.
+  - **Narrative:** Hunger tries to sink its spiritual fangs into Hobbs's soul, expecting sweet radiant divinity. Instead, Hobbs unlocks the vault of his memories: the **raw, uncompressed weight of 412 loops of ancient war**.
+  - **The Agony of Loops:** Four hundred and twelve lifetimes of watching Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo, and their ancient comrades butchered in the mud of the Spire wars, culminating in the horrific slaughter of Ryo's family in loop 412. The freezing rain, the trenches, the severed hands, the weeping in the dark.
+  - **The Contrast:** This ancient, unhealed agony is strictly distinguished from the peaceful mortal brotherhood Hobbs later found with Brian, Shanli, and Dax during his four years at Calderis University on Nova—a peace Hobbs is fiercely defending.
 
 - **Chapter 517: The Convulsion of the Singularity**
   - **POV & Setting:** Hobbs; Standing inside the choking beast.
