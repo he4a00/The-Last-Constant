@@ -98,7 +98,7 @@
   - At the center of the bridge stands **The Lord of Darkness**, manifested not as a monster, but as a regal, ancient figure crowned with stars.
 - **Chapter 344 — The Indictment of Selfishness:**
   - Darkness speaks with quiet, devastating gentleness:
-    - *"Why are you running, children? Why do you drag your father back into the burning house? For millions of loops, Hobbs carried your bleeding corpses. Now he wishes to turn out the lights and sleep. Why are you so selfish as to demand he bleed for you forever?"*
+    - *"Why are you running, mortals? Why do you drag your friend back into the burning house? For four hundred and twelve loops, Hobbs carried your bleeding corpses. Now he wishes to turn out the lights and let the cosmos sleep. Why are you so selfish as to demand he bleed for you forever?"*
 - **Chapter 345 — The Silence of the Sigils:**
   - The question hits the Six Sigils with crushing emotional weight: Ryo, Ilyria, and Amyas lower their eyes, grappling with the guilt of Hobbs's endless burden.
 - **Chapter 346 — Cassian's Revelation:**

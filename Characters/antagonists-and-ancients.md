@@ -27,7 +27,7 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 | Ancient Name | Working / Historical Alias | Opposite Rune & Bearer | Cosmic Domain & Core Manifestation |
 | :--- | :--- | :--- | :--- |
 | **1. The Lord of Darkness** | *Entropy / The End* | **White Rune** (**Brian** / formerly **Okehuang**) | Embodies absolute cessation, decay of light, and entropy. Watched Nova for 41 years since Seeding Night (leaving the **"pulled stitch"** in Nova's sky seen by Hobbs in Ch. 9) and sent his fragment **Ithar** to Nova. |
-| **2. The Undethroned** | *Dragon King* / *Demon King* | **Destruction Rune** (**Ryo** / `Niang`) | Embodies tyrannical dominion and indestructible malice. In the final reincarnation loop, his demons slaughtered Ryo's mother and sister, triggering Hobbs's awakening. Mobilizing in **The Obsidian Pit** (Book 5). |
+| **2. The Undethroned** | *Dragon King* / *Demon King* | **Destruction Rune** (**Ryo** / `Niang`) | Embodies tyrannical dominion and indestructible malice. Born as the cosmic recoil opposite Ryo's Destruction Rune after the Final Loop, condensing from the demonic malice that slaughtered Ryo's mother and sister. Mobilizing in **The Obsidian Pit** (Book 5). |
 | **3. The Unbounded** | *Nothingness* | **Void Rune** (**Cassian Thorne** of Umbergate) | Embodies the erasure of all boundaries, thresholds, and distinctions—consuming space rather than partitioning it. An eyeless spatial vortex. |
 | **4. The Human** | *The Unscripted / Defiance of Fate* | **Fate Rune** (**Ilyria Sorne** of Kethys; echo: **Shanli**) | Embodies chaotic, unreckonable mortal anomaly that tears through causal threads and prophecy. A ragged wanderer in a coat patched from broken timelines. |
 | **5. The Undivided** | *Insect Lord* | **Mind Rune** (**Selwyn Vask** of Ilmere) | Embodies a devouring hive-instinct that strips away individual thought, memory, and selfhood. An iridescent chittering hive-sovereign with crystalline compound eyes. |
@@ -77,8 +77,8 @@ Because the Seven Ancients were involuntarily generated the moment Hobbs separat
 ### B. The Undethroned (The Demon King / Second Ancient — Opposite of Destruction)
 - **Domain:** Tyrannical subjugation, indestructible malice, iron dominion.
 - **Deep Primordial Origin (Locked Canon Ruling):**
-  - The Undethroned is an **ancient primordial malignancy born as the immediate, involuntary cosmic recoil to the Destruction Rune**.
-  - As the absolute antithesis of Destruction's pure, surgical finality, The Undethroned embodies perpetual, agonizing enslavement and tyrannical iron dominion. He deliberately orchestrated the slaughter of Ryo's mother and sister in the Final Loop not out of random bloodlust, but as a calculated strike to crush mortal will and break Ryo's spirit before the Runes could be fully mastered.
+  - The Undethroned is an **ancient primordial malignancy born as the immediate, involuntary cosmic recoil to the Destruction Rune** after Hobbs awakened at the end of the Final Loop (Loop 412).
+  - During the 412 reincarnation loops, neither the Seven Runes nor the Seven Ancients existed yet. When demonic butchers slaughtered Ryo's mother and sister in the Final Loop, Hobbs awakened and forged the Seven Runes for his friends. As the universe's automatic 1:1 recoil to Ryo's Destruction Rune, The Undethroned condensed directly from the tyrannical demonic malice and bloodshed of that final tragedy, carrying the living memory and cruelty of those butchers.
 - **Regalia & Appearance:** Horned sovereign clad in flayed black iron armor that bleeds cold smoke; wears the **Crown of Iron and Blood** (forged from crushed planetary cores) and wields the **Obsidian Scepter** to crush souls with gravitational malice.
 - **Conflict:** Challenged by the Seven Sigils in Book 5 within the Obsidian Pit.
 

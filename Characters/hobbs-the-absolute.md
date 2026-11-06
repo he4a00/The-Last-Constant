@@ -1,4 +1,4 @@
-﻿# Character Profile: Hobbs (The Absolute)
+# Character Profile: Hobbs (The Absolute)
 
 ## 1. Identity & Cosmic Status
 - **Common Name on Nova:** Hobbs (registered at Calderis University as an orphan with no family).

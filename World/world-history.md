@@ -10,13 +10,14 @@
    - **The Pastoral River-Valley Setting:** A serene, unadorned world of limestone bridges, terraced orchards, and sunlit woodshops. Hobbs and Brian's original soul were mortal craftsman companions who built low stone walls, planed oak beams, and shared bread by evening fires, completely untouched by cosmic wars.
    - **A Triumph of Mortal Dialogue (Locked Canon Ruling):** This cycle remained peaceful not through divine decree or planetary fluke, but because mortals across the provinces actively resolved their boundary disputes, water rights, and trade grievances through patient diplomacy, mutual treaties, and humble compromise before escalation. It proved that peace is an active mortal choice rather than a divine gift.
    - **The Origin of the Clear-Water Soul:** Because Brian's soul was forged in this single world where nothing ever went wrong and mortals chose brotherhood over blood, his soul has no tragic knots or dark ink. Hobbs holds an eternal, quiet reverence for Brian as the living proof of mortal peace.
-3. **The Final Loop & Ryo's Tragedy:**
-   - In the final cycle, **The Undethroned (The Demon King)** sent demonic butchers against Ryo's family. While Ryo fought desperately on the outer walls, demonic butchers slipped through the perimeter into his home.
+3. **The Final Loop & Ryo's Tragedy (Loop 412):**
+   - Across the 412 reincarnation loops, neither the Seven Runes nor the Seven Ancients existed yet; Hobbs and his six childhood friends (Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo) grew up, lived, and fought together as close friends in every cycle.
+   - In the final cycle (Loop 412), while Ryo fought desperately on the outer walls, demonic butchers slipped through the perimeter into his home and slaughtered his mother (Aoi) and little sister (Yuna).
    - **Hobbs's Hesitation on the Broken Hill:** Hobbs deliberately withheld his omnipotence out of a tragic, desperate prayer that mortals could stand on their own feet and triumph without breaking the universe with divine resets. Hobbs arrived too late, finding Ryo weeping in the cooling blood of his slaughtered mother and little sister.
    - The horror shattered Ryo's spirit and broke Hobbs's restraint, prompting Hobbs to shatter mortality and awaken as **the Absolute**.
-4. **Creation of the Seven Runes & The Outer Margin Accord (The Seam Law):**
-   - Hobbs established the **World Ruler system**, forging **Seven Runes (`Sigils`)** from his own Absolute nature and entrusting them to his companions (with Ryo receiving the Rune of Destruction as a living Sigil, while Hobbs forged his personal sword **`Niang`** from Destruction's foundational concept).
-   - As an automatic cosmic recoil to maintain equilibrium, the universe spawned the **Seven Ancients**—each the direct 1:1 opposite of one Rune.
+4. **Creation of the Seven Runes & Birth of the Seven Ancients (The Seam Law):**
+   - Hobbs established the **World Ruler system**, forging **Seven Runes (`Sigils`)** from his own Absolute nature and entrusting them to his companions (with Ryo receiving the Rune of Destruction as a living Sigil, while Hobbs forged his personal cleaver **`Niang`** from Destruction's foundational concept).
+   - **Runes First, Ancients Born as Recoil:** Only *after* the Seven Runes were created did the universe automatically spawn the **Seven Ancients** as a 1:1 cosmic recoil to maintain equilibrium—with **The Undethroned** condensing opposite Ryo's Destruction Rune from the very demonic malice and tyrannical bloodshed that had destroyed Ryo's family.
    - **The Outer Margin Accord:** To prevent total cosmic collapse (The Cosmic Balance Law), Hobbs established the **Seam Law**: Ancients were restricted to the outer abyss / peripheral domains and barred from crossing into mortal core worlds directly, while Sigils agreed not to hunt Ancients in their native realms unless a boundary was breached.
 
 ---
