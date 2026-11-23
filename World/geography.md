@@ -112,7 +112,7 @@ When a Sigil turns their consciousness inward, their Rune manifests as a boundle
 
 ---
 
-## 4. Historical Realms: The Nameless World of King Okehuang (Vareth)
+## 4. Historical Realms: Okehuang's Nameless World (Kingdom & Capital of Vareth)
 
 - **Topography & Current Status (Locked Canon Ruling):**
   - Following Okehuang's voluntary passing 41 years ago to send the Seventh Star to Nova, his physical realm did not disintegrate. It survives as a **drifting fossil world frozen in petrified, ash-covered twilight** in the cosmic margins.

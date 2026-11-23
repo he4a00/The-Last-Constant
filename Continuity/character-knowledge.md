@@ -36,7 +36,17 @@
 | :--- | :---: | :---: | :---: |
 | **Combat Spikes = Proof Hobbs is Alive** | **NO** *(Unaware of resonance)* | **YES** *(Deduced by Shanli & Selwyn in Year 4)* | Aware of combat ripples across mirror floor |
 | **The Expedition of *The Hearth-Farer*** | **NO** *(Believes no mortal can breach the sky)* | **YES** *(Planned with Concord & Wren Castellan)* | Witness the mortal skiff walking the mirror floor |
-| **Hobbs Holding the Bleeding Keystone** | **YES** *(Physical solitary vigil for 5,000 years)* | Discovered upon following silver blood down the vault stairs | Observe the Keystone anchored at the center |
-| **The Coat Mending as Emotional Anchor** | Frozen in deific shock until brothers sit beside him | **YES** *(Brian, Dax, and Shanli use mundane labor to ground him)* | Bow in awe of mortal love rescuing a god |
+| **Hobbs Holding the Bleeding Keystone** | **YES** *(Voluntary Surgical Severance vigil for 3,000–5,000 subjective years)* | Discovered upon following silver imprints down the vault stairs | Observe the Keystone anchored at the center |
+| **The Coat Mending as Emotional Anchor** | Frozen in deific shock until brothers sit beside him | **YES** *(Brian, Dax, and Shanli use mundane labor to ground him)* | Bow in awe of mortal love grounding the Absolute |
 | **The Permanent Hearth Threshold** | **YES** *(Enjoys open doorway to Aldergrove sky)* | **YES** *(Maintained by Seven Runes scaffold)* | Acknowledge the shared watch |
 | **Hobbs is the First Architect (Macro-Canon)** | **SEALED** *(Awakens in Future Saga)* | **UNKNOWN** | Revere "The First Architect" anonymously |
+
+---
+
+## 4. Nova Supporting Cast Epistemic Tracker (Mira, Corwin, Idris, Wren)
+
+| Character | What They Know & When |
+| :--- | :--- |
+| **Mira Kessler & Corwin Mercer** | Know of Hobbs's intervention and the cosmic truth from the Aldergrove battle (Ch. 78–79); permitted by Hobbs to retain full memories bound to silence; sidelined from the Saga 5 Hearth-Farer expedition. |
+| **Idris Achebe** | Knows of Hobbs's intervention and the Aldergrove breach (Ch. 78–79); permitted to retain memories bound to silence; remains on Nova as a trusted contact in Aurence/Meridian. |
+| **Wren Castellan** | Investigates Eastern District / Aldergrove anomalies in Book 1 / Saga 2; learns of the cosmic truth and the Noble Lie deduction during the Nova aftermath (Books 7 / 21), assisting the Nine with *The Hearth-Farer* preparations without joining the Mirror Floor crossing. |

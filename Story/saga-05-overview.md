@@ -88,7 +88,7 @@ Stepping onto the **World of Scattered Stories** (*The Hall of Unwritten Mirrors
 
 ### B. The Liberated Shards
 - As the *Hearth-Farer* traverses the four quadrants pacified by Hobbs in Saga 4, the crew discovers thousands of floating glass shards glowing with warm golden frequencies.
-- The civilizations within remember Hobbs not as a conquering god, but as the *"Nameless Sovereign in the Soot Coat"* who severed their puppet strings and broke their stasis without ever demanding a throne or a temple.
+- The civilizations within remember Hobbs not as a conquering sovereign, but as the *"Nameless Sovereign in the Soot Coat"* who severed their puppet strings and broke their stasis without ever demanding a throne or a temple.
 
 ### C. The Ascended Mortal Encounter (The True Absolute)
 - **The Lore of the Ascended:** The Ascended Ones were once ordinary humans in distant, forgotten realities who faced cosmic trials so extreme that their spiritual presence became *too heavy for their home worlds*—their sheer mass risked collapsing their realities from within. An anonymous savior—**The First Architect**—intervened eons ago, caused them to ascend, and gave them an enigmatic purpose to be discovered later. The Ascended Ones revere the First Architect with deep, quiet respect, though they have never seen his face in person and do not know his name.
@@ -178,7 +178,7 @@ flowchart TD
   - **Act V (Ch. 691–694): The Hearth Threshold & The Watch Shared.**
     - Brian and Dax help Hobbs up the granite stairs to the terrace in his freshly mended Calderis coat.
     - The distant, anonymous Ascended Observers along the celestial colonnade bow in silent reverence: mortal brotherhood has rescued an Absolute.
-    - Dax and Corvo stabilize the permanent Hearth Threshold: an open living archway connecting Nova's Aldergrove sky directly to this terrace. Hobbs remains an Absolute—his godhood intact—with the Seven Runes buffering the cosmos so he can share life with his family.
+    - Dax and Corvo stabilize the permanent Hearth Threshold: an open living archway connecting Nova's Aldergrove sky directly to this terrace. Hobbs remains an Absolute—his sovereignty intact—with the Seven Runes buffering the cosmos so he can share life with his family.
     - Beside the crackling willow fire, Brian pours tea from the dented kettle and hands a mug to Hobbs: *"Drink your tea, brother. We've got the watch."* Hobbs smiles with tears in his eyes: *"The tea is good, Brian. It's really good."*
 
 ---
@@ -187,7 +187,7 @@ flowchart TD
 
 | Character | Saga 4 Baseline | Saga 5 Arc (The Odyssey) | Climax & Reunion State (End of Book 25) |
 | :--- | :--- | :--- | :--- |
-| **Hobbs (The Absolute / The Solitary Brother)** | Solitary guardian fighting unmasked cold war; holding Cosmic Keystone with bare hands by sheer primordial density. | Discovered; confronted in Fortress of Stillness; coat mended on black glass; relieved of solitary Keystone strain. | Remains a True Absolute, godhood intact; breaks down weeping in brothers' arms; shares watch via permanent Hearth Threshold. |
+| **Hobbs (The Absolute / The Solitary Brother)** | Solitary guardian fighting unmasked cold war; holding Cosmic Keystone with bare hands by sheer primordial density. | Discovered; confronted in Fortress of Stillness; coat mended on black glass; relieved of solitary Keystone strain. | Remains a True Absolute, sovereignty intact; breaks down weeping in brothers' arms; shares watch via permanent Hearth Threshold. |
 | **Brian Okafor-Lindqvist (The Seventh / Clear-Water Soul)** | Peaceful life on Harrow Street; believes Hobbs dissolved forever; honors his memory. | Leads forensic search; engineers *Hearth-Farer*; pierces shard; walks through `Niang` stillness. | Grabs Hobbs's lapels; declares brothers never abandon each other; hands Hobbs tea by the willow fire. |
 | **Shanli Okoro-Venn (Chief Scribe / Mortal Echo of Fate)** | Cataloging histories at Calderis; preserving human truth without divine warping. | Deciphers astronomical and acoustic clues; calculates seam-key; logs liberated alien worlds. | Weeps over Hobbs's upside-down mugs on the terrace; stitches his coat collar; records the true reunion. |
 | **Dax Ferro (Chief Engineer / Mortal Echo of Bond)** | Building earthquake-proof bridges and garden gates; laughing over tavern stew. | Superconducting bond-anchor; absorbs tectonic recoil of shard piercing; neural bridge for crew. | Pulls out bone needle and silver thread to mend Hobbs's coat; locks Keystone scaffold; wraps arms around his brothers. |
@@ -212,7 +212,7 @@ flowchart TD
    - In Saga 5, Brian, Shanli, and Dax discover these liberated shards glowing with warm golden resonance, validating Hobbs's sacrifice.
 3. **Mortal Teamwork vs. Omnipotent Brawling:**
    - The mortals and former Sigils do not gain godlike omnipotence. They cross the mirror floor as *mortals* using ingenuity, science (Wren Castellan), conductive magnetic bond (Dax), fluid Continuation (Brian), and causal navigation (Shanli).
-   - This validates Hobbs's original faith in humanity: mortals do not need to be pets or worshippers; their shared love can cross the void and rescue a god.
+   - This validates Hobbs's original faith in humanity: mortals do not need to be pets or worshippers; their shared love can cross the void and rescue the Absolute.
 4. **Permanent Keystone Stabilization & The Open Hearth:**
    - Hobbs remains an Absolute; he does not lose his divinity. The Seven Runes act as the permanent shock-absorbing scaffold across the Keystone, allowing Hobbs's hands to be lifted without reality crumbling.
    - The Hearth Threshold is a permanent open bridge linking the Fortress terrace to Nova, fulfilling the promise of shared watch: *"Drink your tea, brother. We've got the watch."*

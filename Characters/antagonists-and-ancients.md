@@ -56,7 +56,7 @@ When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)**
 ### C. Existential Grievances Toward Hobbs as 'Accidental Creator' (Locked Canon Ruling)
 Because the Seven Ancients were involuntarily generated the moment Hobbs separated the Seven Runes from his omnipotence, they are essentially the unintentional cosmic reflections of his system:
 1. **The Lord of Darkness:** Views Hobbs as a stubborn, selfish child who refuses to let an exhausted universe finally rest in peaceful, quiet sleep.
-2. **The Human:** Sees Hobbs as an old comrade who broke mortal causality, mourning the mortal life and humanity Hobbs had to burn away to become a god.
+2. **The Human:** Sees Hobbs as an old comrade who broke mortal causality, mourning the mortal life and humanity Hobbs had to burn away to stand as the Absolute.
 3. **The Undethroned:** Burningly resents being born as an 'unwanted shadow' exiled to the outer abyss while the Sigils received radiant worlds and worship; driven by a furious urge toward cosmic patricide—to overthrow and kill his accidental creator.
 4. **The Unmoved:** Views Hobbs's active, evolving Rune system as an unnatural, noisy flaw in primordial silence, aiming to freeze Hobbs's reality into unmoving stone.
 

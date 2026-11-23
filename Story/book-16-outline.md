@@ -109,7 +109,7 @@ flowchart TD
 
 #### Chapter 428: *The Threshold of Despair*
 - **POV & Setting:** Hobbs (Primordial Flashback); The Center of the Hall.
-- **Core Event:** Surrounded by trillions of glass shards, an omnipotent god feels totally hollow. He contemplates unmaking his own form just to end the eternal silence.
+- **Core Event:** Surrounded by trillions of glass shards, an omnipotent Absolute feels totally hollow. He contemplates unmaking his own form just to end the eternal silence.
 - **Ending Beat:** A strange, anomalous refraction catches his eye in the unmapped dark.
 
 ---

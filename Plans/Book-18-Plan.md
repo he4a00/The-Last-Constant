@@ -112,7 +112,7 @@ flowchart TD
 
 - **Chapter 481: The Hall of Dissolved Faces**
   - **POV & Setting:** Hobbs; Strata of Forgotten Universes.
-  - **Narrative:** Hobbs drifts past petrified, ghostly silhouettes of ancient civilizations that surrendered to non-existence eons ago. They float like bleached coral reefs in the pale void. The Void mocks him: *"Even the gods grew tired, Absolute. You are a relic who insists on bleeding."*
+  - **Narrative:** Hobbs drifts past petrified, ghostly silhouettes of ancient civilizations that surrendered to non-existence eons ago. They float like bleached coral reefs in the pale void. The Void mocks him: *"Even the Absolutes grew tired, Absolute. You are a relic who insists on bleeding."*
 
 - **Chapter 482: The Law of Weight**
   - **POV & Setting:** Hobbs; Approaching the Abyssal Floor.

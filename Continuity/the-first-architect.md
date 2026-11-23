@@ -10,9 +10,9 @@
 
 - **The Entity:** The primordial creator and cosmic surveyor who designed the foundational blueprints of reality, the Keystone lattice, and the World of Scattered Stories eons before the creation of Nova.
 - **The Amnesia / Sealing:** 
-  - Hobbs **is** the First Architect, but his primordial identity is completely sealed away.
-  - Hobbs does not remember building the universe. He lives, breathes, suffers, and loves strictly as the stubborn Calderis working-class student from Harrow Street who became The Absolute through sheer moral refusal to let his family bleed.
-  - In Saga 5, this seal remains intact. Hobbs does not know who the First Architect was, nor does he know Anathea.
+  - Hobbs **is** the First Architect (the primordial creator and innate Absolute), but his primordial identity is completely sealed away.
+  - Hobbs does not remember building the universe. He lives, breathes, suffers, and loves strictly as the stubborn Calderis working-class student from Harrow Street.
+  - In Sagas 1–5, this seal remains intact. Hobbs does not know who the First Architect was, nor does he know Anathea. Only unsolved hints appear on-page.
 
 ---
 
@@ -22,7 +22,7 @@ Whenever the First Architect is remembered by Anathea or recorded in ancient sto
 1. **Contradiction as Truth:** He teaches by presenting two opposing facts that are both simultaneously true.
 2. **Temporal Paradox:** He speaks of past, present, and future as if they are a single room.
 3. **The Prophecy Given to Anathea:**
-   > *"Before you, little spark, there is another. The first of us. He is not yet here, but he is already here. When you meet him, he will not know your name, he will smell of woodsmoke and wet wool, and he will hold up the ceiling with broken hands while thinking he is merely a student who forgot to close the door."*
+   > *"Before you, little spark, there is another. The first of us. He is not yet here, but he is already here. When you meet him, he will not know your name, he will smell of woodsmoke and wet wool, and he will hold up the ceiling alone while thinking he is merely a student who forgot to close the door."*
 4. **The Riddle of the Builder:**
    > *"To build an eternal house, you must hire a carpenter who is willing to bleed when the timber splinters."*
 

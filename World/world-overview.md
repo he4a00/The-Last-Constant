@@ -29,11 +29,11 @@ Above all individual worlds and their local power systems stands a single cosmic
 2. **The Seven Runes (`Sigils`) and the World Ruler System:**
    - Upon awakening as the Absolute, Hobbs created the **World Ruler system** and forged **only Seven Runes (`Sigils`) across the entire universe**—never seven per planet.
    - **Metaphysical Source Rule:** Because all Seven Runes originate from Hobbs, separating them from himself did **not** diminish or remove their powers from him. He retains the source authority of all seven principles simultaneously while allowing seven bearers (`World Rulers` / `Sigils`) to carry them across the cosmos.
-   - Six of the Runes are held by his six recurring companions (or their current incarnations across five other worlds, plus Ryo as a formless Spirit Weapon). The **Seventh Rune (the White Rune)**—representing life, purity, and continuation—belonged to **Okehuang** and settled on **Nova** 41 years ago into the soul of **Brian Okafor-Lindqvist** (born of the anomalous, peaceful loop chronicled in *Book Four — An Ordinary Peace*).
+   - Six of the Runes are held by his six recurring companions (across five other worlds, plus Ryo, bearer of the Destruction Rune). The **Seventh Rune (the White Rune)**—representing life, purity, and continuation—belonged to **Okehuang** and settled on **Nova** 41 years ago into the soul of **Brian Okafor-Lindqvist** (born of the anomalous, peaceful loop chronicled in *Book Four — An Ordinary Peace*).
 
 3. **The Seven Ancients (Cosmic Counterweights):**
    - When the Seven Runes were separated from the Absolute, the universe automatically generated **Seven Ancients**—primordial, self-aware cosmic counterweights, each the exact 1:1 antithesis of one Rune:
-     1. **TheWhite Rune** (Life / Purity / Continuation) $\leftrightarrow$ **The Lord of Darkness** (Entropy / The End; fragment: **Ithar**)
+     1. **The White Rune** (Life / Purity / Continuation) $\leftrightarrow$ **The Lord of Darkness** (Entropy / The End; fragment: **Ithar**)
      2. **The Destruction Rune** (Erasure / Judgment / Finality) $\leftrightarrow$ **The Undethroned** (Working name: *Dragon King* / *Demon King*)
      3. **The Void Rune** (Boundaries / Absence / Concealment) $\leftrightarrow$ **The Unbounded** (Working name: *Nothingness*)
      4. **The Fate Rune** (Threads / Causality / Prophecy) $\leftrightarrow$ **The Human**
@@ -60,7 +60,7 @@ Far beyond the outer boundaries of Nova's cosmos, past the Convergence Point and
    - An infinite, twilight plain composed of cracked obsidian and silver mirror.
    - Above the floor drift countless **floating glass shards**. Each shard is not an illusion, but a living, breathing universe or timeline (a "Story").
 2. **The Other Absolutes & The Four Regional Sovereigns:**
-   - The Scattered World is populated by other entities born with the power of Absolutes, who view universes as cold specimens or playthings in jars:
+   - The Scattered World is governed by the **Four Corrupted Primordial Watchers** (who style themselves "Sovereigns"—not True Absolutes—and treat universes as cold specimens or playthings in jars), alongside rare **Ascended Absolutes** and the **Ascended Council** on the Primordial Horizon:
      - **The Sovereign of the Static Mirror** (Quadrant of Reflection & Cold Observation).
      - **The Sovereign of Puppet Strings** (Quadrant of Manipulation & Scripted Fates).
      - **The Sovereign of the Endless Void** (Quadrant of Nullity & Anti-Matter).

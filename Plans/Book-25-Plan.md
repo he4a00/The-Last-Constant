@@ -23,7 +23,7 @@ When Hobbs senses their approach (Act III), he turns with terrifying sovereign m
 
 In Act IV, the Closet Four execute the supreme emotional heart of the series: **The Coat Mending**. Brian, Dax, and Shanli sit beside Hobbs on the cold glass in total silence, pulling out bone needles and coarse silver thread to mend his torn coat seams. The tactile mortal warmth shatters Hobbs's deific trance. Brian grabs his lapels: *"Brothers don't leave each other behind to rot in the dark, Hobbs. We refuse it. We came to fix your coat, and we are not leaving you."* The immovable Absolute collapses into Brian's and Dax's arms, weeping uncontrollably as ten souls embrace at the center of infinity.
 
-In Act V, Hobbs remains an Absolute—his godhood intact—but his isolation is destroyed forever. The Seven Runes form the shared anchor, and the Hearth Threshold becomes an open living bridge between Nova and the Hearth Sanctuary. The distant Ascended Observers bow in awe of mortal brotherhood. Beside the crackling willow fire, Brian hands Hobbs a hot tin mug: *"Drink your tea, brother. We've got the watch."*
+In Act V, Hobbs remains an Absolute—his sovereignty intact—but his isolation is destroyed forever. The Seven Runes form the shared anchor, and the Hearth Threshold becomes an open living bridge between Nova and the Hearth Sanctuary. The distant Ascended Observers bow in awe of mortal brotherhood. Beside the crackling willow fire, Brian hands Hobbs a hot tin mug: *"Drink your tea, brother. We've got the watch."*
 
 ### Thematic & Emotional Pillars:
 1. **The Majesty of the Solitary Titan (Act I):** Unflinching immersion into Hobbs's solitary vigil. An apex True Absolute anchoring reality by sheer primordial density; the solemn dignity of the silence; the loyalty of boiling chicory tea on a cold terrace.
@@ -44,7 +44,7 @@ In Act V, Hobbs remains an Absolute—his godhood intact—but his isolation is 
 5. **Macro-Canon Lock (Future Saga):** Hobbs will undergo his Final Awakening—restoring his primordial memories as the **First Architect**—in a future saga (NOT in Saga 5). In Saga 5, he remains the student brother who ascended to True Absolute through love and sacrifice, relieved of his solitary watch by his family.
 6. **The Nine Companions:** Hobbs holds all Nine companions in his heart equally as his family: Brian, Dax, Shanli, Ryo, Cassian, Ilyria, Selwyn, Amyas, and Corvo (along with Adaeze and Sean).
 7. **Working-Class Texture:** Bone needles, silver thread, caraway bread, willow smoke, chicory tea, dented tin kettle, ginkgo timber benches, and rough Calderis wool.
-8. **Hobbs Remains an Absolute:** Hobbs does not lose his godhood or become mortal; his deific burden is simply shared across the Seven Runes, and his isolation is cured by the living bridge.
+8. **Hobbs Remains an Absolute:** Hobbs does not lose his sovereignty or become mortal; his deific burden is simply shared across the Seven Runes, and his isolation is cured by the living bridge.
 9. **Act I Strictness:** Chapters 667–672 are written exclusively from Hobbs's solitary perspective.
 10. **The Ascended Observers:** Anonymous, silent watchers who bow in reverence from the high colonnade.
 

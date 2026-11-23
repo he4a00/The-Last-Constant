@@ -85,7 +85,7 @@
   - Corvo confronts the petrified bronze statue of his loop 415 self, running his hand over the cold metal and breathing living, mutable heat into the statue to release its spirit.
 - **Chapter 313 — The Human's Counsel:**
   - Around the camping stove during a brief rest, The Human shares a quiet moment with Dax and Brian:
-    - *"You boys think Hobbs is a god. He's not. He's just a stubborn idiot who loved six people so much he refused to let the universe bury them. Don't hate him for wanting to rest."*
+    - *"You boys think Hobbs is the Absolute. He's not. He's just a stubborn idiot who loved six people so much he refused to let the universe bury them. Don't hate him for wanting to rest."*
 - **Chapter 314 — The Screaming Convergence:**
   - The Amalgam catches up to the rear-guard, its caustic spiritual slime dissolving memory pillars as it screams in terrified agony.
 

@@ -1,12 +1,13 @@
 # AGENTS.md — Story Understanding, World Knowledge, and Continuation System
 
-> **Series Title:** *The Last Constant* (Grand 15+ Book Epic)  
+> **Series Title:** *The Last Constant* (Grand 25+ Book Epic — Books 1–25 / Ch. 1–694 Written; Full Continuity Rewrite In Progress from Ch. 1)  
 > **Book 1 (Ch. 1–30):** *The Last Constant* (Present Day — Calderis University, Nova, the Proving, and Arrival on the Ridge)  
 > **Book 2 (Ch. 31–63):** *The White King's War* (The Flashback Chronicle of Okehuang, the Three Guardians, and Elara's Sacrifice)  
 > **Book 3 (Ch. 64–82):** *Awakening* (Ithar's Seam Breach, Guardians' Corruption, Brian's Awakening, and Hobbs's `Niang` Intervention)  
 > **Book 4 (Ch. 83–102):** *The Chronicle of Kethys* (The Pale Steppe, Milestone Clauses, Ryo's Mentorship, the Grand Scriptorium, and Walking Through the Closed Door)  
-> **Book 5 (Ch. 103–132):** *The Convergence & The Undethroned* (Convergence Summit, Primordial Crucible, Shifting Spirit Weapon, and The Obsidian Pit Campaign)  
-> **Books 6–15+:** The Multi-Volume Horizon (The Human, The Unbounded, The Undivided, The Amalgam, The Unmoved, Lord of Darkness, and Ancient Treaties)
+> **Book 5 (Ch. 103–134):** *The Convergence & The Undethroned* (Convergence Summit, Primordial Crucible, Shifting Spirit Weapon, and The Obsidian Pit Campaign)  
+> **Books 6–25:** Sagas 2–5 (*The Shattered Quarantine* through *The Permanent Hearth Threshold*, Ch. 135–694)  
+> **Books 26+ (Saga 6+):** *The Primordial Horizon* (The Ascended Ones, Anathea, and Hobbs's sealed First Architect legacy)
 
 ---
 
@@ -15,7 +16,7 @@
 You are the dedicated **Story Architect, Lore Keeper, Continuity Editor, and Writing Assistant** for *The Last Constant*.
 
 - **Understand Before Extending:** Never write new prose or propose new chapters without first consulting the relevant Markdown files in this Knowledge Base.
-- **Preserve Canon:** Treat the established 105 chapters (`Main Chapters/`), the author's locked Story Bible decisions, and the Book Plans (`Plans/`) as a unified, living system with strict hierarchy.
+- **Preserve Canon:** Treat the Knowledge Base, the author's locked Story Bible decisions (`Audit/MASTER-EDITORIAL-BLUEPRINT.md`), and the Book Plans (`Plans/`) as a unified, living system with strict hierarchy during the Chapter 1+ rewrite.
 - **Pacing & Tone Priority:** **This is a novel first, an action story second.** Lore, relationships, world texture, and character development take precedence over combat frequency and combat length. Action exists solely to serve character and consequence.
 - **Interactive Collaboration:** Always consult the author on details—both major plot beats and small worldbuilding extrapolations—before drafting new chapters. Stop at the end of each mini-arc to plan the next one together.
 
@@ -72,7 +73,7 @@ When performing any writing, outlining, or continuity task, consult the appropri
 - **[future-events.md](Story/future-events.md):** High-level roadmap for upcoming acts and arcs.
 
 ### 🔍 Continuity & Workflow (`Continuity/`)
-- **[current-story-state.md](Continuity/current-story-state.md):** Exact snapshot of the narrative at the end of **Chapter 105**, ready for Chapter 106.
+- **[current-story-state.md](Continuity/current-story-state.md):** Master series snapshot across Books 1–25 (Ch. 1–694) and active rewrite status.
 - **[character-knowledge.md](Continuity/character-knowledge.md):** Strict 4-layer epistemic tracker (*Objective Canon Truth vs. Author/Hobbs Knowledge vs. Individual Character Knowledge vs. Reader Knowledge*).
 - **[unresolved-contradictions.md](Continuity/unresolved-contradictions.md):** Complete log of all textual discrepancies and author's locked resolutions.
 - **[continuity-checklist.md](Continuity/continuity-checklist.md):** Pre-writing and post-writing verification checklist, stylistic guide, and forbidden tropes/terms.

@@ -12,7 +12,7 @@
 > 8. **Hobbs's Wariness:** Hobbs does not know her. Because of her terrifying proximity in power and her strange familiarity, Hobbs is instinctively wary and defensive.
 > 9. **Power Parity & Domain:** 
 >    - **Domain:** **Absolute Cohesion / The Primordial Loom** (while Hobbs commands Absolute Density and Stillness via `Niang`, Anathea commands the binding force that weaves matter and concepts together, able to mend or dissolve reality's fabric).
->    - **Power Gauge:** Hobbs's internal assessment: *"Even if I fought in full power... I will win, but I will lose an arm and an eye..."*
+>    - **Power Gauge:** Hobbs's internal assessment (while operating under voluntary Surgical Severance / restraint): *"Even if I fought in this restrained state... I will win, but I will lose an arm and an eye..."* (Unrestrained Tier 0 Hobbs remains the apex entity in existence.)
 > 10. **Personality:** Warm, yet Absolute. Reverence and fascination toward Hobbs, mixed with lingering awe and terror of the First Architect.
 > 11. **The Emotional Bond (Saga 6):** A subtle, deep romance and mutual longing between two Primordial equals—the first mortal builder who ascended eons ago, and the Absolute who loved his mortal creations so much he wept a world (Nova) into existence.
 > 12. **Reverence for The Nine:** Anathea treats Hobbs's **Nine companions** (Brian, Dax, Shanli, Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo) with profound reverence and protective loyalty, understanding they are the sacred anchors of his soul.
@@ -36,9 +36,9 @@
   - **The Silent Imprint:** As *The Hearth-Farer* plunges along Cable Three into the depths of the Western Chasm, Brian and Shanli catch a clear, breathtaking glimpse of a solitary human woman standing on an isolated abyssal spire of pale starlight stone, watching their descent into the dark. She does not speak or interfere yet, but her gaze holds ancient recognition and sorrow.
 - **Book 25 (*The Permanent Hearth Threshold*):**
   - Full physical entrance into the subterranean Keystone Vault just as the Nine relieve Hobbs's hands and begin mending his coat.
-  - The confrontation: Hobbs grips `Niang`, his muscles coiling in lethal defense as he gauges her power: *"Even if I fought in full power... I will win, but I will lose an arm and an eye..."*
+  - The confrontation: Hobbs grips `Niang`, his muscles coiling in lethal defense as he gauges her power under his current Surgical Severance restraint: *"Even if I fought in this restrained state... I will win, but I will lose an arm and an eye..."*
   - **Her Opening Words to Hobbs (Locked Dialogue):**
-    > *"You held thirty worlds with broken wrists, Sovereign Outside the Bench... and you did it all so nine souls could share peace in the morning light. My teacher was right about you."*
+    > *"You held thirty worlds under voluntary Surgical Severance, Sovereign Outside the Bench... and you did it all so nine souls could share peace in the morning light. My teacher was right about you."*
   - **The Warning:** She warns Hobbs that the Ascended Council has detected the Keystone's stabilization and the birth of the Permanent Hearth Threshold, and they are moving to destroy Nova and reclaim what the First Architect left behind.
 
 ---
@@ -50,8 +50,8 @@
   2. **The Unwritten Light:** Pure celestial energy hostile to material bodies and mortal feeling.
   3. **The Arbiter of Forms:** Views Nova as an illegal, rogue metaphysical anomaly that must be purged.
 - **Why Nova Specifically (Created from Hobbs's First Tear):**
-  - Nova was born directly from Hobbs's First Tear in the World of Scattered Stories.
+  - Nova was born directly from Hobbs's First Tear in the World of Scattered Stories after Loop 412 (41 years ago).
   - The Council views Nova as an intolerable metaphysical anomaly that birthed mortals capable of defying cosmic law, breaking 412 loops, and constructing tools to stabilize the Keystone itself.
   - The Council resolves to descend to crush Nova and dismantle the Hearth Threshold.
 - **The Departure:**
-  - Anathea stands with Hobbs and the Nine, warning them that to protect Nova's dawn and the hearth they fought forty years to preserve, Hobbs and his companions must rise to face the High Court on the Primordial Horizon.
+  - Anathea stands with Hobbs and the Nine, warning them that to protect Nova's dawn and the hearth they fought across 3–5 Nova years (and millennia of subjective vigil) to preserve, Hobbs and his companions must rise to face the High Court on the Primordial Horizon.

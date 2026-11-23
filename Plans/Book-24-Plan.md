@@ -19,7 +19,7 @@ Departing the peaceful liberated shards of Book 23, the Nine companions enter th
 
 Further along the black glass plain, they discover physical, forensic evidence of his brutal struggle: drops of petrified silver deific ichor and a frayed tuft of gray Calderis wool torn from his student coat. The sight breaks Ryo's heart: *"He took Destruction from my hands so I wouldn't burn, and he walked out here to bleed alone."*
 
-Traversing the cracked volcanic basalt plains of Absolute Hunger, Dax anchors the ship against gravitational whirlpools using his Bond authority. When feral, residual avatars of the Grand Convergence ambush the vessel, the Nine fight not as gods, but with synchronized mortal teamwork: Ryo's pure steel swordplay, Brian's fluid Continuation light, Cassian's spatial folds, and Corvo's unyielding star-stone barriers.
+Traversing the cracked volcanic basalt plains of Absolute Hunger, Dax anchors the ship against gravitational whirlpools using his Bond authority. When feral, residual avatars of the Grand Convergence ambush the vessel, the Nine fight not as sovereigns, but with synchronized mortal teamwork: Ryo's pure steel swordplay, Brian's fluid Continuation light, Cassian's spatial folds, and Corvo's unyielding star-stone barriers.
 
 Clearing the final storm, the crew arrives at the exact geometric center of the infinite mirror plain. Before them rises the impenetrable, golden perimeter of **The Fortress of Stillness**, with a faint blue ribbon of willow campfire smoke rising into the void. They have reached him.
 

@@ -12,7 +12,7 @@
 
 ## 2. Family Background & Mortal Heritage (Locked Canon Ruling)
 
-- **Purely Mortal Lineage:** Brian's family carries no secret cosmic bloodlines, hidden godhood, or ancient dynasties. He is the son of ordinary, hardworking mortals on Nova, which serves as the emotional and moral bedrock of his character.
+- **Purely Mortal Lineage:** Brian's family carries no secret cosmic bloodlines, hidden sovereignty, or ancient dynasties. He is the son of ordinary, hardworking mortals on Nova, which serves as the emotional and moral bedrock of his character.
 - **Father (Deceased):**
   - An ordinary mortal craftsman and municipal engineer in Meridian who passed away peacefully from natural illness when Brian was twelve years old.
   - Left Brian the legacy of a quiet, patient work ethic, deep respect for building things that endure, and an unshakeable moral humility: *"If a beam cannot hold the weight of a roof without groaning, you do not blame the roof—you plane the wood true."*
@@ -59,7 +59,7 @@
 ---
 
 ## 5. Relationships
-- **Hobbs (The Absolute):** Brian's closest friend. Even after witnessing Hobbs stop time and summon `Niang` (Ch. 78–80), Brian refuses to treat Hobbs as an untouchable god; he continues to treat him as the companion who shared hot bread on cold stone walls.
+- **Hobbs (The Absolute):** Brian's closest friend. Even after witnessing Hobbs stop time and summon `Niang` (Ch. 78–80), Brian refuses to treat Hobbs as an untouchable deity; he continues to treat him as the companion who shared hot bread on cold stone walls.
 - **Shanli Okoro-Venn & Dax Ferro:** Bound by four years of campus life. Shanli's analytical inquiry and Dax's fierce loyalty were the twin anchors that awakened Brian's soul.
 - **King Okehuang ("White"):** Revered mentor and elder brother living within his White Rune, who prepares to step onto the physical plane in Ch. 108 to formally pass the mantle.
 - **Vit, Dawn, & Astoth:** Deeply bonded through shared suffering and redemption; Brian fought to save their lives and souls on the ridge.

@@ -35,7 +35,7 @@
 
 ### C. The Circle of Lieutenants & The Concord of the Hearth (Locked Canon Ruling)
 Each Sigil's world is anchored by a trusted mortal second-in-command:
-- **Warden Kaelen (Umbergate — Retainer to Cassian):** Chief threshold ranger of the Silent Marches and commander of the Void-Glider Corps. Communicates via slate acoustic resonance and eloquent silence. Shares a quiet, sacred tea ceremony with Cassian on foggy balconies; fiercely refuses to let Cassian shoulder spatial strain alone, ringing the Great Sunk Bell with bare hands and striking Hobbs's rustic bronze tuning fork (*The Bell of the First Echo*) to anchor Umbergate's coordinates against The Unbounded (Book 7).
+- **Warden Kaelen (Umbergate — Retainer to Cassian):** Chief threshold ranger of the Silent Marches and commander of the Void-Glider Corps. Communicates via slate acoustic resonance and eloquent silence. Shares a quiet, sacred tea ceremony with Cassian on foggy balconies; fiercely refuses to let Cassian shoulder spatial strain alone, ringing the Great Sunk Bell with bare hands and striking Hobbs's rustic bronze tuning fork (*The Bell of the First Echo*) to anchor Umbergate's coordinates against The Unbounded (Book 8).
 - **First Oath-Bearer Theron (Vael — Retainer to Amyas):** Commander of the Resonant Citadel and covenant brother.
 - **Archon Linnea (Ilmere — Retainer to Selwyn):** Lead calculation archivist of the Sea of Echoes.
 - **Scribe-Arbiter Vaelen (Kethys — Retainer to Ilyria):** High milestone arbiter of the Pale Steppe.
@@ -65,7 +65,7 @@ Each Sigil's world is anchored by a trusted mortal second-in-command:
 Meridian's governmental agency responsible for registering Jokin tiers, monitoring spatial anomalies, and enforcing public safety.
 - **The Internal Rift & Director Vance's Origin:** The Bureau is secretly fracturing into two hostile ideological factions:
   1. **The Rift Weaponizers (Led by Director Vance):** A clandestine faction within executive leadership seeking to harness and weaponize the residual inter-dimensional rift energy detected at the Aldergrove Preserve to create sovereign mortal defense systems that can withstand cosmic beings.
-     - **Vance's Origin & Motivation:** Vance is a tragic survivor of the **Ashgate Incident**, where he lost his wife and young child when uncontrollable spatial/spiritual anomalies flared. He firmly believes that trusting 'miraculous beings,' university theorists, or benevolent gods is suicidal complacency. He will achieve absolute, autonomous mortal defense for Aurence at any moral or material cost.
+     - **Vance's Origin & Motivation:** Vance is a tragic survivor of the **Ashgate Incident**, where he lost his wife and young child when uncontrollable spatial/spiritual anomalies flared. He firmly believes that trusting 'miraculous beings,' university theorists, or benevolent sovereigns is suicidal complacency. He will achieve absolute, autonomous mortal defense for Aurence at any moral or material cost.
   2. **The Containment Traditionalists:** Senior field inspectors and security directors who demand total quarantine and strict suppression of anomalous dimensional phenomena under standard civic law.
 - **Wren Castellan in the Crossfire:** Brilliant student prodigy within the Bureau's research division whose forensic discovery of otherworldly limestone residues places him directly between Vance's weaponizers and the traditionalists.
 

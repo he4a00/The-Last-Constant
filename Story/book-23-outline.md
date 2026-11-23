@@ -46,7 +46,7 @@ flowchart TD
 
 #### Chapter 614: *The Ballad of the Soot Coat*
 - **POV & Setting:** Brian; The central plaza of the crystalline shard.
-- **Narrative:** The elders welcome the travelers. They show Brian and Shanli their central square: not a temple to a god, but a simple rough stone relief of a young man in a frayed coat holding a dented kettle. They sing the folk ballad of the *Nameless Sovereign*.
+- **Narrative:** The elders welcome the travelers. They show Brian and Shanli their central square: not a temple to an Absolute, but a simple rough stone relief of a young man in a frayed coat holding a dented kettle. They sing the folk ballad of the *Nameless Sovereign*.
 
 #### Chapter 615: *That Is Our Brother*
 - **POV & Setting:** Brian & Ryo; The plaza.

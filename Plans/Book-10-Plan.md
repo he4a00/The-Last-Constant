@@ -9,7 +9,7 @@
 > - **The Seven Sigils:** Ryo, Cassian, Ilyria, Selwyn, Amyas, Corvo, and Brian (White Rune)  
 > - **Mortal Representatives (The Concord of the Hearth & Nova):** Wren Castellan, Prof. Farrow, Shanli Okoro-Venn, Dax Ferro, Warden Kaelen, First Oath-Bearer Theron, Archon Linnea, Scribe-Arbiter Vaelen, King Okehuang, Vit, Dawn, Astoth  
 > - **The Ancients:** The Human (impartial mediator), The Lord of Darkness (twilight avatar), The Undethroned (iron-bound diplomatic vessel), with The Amalgam and The Unmoved scrying  
-> **Core Philosophical Dilemma:** Can an existence born of cosmic balance ever achieve genuine peace, or is the Rune system an eternal prison of suffering? The heavy burden of godhood vs. the mortal will to live.
+> **Core Philosophical Dilemma:** Can an existence born of cosmic balance ever achieve genuine peace, or is the Rune system an eternal prison of suffering? The heavy burden of sovereignty vs. the mortal will to live.
 
 ---
 
@@ -103,7 +103,7 @@
     - Thessary spiced mint tea.
   - Ancient rulers and mortal lieutenants sit side-by-side, sharing bread and laughing as Dax tells exaggerated stories about Calderis bar fights.
 - **Chapter 258 — The Human's Toast:**
-  - The Human raises a dented tin cup of Nova cider: *"To mortals who burn their own porridge, and to gods who are foolish enough to love them."*
+  - The Human raises a dented tin cup of Nova cider: *"To mortals who burn their own porridge, and to sovereigns who are foolish enough to love them."*
   - Even the twilight avatar of Darkness bows its head in quiet acknowledgment.
 
 ---

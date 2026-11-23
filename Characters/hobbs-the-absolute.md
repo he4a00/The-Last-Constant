@@ -72,7 +72,7 @@
 - The shelves contain no cosmic weapons or divine regalia; instead, they are lined with fragile, mundane keepsakes gathered across eras: pressed golden ginkgo leaves from Calderis, cracked ceramic teacups from Harrow Street, cheap ink-stained fountain pens, and commuter transit receiptsâ€”quiet memorials to fleeting mortal beauty.
 
 ### D. Ultimate Personal Longing (The End of Eternity)
-- At the conclusion of the grand cosmic saga, Hobbs's ultimate personal desire is not eternal dominion, cosmic ascension, or solitary godhood.
+- At the conclusion of the grand cosmic saga, Hobbs's ultimate personal desire is not eternal dominion, cosmic ascension, or solitary sovereignty.
 - His heartfelt dream is to permanently secure universal balance, seal away his Absolute omnipotence forever, and **live a single, completely ordinary mortal life from youth to old age**â€”sharing simple meals, growing grey, and finally resting in a peaceful, natural death.
 
 

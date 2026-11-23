@@ -110,8 +110,8 @@ At the geometric center of the mirror floor lies the foundational axis of realit
 Beyond the manufactured Watchers, the cosmos holds the rarest and most awe-inspiring beings in the multiverse: **True Absolutes**.
 
 1. **Origin of True Absolutes:**
-   - A genuine Absolute is **not** an artificial construct of the mirror realm.
-   - Every true Absolute was originally a **mortal** born inside a distant, individual universe who faced impossible cosmic trials, shattered the metaphysical limits of their reality, and **punched through their glass shard from the inside out onto the mirror floor**.
+   - A genuine Absolute is **not** a manufactured Watcher of the mirror realm.
+   - True Absolutes consist of **the First Architect** (Hobbs, the innate primordial Absolute living under a self-imposed seal) and rare **Ascended Mortals** (like Anathea) born inside distant universes who faced impossible cosmic trials, shattered the metaphysical limits of their reality, and **punched through their glass shard from the inside out onto the mirror floor**.
 2. **The Ascended Ones (Sagas 5 & 6):**
    - Mortals who ascended eons ago when their spiritual presence became too heavy for their home universes.
    - Revere the First Architect with deep reverence.

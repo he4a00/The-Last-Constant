@@ -11,6 +11,7 @@
   - **Absolute Erasure (`"Disappear"`):** By speaking a single word of judgment or swinging `Niang`, Hobbs erases targets from existence entirely—bypassing regeneration, spatial defenses, and immortality.
   - **The Dark Mask (The Seal of Restraint):** A metaphysical damper that suppresses 99% of Hobbs's omnipotent presence so his unvarnished gaze and existential gravity do not disintegrate mortal fabrics. Its single exposed left eye (black iris, vertical red pupil) reflects the Final Loop and anchors `Niang`.
   - **The Cosmic Balance Law:** Hobbs possesses raw omnipotence to obliterate the Seven Ancients, but doing so would collapse metaphysical symmetry, leaving Sigils without opposites and dissolving mortal worlds. The Sigils are the necessary 1:1 mortal-scaled scalpels.
+  - **Voluntary Surgical Severance & Restraint (Sagas 4–5):** Hobbs never suffers mortal frailty, organ failure, or conventional injury. Any strain he endures in Sagas 4–5 comes strictly from voluntarily binding his own authority to hold fragile grafted shards together without detonating them. Anathea's *"arm and an eye"* parity gauge applies **only** while Hobbs operates under this voluntary restraint.
 
 ---
 
@@ -52,7 +53,7 @@ Ancient root syllables from the first epoch representing the three pillars of co
 ## 4. Mechanics of Nova's Indigenous System: `Jokins`
 
 ### A. The White Rune as a Universal Cosmic Catalyst
-- **The Prism Principle (Seeding Night, 41 Years Ago):** The White Rune embodies pure Continuation and Vitality. Its boundless radiation acted as a spiritual prism, unlocking and refracting each mortal's dormant genetic and spiritual potential into diverse individual traits (Jokins), rather than forcing everyone into an identical white mold.
+- **The Prism Principle (Seeding Night, 41 Years Ago):** When Hobbs wept Nova into existence after Loop 412 and anchored the White Rune in its tectonic core as a planetary quarantine, the Rune could not be buried without radiating quiet life. Its boundless Continuation energy acted as a spiritual prism, unlocking and refracting each mortal's dormant potential into diverse individual traits (Jokins) rather than forcing everyone into an identical white mold—while leaving the subtle seam-stitch that Darkness later probed in Ch. 9.
 
 ### B. The Vitality Echo over Meridian (Chapters 71–73 — Locked Canon Ruling)
 - When Brian awakened on the limestone ridge and his pillar of white light turned the clouds over Meridian white as noon, the White Rune released a **subtle universal pulse of peace and healing** across the city:

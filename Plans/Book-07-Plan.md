@@ -15,7 +15,7 @@
 
 1. **Anti-Formula Design (Return to Grounded Mortal Stakes):**
    - Book 7 completely shatters the cosmic battlefield routine by returning the story to **Planet Nova**.
-   - There are no sky-splitting cosmic armies or god-battles. The conflict is civic, psychological, and ideological: how does a modernizing mortal society cope with the revelation that its sky is an artificial cage and that infinite worlds exist beyond?
+   - There are no sky-splitting cosmic armies or cosmic battles. The conflict is civic, psychological, and ideological: how does a modernizing mortal society cope with the revelation that its sky is an artificial cage and that infinite worlds exist beyond?
 
 2. **The Inciting Crisis (The Calderis Whistleblower Leak):**
    - Wren Castellan and Professor Farrow release deep atmospheric telemetry proving that Nova's ionosphere is an artificial metaphysical quarantine.
@@ -82,7 +82,7 @@
 - **Chapter 170 — Coffee in the Faculty Lounge:**
   - Professor Farrow works late in his office, grading papers by lamplight.
   - Hobbs steps through the unlocked door in his worn coat, holding a cheap red grading pen: *"Found this in my pocket four years late, Professor. Thought you might need it."*
-  - Farrow smiles, not suspecting a god, just happy to see his brilliant former assistant; they share nostalgic memories over bitter instant coffee.
+  - Farrow smiles, not suspecting the Absolute, just happy to see his brilliant former assistant; they share nostalgic memories over bitter instant coffee.
 - **Chapter 171 — Curfew in Calderis:**
   - Registry Enforcers clad in iron-gray armor cordon off the university quadrangles, arresting student leafleters.
   - Dax and Brian watch from the rooftops; Dax's fists clench, but Brian reminds him that hurting mortal guards only validates the Registry's paranoia.
@@ -134,7 +134,7 @@
   - The shadow attempts to drive the enforcers into a panicked massacre.
 - **Chapter 183 — Light Disguised as Water:**
   - Brian steps into the open square between the armed enforcers and the terrified crowd.
-  - Rather than unveiling a cosmic god-blade, Brian channels his fluid Continuation light, projecting an expansive, shimmering dome that looks like a high-tier Tier 6 Water-Wind Jokin barrier.
+  - Rather than unveiling a cosmic sovereign blade, Brian channels his fluid Continuation light, projecting an expansive, shimmering dome that looks like a high-tier Tier 6 Water-Wind Jokin barrier.
   - The fluid light disarms shock-lances, dissolves the freezing panic, and gently soothes the injured citizens without burning a single soul.
 - **Chapter 184 — The Broadcast of the Stars:**
   - In the central clock tower, Shanli and Wren patch their telemetry array directly into the civic emergency broadcast speakers.

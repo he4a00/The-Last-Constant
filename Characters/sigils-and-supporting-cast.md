@@ -103,7 +103,7 @@ Each Sigil's world is anchored by one trusted mortal lieutenant/confidant who ma
 ### 2. Bureau of Measures Officials & Leadership
 - **Director Vance (Executive Leadership & Rift Weaponizers Head):**
   - **Tragic Origin:** A survivor of the devastating **Ashgate Incident**, where he lost his wife and young child to catastrophic, uncontrolled spatial/spiritual anomalies.
-  - **Hardline Philosophy:** Rejects reliance on 'miraculous beings,' university theorists, or benevolent gods as deadly complacency. He believes humanity must achieve sovereign, industrial mortal defense against cosmic anomalies at any cost, driving the secret project to weaponize the spatial rifts detected at Aldergrove.
+  - **Hardline Philosophy:** Rejects reliance on 'miraculous beings,' university theorists, or benevolent sovereigns as deadly complacency. He believes humanity must achieve sovereign, industrial mortal defense against cosmic anomalies at any cost, driving the secret project to weaponize the spatial rifts detected at Aldergrove.
 - **Containment Traditionalists & Operators:** Senior field inspectors, sensor analysts, and drone operators in Meridian who advocate strict quarantine and standard civic containment after Dawn erased three unmanned drones in Chapter 30.
 
 ### 3. Calderis University Faculty
