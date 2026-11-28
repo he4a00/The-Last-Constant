@@ -32,7 +32,7 @@
   - Soft-spoken and polite in daily life, but an unbreakable mountain once his boots are planted.
   - When told that Hobbs dissolved to give mortals peace, Brian honors the gift; but when he discovers Hobbs is bleeding alone in the dark, Brian fiercely rejects false peace: *"What kind of peace is bought by our brother bleeding alone in the dark? We refuse it."*
 - **The Offering of Bread:**
-  - Brian's relationship with Hobbs is defined by mortal care. Across 412 loops of gods and warriors demanding salvation, Brian was the first soul who simply sat beside Hobbs and offered him bread and tea.
+  - Brian's relationship with Hobbs is defined by mortal care. Across 412 loops of sovereigns and warriors demanding salvation, Brian was the first soul who simply sat beside Hobbs and offered him bread and tea.
 
 ---
 

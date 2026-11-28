@@ -38,8 +38,8 @@
 | **2** | **The Undethroned** *(The Demon King)* | **Ryo** (*Destruction Rune*) | [02-the-undethroned-demon-king.md](Ancients/02-the-undethroned-demon-king.md) | [02-the-obsidian-pit.md](../World/Ancient-Territories/02-the-obsidian-pit.md) |
 | **3** | **The Human** *(The Unscripted / Anomaly; Apostle: Caelum)* | **Ilyria Sorne** (*Fate Rune*) | [03-the-human.md](Ancients/03-the-human.md) | [03-the-unwritten-margin.md](../World/Ancient-Territories/03-the-unwritten-margin.md) |
 | **4** | **The Unbounded** *(Nothingness)* | **Cassian Thorne** (*Void Rune*) | [04-the-unbounded-nothingness.md](Ancients/04-the-unbounded-nothingness.md) | [04-the-borderless-drift.md](../World/Ancient-Territories/04-the-borderless-drift.md) |
-| **5** | **The Undivided** *(The Insect Lord)* | **Selwyn Vask** (*Mind Rune*) | [05-the-undivided-insect-lord.md](Ancients/05-the-undivided-insect-lord.md) | [05-the-chitin-choir.md](../World/Ancient-Territories/05-the-chitin-choir.md) |
-| **6** | **The Amalgam** *(The Slime)* | **Amyas Kell** (*Bond Rune*) | [06-the-amalgam-slime.md](Ancients/06-the-amalgam-slime.md) | [06-the-crimson-cradle.md](../World/Ancient-Territories/06-the-crimson-cradle.md) |
+| **5** | **The Undivided** *(The One Voice)* | **Selwyn Vask** (*Mind Rune*) | [05-the-undivided-insect-lord.md](Ancients/05-the-undivided-insect-lord.md) | [05-the-chitin-choir.md](../World/Ancient-Territories/05-the-chitin-choir.md) |
+| **6** | **The Amalgam** *(The Weeping Knot)* | **Amyas Kell** (*Bond Rune*) | [06-the-amalgam-slime.md](Ancients/06-the-amalgam-slime.md) | [06-the-crimson-cradle.md](../World/Ancient-Territories/06-the-crimson-cradle.md) |
 | **7** | **The Unmoved** *(The Observer — Dark Mirror of Hobbs)* | **Corvo Ashwake** (*Form Rune*) | [07-the-unmoved-observer.md](Ancients/07-the-unmoved-observer.md) | [07-the-still-horizon.md](../World/Ancient-Territories/07-the-still-horizon.md) |
 
 ---

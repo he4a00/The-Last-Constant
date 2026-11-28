@@ -2,7 +2,7 @@
 
 > **Rune:** The Rune of Bond (*Connection, Resonance, Shared Burden, Sworn Covenant*)  
 > **Title:** Bearer of the Bond Rune / Sovereign of Vael  
-> **Paired Ancient (1:1 Antithesis):** [The Amalgam (The Slime)](../Ancients/06-the-amalgam-slime.md)  
+> **Paired Ancient (1:1 Antithesis):** [The Amalgam (The Weeping Knot)](../Ancients/06-the-amalgam-slime.md)  
 > **Homeworld / Domain:** [Planet Vael](../../World/Sigil-Worlds/04-vael.md)  
 > **Mortal Soul-Echo on Nova:** [Dax Ferro](../Core/04-dax-ferro.md)
 

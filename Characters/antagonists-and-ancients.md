@@ -24,34 +24,34 @@
 
 When the **Seven Runes (`Sigils`)** were separated from **the Absolute (Hobbs)** at the end of the reincarnation loops, the universe automatically generated **Seven Ancients** as an involuntary cosmic recoil to maintain metaphysical balance:
 
-| Ancient Name | Working / Historical Alias | Opposite Rune & Bearer | Cosmic Domain & Core Manifestation |
+| Ancient Name | Canonical Honorific Title | Opposite Rune & Bearer | Active Gaze / Contamination Rule (What Happens If You Know Too Much) |
 | :--- | :--- | :--- | :--- |
-| **1. The Lord of Darkness** | *Entropy / The End* | **White Rune** (**Brian** / formerly **Okehuang**) | Embodies absolute cessation, decay of light, and entropy. Watched Nova for 41 years since Seeding Night (leaving the **"pulled stitch"** in Nova's sky seen by Hobbs in Ch. 9) and sent his fragment **Ithar** to Nova. |
-| **2. The Undethroned** | *Dragon King* / *Demon King* | **Destruction Rune** (**Ryo** / `Niang`) | Embodies tyrannical dominion and indestructible malice. Born as the cosmic recoil opposite Ryo's Destruction Rune after the Final Loop, condensing from the demonic malice that slaughtered Ryo's mother and sister. Mobilizing in **The Obsidian Pit** (Book 5). |
-| **3. The Unbounded** | *Nothingness* | **Void Rune** (**Cassian Thorne** of Umbergate) | Embodies the erasure of all boundaries, thresholds, and distinctions—consuming space rather than partitioning it. An eyeless spatial vortex. |
-| **4. The Human** | *The Unscripted / Defiance of Fate* | **Fate Rune** (**Ilyria Sorne** of Kethys; echo: **Shanli**) | Embodies chaotic, unreckonable mortal anomaly that tears through causal threads and prophecy. A ragged wanderer in a coat patched from broken timelines. |
-| **5. The Undivided** | *Insect Lord* | **Mind Rune** (**Selwyn Vask** of Ilmere) | Embodies a devouring hive-instinct that strips away individual thought, memory, and selfhood. An iridescent chittering hive-sovereign with crystalline compound eyes. |
-| **6. The Amalgam** | *Slime* | **Bond Rune** (**Amyas Kell** of Vael; echo: **Dax**) | Embodies a grotesque inversion of connection—fusing and dissolving beings into a single undifferentiated mass. A weeping biomass fusing absorbed faces. |
-| **7. The Unmoved** | *Observer* | **Form Rune** (**Corvo Ashwake** of Thessary) | Embodies absolute stagnation, petrifaction, and cold detachment—serving as a chilling **dark mirror of Hobbs's own stillness and restraint**. An impassive monolith of petrified white marble draped in chains. |
+| **1. The Lord of Darkness** | *The Quiet End / Extinguisher of Lamps* | **White Rune** (**Brian** / formerly **Okehuang**) | Speaking his true title in the dark dims every flame within a mile and draws his fragment's eye. Watched Nova for 41 years since Seeding Night and sent **Ithar**. |
+| **2. The Undethroned** | *The Iron Tyrant / Crown of Broken Necks* | **Destruction Rune** (**Ryo**) | Staring at his etched sigil fills mortal mouths with the taste of rust and turns small grudges into murder. Mobilizing in **The Obsidian Pit** (Book 5). |
+| **3. The Unbounded** | *The Mouth Without Walls* | **Void Rune** (**Cassian Thorne** of Umbergate) | Mapping its territory causes doors inside your own house to open onto nowhere. Collapses space and boundaries. |
+| **4. The Human** | *The Unwritten / Coat of Ash* | **Fate Rune** (**Ilyria Sorne** of Kethys; echo: **Shanli**) | Trying to write down or predict his next step makes ink bleed off the page and clocks skip backward. |
+| **5. The Undivided** | *The One Voice / Choir of Glass Eyes* | **Mind Rune** (**Selwyn Vask** of Ilmere) | Hearing its hum for ten seconds makes strangers finish each other's sentences in unison. |
+| **6. The Amalgam** | *The Weeping Knot / Mother of Borrowed Faces* | **Bond Rune** (**Amyas Kell** of Vael; echo: **Dax**) | Remembering a dead loved one near its stain lets it wear their exact voice and footsteps. |
+| **7. The Unmoved** | *The White Silence / The First Pillar* | **Form Rune** (**Corvo Ashwake** of Thessary) | Standing still too long in its shadow turns fingernails and breath into cold white frost-stone. |
 
 ---
 
-## 3. The Nature of the Ancients: Diplomacy, Awareness of Hobbs, and Creator Grievances (15+ Books)
+## 3. The Nature of the Ancients: Diplomacy, Awareness of Hobbs, and Creator Grievances (25+ Books)
 
 > [!IMPORTANT]
 > **Locked Author Mandate on Narrative Structure:**
 > - **The Story is NOT Just Endless War:** The conflict between the Sigils, the Ancients, and Hobbs is **a novel first, an action story second**.
-> - **Sentient Counterweights:** The Seven Ancients are not mindless monsters or simple videogame bosses to be slain sequentially. They are ancient, sentient, highly articulate cosmic entities who understand their role in the Cosmic Balance.
-> - **Diplomacy, Contact, and Treaties:** Across the grand **15+ book horizon**, there will be significant periods of **direct contact, parleys, philosophical debate, and boundary negotiations** between individual Ancients and Sigils—and even between Ancients and **Hobbs**.
+> - **Sentient Counterweights:** The Seven Ancients are not mindless monsters or simple videogame bosses to be slain sequentially. They are ancient, sentient, terrifying cosmic entities who understand their role in the Cosmic Balance.
+> - **Diplomacy, Contact, and Treaties:** Across the grand **25+ book horizon**, there will be significant periods of **direct contact, parleys, and boundary negotiations** between individual Ancients and Sigils—and even between Ancients and **Hobbs**.
 
 ### A. The Ancients' Awareness of Hobbs & The Erase Paradox (Locked Canon Ruling)
-- **Do the Ancients know what Hobbs is?** Yes. The Seven Ancients fully understand that Hobbs is the Absolute, and they are acutely aware that he possesses the raw, unvarnished omnipotence to erase them from existence with a single word or swing of Niang.
-- **Why They Dare Oppose Him (Chained by Love):** The Ancients weaponize the **Cosmic Balance Law**. They know that erasing an Ancient directly with omnipotent erasure collapses the cosmic symmetry of that concept, leaving their paired Sigil without an opposite and dissolving the mortal worlds anchored to it. They boldly maneuver and challenge him because **they know Hobbs is chained by his own love**—he will never willingly obliterate them if the collateral consequence is the annihilation of the mortal universe and the companions he bled eternity to protect.
+- **Do the Ancients know what Hobbs is?** Yes. The Seven Ancients fully understand that Hobbs is the Absolute, and they know he has the raw power to erase them with a single word or swing of `Niang`.
+- **Why They Dare Oppose Him (Chained by Love & The Beacon Law):** The Ancients weaponize both the **Cosmic Balance Law** (erasing an Ancient collapses symmetry and dissolves mortal worlds) and **The Beacon Law** (unsealing his power on Nova cracks Nova's Quarantine Seal and reveals the planet to outer predators).
 
 ### B. Severe Cosmic Shear & The Avatar Constraint (Locked Canon Ruling)
-- **Why Ancients Must Use Avatars or Vessels:** The Outer Margin boundary and inter-world seams exert colossal metaphysical shear pressure on true cosmic entities.
-- If an Ancient attempted to force their full, unpartitioned cosmic body into a mortal core realm, the immense dimensional shear would disperse and destabilize their core metaphysical density.
-- Consequently, Ancients are ontologically forced to project **condensed avatars** (such as The Undethroned in the Obsidian Pit) or possess **carefully prepared mortal/undead vessels** (such as Ithar inhabiting Astoth's corpse).
+- **Why Ancients Must Use Avatars or Vessels:** The Outer Margin boundary and inter-world seams exert immense shear pressure on true cosmic entities.
+- If an Ancient forces its full unpartitioned body into a mortal core realm, the dimensional shear tears its core apart.
+- Consequently, Ancients project **condensed avatars** (such as The Undethroned in the Obsidian Pit) or inhabit **prepared vessels** (such as Ithar inhabiting Astoth's corpse).
 
 ### C. Existential Grievances Toward Hobbs as 'Accidental Creator' (Locked Canon Ruling)
 Because the Seven Ancients were involuntarily generated the moment Hobbs separated the Seven Runes from his omnipotence, they are essentially the unintentional cosmic reflections of his system:

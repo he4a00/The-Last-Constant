@@ -1,43 +1,55 @@
-# Master Continuity Checklist for Chapter Drafting & Rewriting
+# Master Continuity & Writing Checklist (Clean Rewrite Standard)
 
-Use this pre-writing and post-writing verification checklist before drafting, rewriting, formatting, or uploading **any** chapter of ***The Last Constant*** (Books 1–25).
-
----
-
-## 1. Strict Formatting & Platform Rules
-
-- [ ] **ZERO Asterisks Policy (STRICT PLAIN TEXT):** Never use `*` or `**` for italics, bold, or emphasis in chapter prose, dialogue, internal monologues, or chapter titles. All text must be clean plain text.
-- [ ] **Word Count Threshold:** Every chapter must be **at least 1,150 words** (strictly never below 1,150; target window is **1,200–1,450 words**).
-- [ ] **Storage & Naming Standard:**
-  - Books 1–5: `Main Chapters/####_Chapter X Title.txt`
-  - Books 6–17: `Main Chapters/Book XX/####_Chapter XXX Title.txt` (and `WebNovel_Upload_Book_XX/Chapter XXX Title.md` where applicable)
-  - Books 18–25: `Main Chapters/Book XX/XXX Chapter Title.md` (clean `.md` format, no duplicate prefixes).
-- [ ] **Zero Fourth-Wall & Earth Leaks:** Never reference `Book X`, `Chapter Y`, `Act Z`, or `Saga N` in-universe. Never use Earth calendar months (`January`/`February`), Earth nationalities/languages (`Latin`, `English`, `Roman`, `Virginia`, `Welsh`, `German-silver`), or lowercase `god`/`gods`/`godhood` (always use `the Absolute`, `archons`, `sovereigns`, or rephrase).
+Use this pre-writing and post-writing verification checklist before planning, drafting, or finalizing **any** chapter of ***The Last Constant*** during the clean Chapter 1+ rewrite.
 
 ---
 
-## 2. Character & Canonical Relationship Locks
+## 1. Strict Formatting, Prose, & Naming Rules
 
-- [ ] **Hobbs is a Fellow Student Brother (NEVER a Teacher):** Hobbs is strictly the fourth student brother of the Closet Four at Calderis University—never a professor, TA, lecturer, or condescending mentor.
-- [ ] **Hobbs is a Colossal True Absolute (NEVER Weak):** Hobbs is the apex entity in existence. He possesses fathomless conceptual mass and anchors reality by sheer primordial density. He never cowers, freezes in terror, bleeds from conventional blows, or brawls with physical strikes. Any strain in Sagas 4–5 is strictly **voluntary Surgical Severance load-bearing**.
-- [ ] **The Nine Companions & Family:** Hobbs carries all Nine companions in his heart equally: **Brian, Dax, Shanli, Ryo, Cassian, Ilyria, Selwyn, Amyas, and Corvo** (along with Brian's mother **Adaeze**, Brian's younger sister **Kesi**, and Dax & Sena's toddler son **Sean**).
-- [ ] **Brian's Clear-Water Soul:** Brian's soul originates from the single Peaceful Loop. He carries zero knots of ego. His White Rune governs Continuation and alignment; he walks through `Niang`'s stillness with zero friction because he matches Hobbs's frequency.
-- [ ] **The Closet Four Brotherhood:** The bond between Hobbs, Brian, Dax, and Shanli is sacred and grounded in their **four years** (never "nine years") living and studying together at Calderis.
+- [ ] **ZERO Asterisks Policy (STRICT PLAIN TEXT):** Never use `*`, `**`, or `***` for italics, bold, emphasis, or scene breaks in chapter prose, dialogue, internal monologue, or chapter titles. Use clean plain text and blank lines for scene breaks.
+- [ ] **Word Count Floor:** Every chapter must be **at least 1,150 words** (target window: **1,200–1,450 words**).
+- [ ] **Unified Chapter File Standard (ALL BOOKS):**
+  - Save all rewritten chapters as Markdown in `Main Chapters/Book XX/### Chapter Title.md` (e.g., `Main Chapters/Book 01/001 The Weight of Ordinary Days.md`).
+  - Never use `.txt` or duplicate number prefixes (`0001_Chapter 1`).
+- [ ] **Simple Words, Heavy Things (Readability Lock):**
+  - Keep vocabulary **smooth, clear, and concrete**. Ban dense academic or sci-fi jargon in story prose (*ontological, axiomatic, mnemonic, epistemic, conceptual density, microvolts, kilocycles*).
+  - Convey dread and cosmic scale through physical, sharp details — not thesaurus prose.
+- [ ] **Zero Fourth-Wall, Earth, & Forbidden-Term Leaks:**
+  - Never reference `Book X`, `Chapter Y`, `Act Z`, or `Saga N` in-universe.
+  - Never use Earth months (`January`/`February`), Earth nationalities/languages (`Latin`, `English`, `Roman`, `Virginia`, `Welsh`), or the word `god`/`gods`/`godhood`/`demigod` (always use `the Absolute`, `archons`, `sovereigns`, or rephrase).
 
 ---
 
-## 3. Metaphysical, Power, & Fight Mechanics
+## 2. Character & Relationship Locks
 
-- [ ] **Canonical Seven Runes Only:** White/Continuation (Brian), Destruction (Ryo), Void (Cassian), Fate (Ilyria), Mind (Selwyn), Bond (Amyas), and Form (Corvo). Never invent extra Runes (`Iron`, `Shadow`, `Severance`, `Penetration`, `Life`, `Truth`, `Eight Runes`, `foundation rune`).
+- [ ] **Hobbs is a Fellow Student Brother (NEVER a Teacher):** Hobbs is strictly the fourth 20-year-old student brother of the Closet Four at Calderis University — never a professor, TA, lecturer, or 70-year-old carpenter.
+- [ ] **Hobbs is a True Absolute (NEVER Weak, NEVER Brawls):** Hobbs does not suffer mortal organ failure, bleed from ordinary blows, or brawl with fists/baton-spins. Any strain he endures in Sagas 4–5 is strictly **voluntary Surgical Severance load-bearing** (holding fragile worlds together without detonating them).
+- [ ] **The Beacon Law (Why Hobbs Holds Back on Nova):** Every time Hobbs unseals even a fraction of his true power on Nova, it **cracks Nova's Quarantine Seal** and sends a silent beacon into the dark between worlds, shortening how long Nova stays hidden from the Seven Ancients and outer predators.
+- [ ] **Real Mortality & Permanent Scars:** There is **no** "100% survival guarantee." Allies, mentors, Lieutenants, cities, and major figures can die or suffer permanent, unfixable loss.
+- [ ] **The Closet Four & Family Continuity:**
+  - **Four years** at Calderis (never "nine years").
+  - **Brian Okafor-Lindqvist** (Clear-Water Soul from the Peaceful Loop; mother **Adaeze**; younger sister **Kesi**).
+  - **Shanli Okoro-Venn** (never "Shanli Corin"; mortal soul-echo of Fate).
+  - **Dax Ferro** (20-year-old student brother in Book 1; mortal soul-echo of Bond; future son **Sean** with **Sena**).
+  - **Six Sigils:** Ryo (Destruction), Cassian Thorne (Void), Ilyria Sorne (Fate), Selwyn Vask (Mind), Amyas Kell (Bond), Corvo Ashwake (Form).
+
+---
+
+## 3. World, Power System, & Combat Rules
+
+- [ ] **Canonical Seven Runes Only:** White/Continuation (Brian), Destruction (Ryo), Void (Cassian), Fate (Ilyria), Mind (Selwyn), Bond (Amyas), Form (Corvo). Never invent extra Runes (`Iron`, `Shadow`, `Severance`, `Penetration`, `Life`, `Truth`, `Eight Runes`, `foundation rune`).
+- [ ] **Every Power Has a Price (Flaws & Hollowing):**
+  - Nova Jokins risk **Hollowing** when overdrawn.
+  - Seeding-Night **Remnants** (Grade I–IV relics) obey strict **Laws & Prices**.
+  - Every one of the **Seven Runes** carries its locked Flaw (Brian's White Rune = *The Unpaid Debt*; Ryo = *Gray Drift*; Cassian = *The Slip*; Ilyria/Shanli = *Causal Recoil*; Selwyn = *The Crowd*; Amyas/Dax = *Shared Wound*; Corvo = *Shape-Drift*).
+- [ ] **Active Ancient Dread:** Never use old placeholder names (*Slime*, *Insect Lord*, *Dragon King*). Respect each Ancient's **Gaze / Contamination Rule** — speaking their true title or knowing too much attracts danger.
 - [ ] **`Niang` & `Reng` Separation:** `Niang` is strictly Hobbs's Destruction-concept blade (never a crowbar, surveyor's multi-tool, or mortal professor). `Reng` is strictly Okehuang's martial art (never a physical sword).
-- [ ] **Strict Tier 0–3 Scaling:** Tier 3 Nova Jokin artillery and Tier 2 Soul-Echoes (`Dax`, `Shanli`) cannot solo-shatter Tier 1 Ancient avatars or cosmic structures without explicit Tier 1 Sigil co-anchoring or Rune-infused ordinance.
-- [ ] **Decoupled Temporal Dilation:**
-  - `3,000–5,000` subjective years for Hobbs inside the World of Scattered Stories equals **exactly 3 to 5 years** on Nova (never `1:1` and never `40 mortal years`).
-  - When the expedition sets out in Book 21, the mortals on Nova are ~24–25 years old in their prime.
-- [ ] **Sovereign Combat vs. Mortal Warfare (NO Mid-Fight Monologues):**
-  - True Absolutes do not brawl with conventional physical strikes; they assert ontological definitions, conceptual rest (Stillness), and boundary laws.
-  - The Four Sovereigns are corrupted Primordial Watchers, not True Absolutes; their authority crumples before unsealed `Niang`.
-  - **Ban mid-fight monologues** while blades are inches apart or armies stand frozen. Philosophical debate happens *before* impact or *after* resolution.
-- [ ] **The Surgical Severance Principle:** Hobbs never detonates an enemy or universe if innocent living shards are grafted into it; he endures solitary load-bearing to sever connections cleanly and protect all life.
-- [ ] **Working-Class Sensory Texture (Throttled):** Ground chapters in tangible mortal details (boiled chicory root tea, dented tin kettles, crackling willow smoke, caraway bread, bone needles, coarse silver-waxed thread, grey Calderis wool), but limit repeated Harrow Street callbacks to **1–2 earned emotional beats per book**.
-- [ ] **Macro-Canon Lock (The First Architect & Nova's Birth):** Hobbs's Final Awakening (restoring his primordial memories as the First Architect) is strictly locked for a **future saga** (does not occur in Sagas 4 or 5; only unsolved hints appear). Nova was wept into existence **after Loop 412** (41 years ago).
+- [ ] **Strict Tier 0–3 Scaling:** Tier 3 Nova Jokins and Tier 2 Soul-Echoes (`Dax`, `Shanli`) cannot solo-defeat Tier 1 Ancient avatars without Tier 1 Sigil co-anchoring or Rune-infused means.
+- [ ] **Rule-Based Combat & Mystery-First Pacing:**
+  - **Ban mid-fight monologues.** Philosophy belongs *before* the strike or *after* the dust settles.
+  - Withhold lore so readers piece it together through clues, Remnants, Bureau files, and torn pages of *The White King's War*.
+  - Limit Harrow Street cozy callbacks (tea, porridge, bread, Farrow's midterm) to **1–2 earned beats per book**.
+- [ ] **Timeline & Macro-Canon Locks:**
+  - **Nova's Birth:** Wept into existence **after Loop 412** (41 years before Chapter 1).
+  - **Temporal Dilation (Sagas 4–5):** `3,000–5,000` subjective years on the Mirror Floor = **3 to 5 years** on Nova (never `1:1` and never `40 mortal years`).
+  - **First Architect Lock:** Hobbs's full primordial memories as the First Architect stay **strictly sealed through Saga 5** (only unsolved hints appear).

@@ -32,14 +32,14 @@ Above all individual worlds and their local power systems stands a single cosmic
    - Six of the Runes are held by his six recurring companions (across five other worlds, plus Ryo, bearer of the Destruction Rune). The **Seventh Rune (the White Rune)**—representing life, purity, and continuation—belonged to **Okehuang** and settled on **Nova** 41 years ago into the soul of **Brian Okafor-Lindqvist** (born of the anomalous, peaceful loop chronicled in *Book Four — An Ordinary Peace*).
 
 3. **The Seven Ancients (Cosmic Counterweights):**
-   - When the Seven Runes were separated from the Absolute, the universe automatically generated **Seven Ancients**—primordial, self-aware cosmic counterweights, each the exact 1:1 antithesis of one Rune:
-     1. **The White Rune** (Life / Purity / Continuation) $\leftrightarrow$ **The Lord of Darkness** (Entropy / The End; fragment: **Ithar**)
-     2. **The Destruction Rune** (Erasure / Judgment / Finality) $\leftrightarrow$ **The Undethroned** (Working name: *Dragon King* / *Demon King*)
-     3. **The Void Rune** (Boundaries / Absence / Concealment) $\leftrightarrow$ **The Unbounded** (Working name: *Nothingness*)
-     4. **The Fate Rune** (Threads / Causality / Prophecy) $\leftrightarrow$ **The Human**
-     5. **The Mind Rune** (Will / Thought / Memory) $\leftrightarrow$ **The Undivided** (Working name: *Insect Lord*)
-     6. **The Bond Rune** (Connection / Resonance / Sacrifice) $\leftrightarrow$ **The Amalgam** (Working name: *Slime*)
-     7. **The Form Rune** (Transmutation / Growth / Decay) $\leftrightarrow$ **The Unmoved** (Working name: *Observer*—a dark mirror of Hobbs's own stillness and restraint)
+   - When the Seven Runes were separated from the Absolute, the universe automatically generated **Seven Ancients**—primordial, self-aware cosmic counterweights, each the exact 1:1 antithesis of one Rune, carrying active **Gaze / Contamination Rules**:
+     1. **The White Rune** (Life / Purity / Continuation) $\leftrightarrow$ **The Lord of Darkness** (*The Quiet End / Extinguisher of Lamps*; fragment: **Ithar**)
+     2. **The Destruction Rune** (Erasure / Judgment / Finality) $\leftrightarrow$ **The Undethroned** (*The Iron Tyrant / Crown of Broken Necks*)
+     3. **The Void Rune** (Boundaries / Absence / Concealment) $\leftrightarrow$ **The Unbounded** (*The Mouth Without Walls*)
+     4. **The Fate Rune** (Threads / Causality / Prophecy) $\leftrightarrow$ **The Human** (*The Unwritten / Coat of Ash*)
+     5. **The Mind Rune** (Will / Thought / Memory) $\leftrightarrow$ **The Undivided** (*The One Voice / Choir of Glass Eyes*)
+     6. **The Bond Rune** (Connection / Resonance / Sacrifice) $\leftrightarrow$ **The Amalgam** (*The Weeping Knot / Mother of Borrowed Faces*)
+     7. **The Form Rune** (Transmutation / Growth / Decay) $\leftrightarrow$ **The Unmoved** (*The White Silence / The First Pillar*)
 
 ---
 

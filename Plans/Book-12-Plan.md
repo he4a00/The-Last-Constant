@@ -135,7 +135,7 @@
 
 ---
 
-### Act V: The Embrace of the Broken God (Chapters 326–330)
+### Act V: The Embrace of the Broken Sovereign (Chapters 326–330)
 *Theme: Confronting Hobbs's grief, the triumph of forgiveness, and stepping into the Origin Convergence.*
 
 - **Chapter 326 — The Phantom of the Final Loop:**

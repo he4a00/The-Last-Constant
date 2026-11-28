@@ -47,33 +47,48 @@ Each Sigil's world is anchored by a trusted mortal second-in-command:
   - **Dynamic with Hobbs (Disarmed Reverence — Locked Canon Ruling):** While mortal lieutenants initially approach the Absolute with trembling cosmic terror, Hobbs's disarming habit of sitting cross-legged on the floor, sharing plain bread, asking about local wheat harvests, and speaking in an unassuming rustic cadence rapidly melts their dread into fierce, protective devotion.
   - **Inter-Realm Commerce & Currency (Locked Canon Ruling):** Trade across the Sigil worlds is facilitated through the barter of sovereign raw elements (such as Vael's magnetic red-quartz, Thessary's mutable meteoric iron, and Umbergate's acoustic slate) alongside standardized **acoustic slate scrip** minted in Umbergate and backed by the collective grain reserves of the Concord.
 
+- **The Six Worlds — Rival Factions & Local Taboos (LOCKED):**
+  - **Kethys (Fate — Ilyria):** *The Grand Scriptorium* vs. **The Blank-Page Rebels** (burn Milestone Clauses to save doomed children). *Taboo:* Never speak your full name twice on the Pale Steppe, or a Clause can bind it.
+  - **Umbergate (Void — Cassian):** *The Silent Marches* vs. **The Faceless Guild** (assassins who cut their own names out of memory). *Taboo:* Never open a door that was not standing there yesterday.
+  - **Ilmere (Mind — Selwyn):** *Sea of Echoes Archons* vs. **The Quietists** (wear lead-lined crowns to sever themselves from the shared mind). *Taboo:* Never fall asleep beside open mirror-water.
+  - **Vael (Bond — Amyas):** *The Resonant Citadel* vs. **The Broken-Oath Exiles** (outcasts whose snapped covenants turned into infectious grief-tethers). *Taboo:* Never swear a binding oath beneath a red moon.
+  - **Thessary (Form — Corvo):** *The Kiln-Lords* vs. **The Still-Bone Cult** (inject pale stone into their veins to stop changing; secretly groomed by The Unmoved). *Taboo:* Never wear another person's shed skin.
+  - **The Red World of Chaos (Destruction — Ryo):** *The Ash-Citadel* vs. **The Cinder-Scavengers** (warlords harvesting cooled erasure-slag from Ryo's old battlefields to forge cursed blades). *Taboo:* Never pick up a weapon that casts no shadow.
+
 ---
 
 ## 2. Remnants of the White King's Court (Okehuang's World)
 
-- **King Okehuang ("White"):** The former White King who ruled for 300 years; resides within Brian's White Rune and steps onto the physical plane in Book 5 to dissolve `Reng` and pass the mantle with profound protective pride.
+- **King Okehuang ("White"):** The former White King who ruled for 300 years; resides within Brian's White Rune and steps onto the physical plane in Book 5 to pass the mantle.
 - **Vit:** Grandmaster of `Reng`; kinetic compression and shockwave fists.
 - **Dawn:** Blind spatial swordsman; spatial severance and coordinate erasure.
-- **Astoth:** Purified Arch-Mage of Vareth; tactical rear-guard barrier caster.
+- **Astoth:** Purified Arch-Mage of Vareth; tactical barrier caster.
 - **Fallen Figures:** Elara (third Guardian; sacrificed life for the dragon Rhae), Kael & Vess (Elara's parents), and Rhae (ancient dragon bonded to Okehuang).
 
 ---
 
-## 3. Institutions on Planet Nova (Nation of Aurence)
+## 3. Institutions & Secret Orders on Planet Nova
 
 ### A. The Bureau of Measures & Internal Schism
-Meridian's governmental agency responsible for registering Jokin tiers, monitoring spatial anomalies, and enforcing public safety.
-- **The Internal Rift & Director Vance's Origin:** The Bureau is secretly fracturing into two hostile ideological factions:
-  1. **The Rift Weaponizers (Led by Director Vance):** A clandestine faction within executive leadership seeking to harness and weaponize the residual inter-dimensional rift energy detected at the Aldergrove Preserve to create sovereign mortal defense systems that can withstand cosmic beings.
-     - **Vance's Origin & Motivation:** Vance is a tragic survivor of the **Ashgate Incident**, where he lost his wife and young child when uncontrollable spatial/spiritual anomalies flared. He firmly believes that trusting 'miraculous beings,' university theorists, or benevolent sovereigns is suicidal complacency. He will achieve absolute, autonomous mortal defense for Aurence at any moral or material cost.
-  2. **The Containment Traditionalists:** Senior field inspectors and security directors who demand total quarantine and strict suppression of anomalous dimensional phenomena under standard civic law.
-- **Wren Castellan in the Crossfire:** Brilliant student prodigy within the Bureau's research division whose forensic discovery of otherworldly limestone residues places him directly between Vance's weaponizers and the traditionalists.
+Meridian's governmental agency responsible for registering Jokin tiers, locking away Seeding-Night Remnants (Grade I–IV), monitoring spatial anomalies, and enforcing public safety.
+- **The Internal Rift & Director Vance's Origin:**
+  1. **The Rift Weaponizers (Led by Director Vance):** A clandestine faction harvesting Seeding-Night Remnants and Aldergrove seam-energy to build mortal weapons capable of withstanding cosmic entities. Vance lost his wife and young child in the **Ashgate Incident** and will secure mortal defense at any moral cost.
+  2. **The Containment Traditionalists:** Senior field inspectors demanding total quarantine and suppression of anomalies under civic law.
+- **Wren Castellan in the Crossfire:** Brilliant Bureau researcher whose forensic work on Aldergrove limestone and Remnant telemetry places him directly between Vance's weaponizers and the traditionalists.
 
-### B. Calderis University & Institutional Cold War with the Bureau (Locked Canon Ruling)
+### B. Calderis University & Institutional Cold War with the Bureau
 - **The North & South Quadrangles:** Primary academic campus in Meridian.
-- **The Proving Commission:** Oversees collegiate combat Jokin tournaments (**The Calderis Proving**).
-- **The Library (Third Floor):** Site of the wooden box where Hobbs anonymously placed chapters of *The White King's War* for four years.
-- **Faculty & Leadership:** Professor Farrow (history lecturer) and Dean Marchetti.
-- **Tense Cold War with Director Vance's Bureau:**
-  - Dean Marchetti and the senior faculty fiercely uphold academic sovereignty and student civil liberties.
-  - They actively oppose and block Director Vance's operatives from conducting covert Jokin genetic screenings, forced recruitment sweeps, or classified dimensional experiments on campus grounds, viewing the Bureau's escalating weaponization drive as an authoritarian threat to civilian education.
+- **The Proving Commission:** Oversees collegiate Jokin tournaments (**The Calderis Proving**).
+- **The Library (Third Floor & Sealed Basement):** Third floor holds the wooden box where Hobbs anonymously placed chapters of *The White King's War* for four years; the sealed basement vault holds early Seeding-Night records and **The Fifth-Floor Bell** (Grade I Remnant).
+- **Faculty & Leadership:** Professor Farrow (history lecturer) and Dean Marchetti, who actively block Vance's covert campus screenings and Remnant sweeps.
+
+### C. Ostrava's *Kepel Vasha* & The Free-Bands
+- **Kepel Vasha:** Rigid Ostravan spiritual order enforcing the Five Bands to bind Jokins and prevent **Hollowing**.
+- **The Free-Bands:** Underground Ostravan smugglers and unbound practitioners (Mira Kessler's background) who traffic Seeding-Night Remnants across Aurence's borders.
+
+### D. The Margin Readers *(Secret Society — Active from Book 1)*
+- A small, paranoid underground circle of archivists, rogue historians, and ex-Bureau analysts who discovered that *The White King's War* matches classified Seeding-Night radiation data and dead-language fragments.
+- They do **not** know Hobbs wrote it — they believe the manuscript is a leak or prophecy from another world, and they are quietly hunting its anonymous author from Book 1 onward.
+
+### E. The Quiet Clinic *(Early Shroud Foothold — Active from Book 1)*
+- A spotless free medical clinic in Meridian's poorer river wards run by soft-spoken healers — secretly an early cell of the Lord of Darkness's *Apostles of the Shroud*, quietly collecting desperate Hollowed Jokin users.

@@ -63,7 +63,7 @@
   - Brian, Shanli, Dax, and Hobbs arrive through the Mind Door.
   - Dax feels a strange, dull pressure behind his temples; Shanli immediately pulls out her fountain pen and notebook to ground her thoughts.
   - Brian observes that the pristine glass streets are unnaturally quiet: no one argues, no one laughs, and no one walks fast.
-- **Chapter 223 — The Chessboard of the Lonely God:**
+- **Chapter 223 — The Chessboard of the Lonely Sovereign:**
   - Hobbs sits across from Selwyn over a carved crystal chessboard in the High Tower.
   - Hobbs confesses the heavy truth: in loop forty-seven, after watching Ryo, Ilyria, and Cassian die for the fourth time in a month, Hobbs sat on a hill wishing he could erase every mind's borders so no one would ever weep in an empty room again.
   - Selwyn replies softly: *"And yet you chose to let them weep, Hobbs. Because you knew love cannot exist without the border of the self."*
