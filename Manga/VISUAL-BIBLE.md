@@ -1,6 +1,7 @@
 # Visual Bible & Production Order — *The Last Constant* (B&W Seinen Manga)
 
 > **Locked Art Style:** Authentic, hand-inked **Japanese Seinen Black-and-White Manga** (*Monster*, *Tokyo Ghoul*, *Vagabond* aesthetic).
+> **Locked Reading Order:** **Right-to-Left, Top-to-Bottom** (authentic Japanese manga page flow — odd pages on the left, even pages on the right; dramatic page-turn reveals land on left-hand odd pages!).
 > **Anti-AI-Look Rules:** Raw G-pen / dip-pen ink linework, natural paper grain, organic hand-drawn crosshatching, classic monochrome screentones, high-contrast ink blacks, natural anatomical proportions, **zero glossy/airbrushed digital shading**, **zero neon glow**.
 
 ---

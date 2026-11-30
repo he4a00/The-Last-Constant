@@ -2,7 +2,7 @@
 
 - **Source of Truth:** `Main Chapters/Book 01/001 The Weight of Ordinary Days.md` (100% faithful — zero invented plot beats, zero dropped dialogue)
 - **Locked Art Style:** Raw, hand-inked **Black & White Japanese Seinen Manga** (*Monster* / *Tokyo Ghoul* / *Vagabond* G-pen ink, natural paper grain, organic crosshatching, classic monochrome screentones, zero AI gloss)
-- **Reading Order:** Left-to-Right, Top-to-Bottom *(confirm with author if Right-to-Left Japanese layout is preferred before final lettering)*
+- **Reading Order:** **Right-to-Left, Top-to-Bottom** (authentic Japanese manga layout — panels read right-to-left across each tier; speech bubbles read right-to-left; dramatic Page 13 three-line mark reveal lands cleanly on a Japanese left-hand page turn!)
 - **Scope:** **14 Pages | 62 Connected Panels** (true manga continuity — every panel flows visually and narratively into the next)
 - **Prerequisite:** Complete **Phase 1 Character Model Sheets** (`hobbs_ref.jpg` + `hobbs_expressions.jpg`, `brian_ref.jpg` + `brian_expressions.jpg`, `shanli_ref.jpg` + `shanli_expressions.jpg`, `dax_ref.jpg` + `dax_expressions.jpg`) before drawing Page 1.
 
