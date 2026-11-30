@@ -23,19 +23,19 @@
 
 ## 2. Book 1 Character Model Sheet Roster (All Light/Fair-Skinned Core Cast)
 
-### Tier A — The Closet Four (Build First)
+### Tier A — The Closet Four (Build First — Synced with Archive & Character Profiles)
 1. **Hobbs**
    - `hobbs_ref.jpg` (Turnaround: **DONE**) | `hobbs_expressions.jpg` (Expressions & Poses: **QUEUED**)
-   - 20yo fourth-year student, fair skin, tousled black hair, calm tired unreadable dark eyes, worn ankle-length gray wool overcoat (hands in pockets), black crewneck sweater, dark trousers.
+   - 20yo fourth-year student, fair skin, lean average build, **dark slightly untidy hair**, **calm dark eyes that rarely blink when startled**, worn ankle-length gray wool overcoat (hands tucked deep in pockets, neat cuff stitches from Ch. 5), black crewneck sweater, dark trousers.
 2. **Brian Okafor-Lindqvist**
    - `brian_ref.jpg` (**QUEUED**) | `brian_expressions.jpg` (**QUEUED**)
-   - 20yo fourth-year student, fair skin, sturdy craftsman's shoulders, short neat wavy dark-blond/light-brown hair, warm steady eyes, faded canvas work jacket over textured light knit sweater, scuffed leather boots.
+   - 20yo fourth-year student, **fair/light skin**, **tall, broad-shouldered**, warm open face, **steady brown eyes that crinkle at the corners when he laughs**, calloused craftsman's hands, faded slate-blue canvas jacket over textured light knit sweater, scuffed leather boots.
 3. **Shanli Okoro-Venn**
    - `shanli_ref.jpg` (**QUEUED**) | `shanli_expressions.jpg` (**QUEUED**)
-   - 20yo fourth-year student, fair skin, slim sharp posture, straight dark hair pinned up neatly with a wooden/brass pencil, keen analytical eyes, tailored dark wool blazer over crisp white collared shirt, leather satchel & notebook.
+   - 20yo fourth-year student, **fair/light skin**, slim fierce upright posture, **dark hair wound into a neat practical coil pinned with a silver stylus / brass pencil**, **sharp attentive dark eyes**, **habitually crosses her arms when analyzing**, tailored dark wool blazer over crisp white collared shirt, leather satchel packed with notebooks and fountain pens.
 4. **Dax Ferro**
    - `dax_ref.jpg` (**QUEUED**) | `dax_expressions.jpg` (**QUEUED**)
-   - 20yo fourth-year student, fair skin, tall broad-shouldered athletic build, messy dark-brown hair, bold grin, rolled-sleeve heavy work jacket over dark henley, **white cloth drill tape on RIGHT hand knuckles only**.
+   - 20yo fourth-year student, **fair/light skin**, tall **broad-shouldered** athletic build, messy dark-brown hair, expressive face shifting from boisterous grin to protective ferocity, **unbuttoned heavy rolled-sleeve combat/work jacket** over dark henley, **scarred knuckles with white cloth drill tape on RIGHT hand only** (crackling static sparks in combat).
 
 ### Tier B — Book 1 Supporting Cast & Antagonists (Build Second)
 5. **Mira Kessler** — Sharp pragmatic fourth-year, Ostravan discipline, **worn leather wrist guards**, dark cropped coat.
