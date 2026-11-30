@@ -1,39 +1,54 @@
-# Visual Bible — *The Last Constant* (Black & White Seinen Manga)
+# Visual Bible & Production Order — *The Last Constant* (B&W Seinen Manga)
 
 > **Locked Art Style:** Authentic, hand-inked **Japanese Seinen Black-and-White Manga** (*Monster*, *Tokyo Ghoul*, *Vagabond* aesthetic).
-> **Anti-AI-Look Rules:** Raw G-pen / dip-pen ink linework, slight natural paper grain, organic hand-drawn crosshatching, classic monochrome screentones, high-contrast ink blacks, natural anatomical proportions, **zero glossy/airbrushed digital shading**, **zero neon glow**.
+> **Anti-AI-Look Rules:** Raw G-pen / dip-pen ink linework, natural paper grain, organic hand-drawn crosshatching, classic monochrome screentones, high-contrast ink blacks, natural anatomical proportions, **zero glossy/airbrushed digital shading**, **zero neon glow**.
 
 ---
 
-## 1. Locked Character Designs (Closet Four — Book 1)
+## 1. Strict 3-Phase Studio Production Order (LOCKED)
 
-All four core university students have **light/fair skin** and distinct silhouettes, hair, faces, and coats so they read cleanly in pure black-and-white ink:
+**NEVER draw manga chapters before Phase 1 is complete.**
 
-1. **Hobbs (`Manga/assets/characters/hobbs_ref.jpg` — LOCKED):**
-   - 20yo fourth-year student, lean average build, fair skin, slightly tousled black hair, calm tired unreadable dark eyes.
-   - Worn ankle-length gray wool overcoat (lightly scuffed hem, Adaeze's neat cuff stitches from Ch. 5), plain black crewneck sweater, dark trousers, hands tucked deep in coat pockets.
-
-2. **Brian Okafor-Lindqvist *(Sheet queued for generation)*:**
-   - 20yo fourth-year student, sturdy craftsman's shoulders, fair/light skin, short neat wavy dark-blond/light-brown hair, warm steady eyes, honest grounded face.
-   - Faded canvas work jacket over a textured light knit sweater, dark work trousers, scuffed leather boots.
-
-3. **Shanli Okoro-Venn *(Sheet queued for generation)*:**
-   - 20yo fourth-year student, slim sharp posture, fair/light skin, dark straight hair pinned up neatly in a bun with a wooden/brass pencil, keen analytical eyes.
-   - Tailored dark wool blazer over a crisp white collared shirt, dark trousers, leather satchel strap across her shoulder, small leather notebook and fountain pen.
-
-4. **Dax Ferro *(Sheet queued for generation)*:**
-   - 20yo fourth-year student, tall broad-shouldered athletic build, fair/light skin, messy dark-brown hair, expressive bold grin.
-   - Heavy rolled-sleeve work jacket over a dark henley shirt, work trousers, **white cloth drill tape wrapped around his RIGHT hand knuckles only** (left hand bare).
+1. **Phase 1 — Full Character Model Sheets (*Settei*):**
+   - For every core & recurring Book 1 character, generate **two** locked B&W Seinen sheets:
+     - **Turnaround Sheet:** Full-body Front, Side, 3/4, and Back views + exact outfit/prop locks.
+     - **Expression & Pose Sheet:** 6–8 core expressions (calm, amused, tense, angry, exhausted, focused) + signature action/everyday poses.
+2. **Phase 2 — Key Props & Locations Sheets:**
+   - **Props:** Unmarked pine box + three-line Margin Readers mark, *The Ashgate Lantern*, twelve-foot White Stone pillar, Bureau lead containment van.
+   - **Locations:** Meridian wet tram street, Calderis North Quadrangle & third-floor library, Harrow Street porch, The Pale Quarry, The Quiet Clinic cellar.
+3. **Phase 3 — Storyboard & Chapter Page Production:**
+   - Adapt Book 1 (`Main Chapters/Book 01/001`–`024`) chapter by chapter using the locked Character & Prop Model Sheets as visual references for 100% consistency.
 
 ---
 
-## 2. Prompt Template (To Keep Every Panel Looking Hand-Inked & Natural)
+## 2. Book 1 Character Model Sheet Roster (All Light/Fair-Skinned Core Cast)
 
-> *"Authentic 1990s–2010s Japanese seinen black-and-white print manga illustration, Naoki Urasawa Monster and Takehiko Inoue ink style, raw G-pen dip-pen linework on slightly textured off-white manga paper, organic hand-drawn crosshatching, classic monochrome dot screentones, dramatic deep ink shadows, natural human expressions and lived-in clothing folds, zero glossy digital rendering, zero airbrush, pure black-and-white ink, no text, no speech bubbles."*
+### Tier A — The Closet Four (Build First)
+1. **Hobbs**
+   - `hobbs_ref.jpg` (Turnaround: **DONE**) | `hobbs_expressions.jpg` (Expressions & Poses: **QUEUED**)
+   - 20yo fourth-year student, fair skin, tousled black hair, calm tired unreadable dark eyes, worn ankle-length gray wool overcoat (hands in pockets), black crewneck sweater, dark trousers.
+2. **Brian Okafor-Lindqvist**
+   - `brian_ref.jpg` (**QUEUED**) | `brian_expressions.jpg` (**QUEUED**)
+   - 20yo fourth-year student, fair skin, sturdy craftsman's shoulders, short neat wavy dark-blond/light-brown hair, warm steady eyes, faded canvas work jacket over textured light knit sweater, scuffed leather boots.
+3. **Shanli Okoro-Venn**
+   - `shanli_ref.jpg` (**QUEUED**) | `shanli_expressions.jpg` (**QUEUED**)
+   - 20yo fourth-year student, fair skin, slim sharp posture, straight dark hair pinned up neatly with a wooden/brass pencil, keen analytical eyes, tailored dark wool blazer over crisp white collared shirt, leather satchel & notebook.
+4. **Dax Ferro**
+   - `dax_ref.jpg` (**QUEUED**) | `dax_expressions.jpg` (**QUEUED**)
+   - 20yo fourth-year student, fair skin, tall broad-shouldered athletic build, messy dark-brown hair, bold grin, rolled-sleeve heavy work jacket over dark henley, **white cloth drill tape on RIGHT hand knuckles only**.
+
+### Tier B — Book 1 Supporting Cast & Antagonists (Build Second)
+5. **Mira Kessler** — Sharp pragmatic fourth-year, Ostravan discipline, **worn leather wrist guards**, dark cropped coat.
+6. **Corwin Mercer** — Steady observant fourth-year, practical layered field vest, calm eyes.
+7. **Alden Vane** — Gaunt late-40s former Senior Bureau Archivist, iron-gray cropped hair, **two pale glass-burn scars across his LEFT knuckles**, long dark coat.
+8. **Director Vance** — Severe Bureau executive, sharp-cut slate uniform coat, cold haunted eyes.
+9. **Wren Castellan** — Nervous, brilliant young Bureau researcher, spectacles/messy coat, brass-latched core case & pocket compass dial.
+10. **Dean Marchetti** — Broad, iron-haired woman in her late fifties, dignified academic coat.
+11. **Adaeze & Kesi (9yo)** — Brian's warm, steady mother and bright nine-year-old younger sister.
+12. **Vit & Dawn (Ch. 24 Cliffhanger)** — Towering battle-scarred warrior in cracked white-and-iron mail (`Vit`) and lean blind swordsman with pale cloth bound across his eyes (`Dawn`).
 
 ---
 
-## 3. Production Status
-- `hobbs_ref.jpg` — **LOCKED** (authentic B&W seinen ink sheet).
-- `Book 01/Chapter 01/pilot_page_01.jpg` — **LOCKED** (4-panel B&W test page verified against `hobbs_ref.jpg`).
-- **Next:** Generate matching B&W Seinen Manga character sheets for **Brian**, **Shanli**, and **Dax** (light-skinned, natural hand-inked style), then produce Chapter 1 pages cleanly.
+## 3. Master B&W Seinen Prompt Lock (Anti-AI-Look)
+
+> *"Authentic 1990s–2010s Japanese seinen black-and-white print manga model sheet (settei), Naoki Urasawa Monster and Takehiko Inoue ink style, raw G-pen dip-pen linework on clean white manga paper, organic hand-drawn crosshatching, classic monochrome screentones, natural human proportions and expressions, lived-in clothing folds, zero glossy digital rendering, zero airbrush, pure black-and-white ink, no text, no watermarks."*
