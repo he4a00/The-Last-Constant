@@ -24,18 +24,18 @@
 
 ## 2. Book 1 Character Model Sheet Roster (All Light/Fair-Skinned Core Cast)
 
-### Tier A — The Closet Four (Build First — Synced with Archive & Character Profiles)
+### Tier A — The Closet Four (**ALL 8 SHEETS COMPLETE & LOCKED**)
 1. **Hobbs**
-   - `hobbs_ref.jpg` (Turnaround: **DONE**) | `hobbs_expressions.jpg` (Expressions & Poses: **QUEUED**)
+   - `hobbs_ref.jpg` (**DONE**) | `hobbs_expressions.jpg` (**DONE**)
    - 20yo fourth-year student, fair skin, lean average build, **dark slightly untidy hair**, **calm dark eyes that rarely blink when startled**, worn ankle-length gray wool overcoat (hands tucked deep in pockets, neat cuff stitches from Ch. 5), black crewneck sweater, dark trousers.
 2. **Brian Okafor-Lindqvist**
-   - `brian_ref.jpg` (**QUEUED**) | `brian_expressions.jpg` (**QUEUED**)
-   - 20yo fourth-year student, **fair/light skin**, **tall, broad-shouldered**, warm open face, **steady brown eyes that crinkle at the corners when he laughs**, calloused craftsman's hands, faded slate-blue canvas jacket over textured light knit sweater, scuffed leather boots.
+   - `brian_ref.jpg` (**DONE**) | `brian_expressions.jpg` (**DONE**)
+   - 20yo fourth-year student, **fair/light skin**, **tall, broad-shouldered**, warm open face, **steady brown eyes that crinkle at the corners when he laughs**, calloused craftsman's hands, faded canvas jacket over textured light knit sweater, scuffed leather boots.
 3. **Shanli Okoro-Venn**
-   - `shanli_ref.jpg` (**QUEUED**) | `shanli_expressions.jpg` (**QUEUED**)
+   - `shanli_ref.jpg` (**DONE**) | `shanli_expressions.jpg` (**DONE**)
    - 20yo fourth-year student, **fair/light skin**, slim fierce upright posture, **dark hair wound into a neat practical coil pinned with a silver stylus / brass pencil**, **sharp attentive dark eyes**, **habitually crosses her arms when analyzing**, tailored dark wool blazer over crisp white collared shirt, leather satchel packed with notebooks and fountain pens.
 4. **Dax Ferro**
-   - `dax_ref.jpg` (**QUEUED**) | `dax_expressions.jpg` (**QUEUED**)
+   - `dax_ref.jpg` (**DONE**) | `dax_expressions.jpg` (**DONE**)
    - 20yo fourth-year student, **fair/light skin**, tall **broad-shouldered** athletic build, messy dark-brown hair, expressive face shifting from boisterous grin to protective ferocity, **unbuttoned heavy rolled-sleeve combat/work jacket** over dark henley, **scarred knuckles with white cloth drill tape on RIGHT hand only** (crackling static sparks in combat).
 
 ### Tier B — Book 1 Supporting Cast & Antagonists (Build Second)
