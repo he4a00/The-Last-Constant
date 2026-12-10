@@ -1,8 +1,8 @@
 # Visual Bible & Production Order — *The Last Constant* (B&W Seinen Manga)
 
-> **Locked Art Style:** Authentic, hand-inked **Japanese Seinen Black-and-White Manga** (*Monster*, *Tokyo Ghoul*, *Vagabond* aesthetic).
-> **Locked Reading Order:** **Right-to-Left, Top-to-Bottom** (authentic Japanese manga page flow — odd pages on the left, even pages on the right; dramatic page-turn reveals land on left-hand odd pages!).
-> **Anti-AI-Look Rules:** Raw G-pen / dip-pen ink linework, natural paper grain, organic hand-drawn crosshatching, classic monochrome screentones, high-contrast ink blacks, natural anatomical proportions, **zero glossy/airbrushed digital shading**, **zero neon glow**.
+> **Locked Art Style:** Dynamic, high-contrast **Modern Japanese Shōnen/Seinen Black-and-White Manga** inspired by **Blue Lock** (Yusuke Nomura), **Tensura** (Taiki Kawakami), and **Nanatsu no Taizai** (Nakaba Suzuki).
+> **Locked Reading Order:** **Right-to-Left, Top-to-Bottom** (authentic Japanese manga page flow — asymmetric layouts, slanted/diagonal panel cuts, full-bleed edge panels, razor-thin eye-slice reaction panels, border-breaking characters & bold hand-inked SFX).
+> **Character Age & Style Lock:** Core Closet Four are **youthful, sharp, charismatic 20-year-old anime-manga characters** (sleek jawlines, expressive anime-manga eyes with crisp ink highlights, distinctive layered hair with pure-black ink shine, bold variable G-pen lineweight — **NEVER** generic Western realism or overly aged/wrinkled 30yo faces, **ZERO** glossy AI sheen).
 
 ---
 
