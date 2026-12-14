@@ -7,24 +7,26 @@
   "pages": [
     {
       "page": 1,
-      "art": "raw/page_01.png",
-      "ink_pass": "register_b",
+      "art": "raw/page_01.jpg",
+      "resize_to_target": true,
+      "ink_pass": "none",
       "panels": [
         { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.66, "register": "B", "label": "P1 [REG B]: SKY FRACTURING OVER MERIDIAN (41 YRS AGO) — 7 WHITE STREAKS" },
         { "x": 0.0, "y": 0.69, "w": 1.0, "h": 0.31, "register": "A", "label": "P2 [REG A]: MATCH-CUT — WET IRON TRAM RAIL SPARKING AT DAWN" }
       ],
       "bubbles": [
-        { "type": "cosmic_narration", "x": 0.72, "y": 0.11, "w": 0.44, "h": 0.08, "text": "Forty-one years after the sky broke open over Meridian..." },
-        { "type": "narration", "x": 0.28, "y": 0.89, "w": 0.44, "h": 0.075, "text": "...most people treated a dry morning as a minor convenience." }
+        { "type": "cosmic_narration", "x": 0.72, "y": 0.09, "w": 0.42, "h": 0.08, "text": "Forty-one years after the sky broke open over Meridian..." },
+        { "type": "narration", "x": 0.28, "y": 0.90, "w": 0.42, "h": 0.075, "text": "...most people treated a dry morning as a minor convenience." }
       ],
       "sfx": [
-        { "text": "KSHH—", "x": 0.77, "y": 0.80, "size": 76, "angle": -11, "inverted": false }
+        { "text": "KSHH—", "x": 0.78, "y": 0.89, "size": 68, "angle": -11, "inverted": false }
       ]
     },
     {
       "page": 2,
-      "art": "raw/page_02.png",
-      "ink_pass": "halftone_seinen",
+      "art": "raw/page_02.jpg",
+      "resize_to_target": true,
+      "ink_pass": "none",
       "panels": [
         { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.42, "register": "A", "label": "P1 [WIDE]: MERIDIAN RIVERFRONT AT DAWN — TRAM & CALDERIS HILLS" },
         { "x": 0.48, "y": 0.45, "w": 0.52, "h": 0.26, "register": "A", "label": "P2: HARROW ST. BAKER HEATING GRIDDLE WITH WARMTH JOKIN" },
@@ -32,17 +34,18 @@
         { "x": 0.0, "y": 0.74, "w": 1.0, "h": 0.26, "register": "A", "label": "P4: HOBBS STEPPING INTO CROWDED STREET, HANDS IN GRAY COAT" }
       ],
       "bubbles": [
-        { "type": "narration", "x": 0.28, "y": 0.09, "w": 0.48, "h": 0.07, "text": "CHAPTER 1: THE WEIGHT OF ORDINARY DAYS" },
-        { "type": "narration", "x": 0.72, "y": 0.89, "w": 0.36, "h": 0.065, "text": "I walked through the middle of it." }
+        { "type": "narration", "x": 0.30, "y": 0.09, "w": 0.46, "h": 0.068, "text": "CHAPTER 1: THE WEIGHT OF ORDINARY DAYS" },
+        { "type": "narration", "x": 0.74, "y": 0.72, "w": 0.36, "h": 0.058, "text": "I walked through the middle of it." }
       ],
       "sfx": [
-        { "text": "HSSSS...", "x": 0.80, "y": 0.54, "size": 50, "angle": -6, "inverted": false }
+        { "text": "HSSSS...", "x": 0.59, "y": 0.52, "size": 44, "angle": -7, "inverted": false }
       ]
     },
     {
       "page": 3,
-      "art": "raw/page_03.png",
-      "ink_pass": "halftone_seinen",
+      "art": "raw/page_03.jpg",
+      "resize_to_target": true,
+      "ink_pass": "none",
       "panels": [
         { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.16, "register": "A", "label": "P1 [MACRO]: BUREAU REGISTRY CARD — HOBBS, AGE 20, CALDERIS 4TH YR" },
         { "x": 0.0, "y": 0.19, "w": 1.0, "h": 0.44, "register": "A", "label": "P2 [KEY VISUAL]: OVERHEAD SIDEWALK — CROWD PARTING AROUND HOBBS LIKE WATER" },
@@ -50,16 +53,17 @@
         { "x": 0.0, "y": 0.66, "w": 0.49, "h": 0.34, "register": "A", "label": "P4: CLOSE-UP HOBBS'S CALM SHADOWED EYES" }
       ],
       "bubbles": [
-        { "type": "narration", "x": 0.74, "y": 0.26, "w": 0.40, "h": 0.075, "text": "People did not look twice. They parted without breaking stride." },
-        { "type": "narration", "x": 0.74, "y": 0.90, "w": 0.38, "h": 0.065, "text": "Nobody ever noticed they had moved." },
-        { "type": "narration", "x": 0.25, "y": 0.90, "w": 0.28, "h": 0.06, "text": "I liked it that way." }
+        { "type": "narration", "x": 0.74, "y": 0.31, "w": 0.38, "h": 0.075, "text": "People did not look twice. They parted without breaking stride." },
+        { "type": "narration", "x": 0.73, "y": 0.925, "w": 0.38, "h": 0.052, "text": "Nobody ever noticed they had moved." },
+        { "type": "narration", "x": 0.23, "y": 0.925, "w": 0.28, "h": 0.052, "text": "I liked it that way." }
       ],
       "sfx": []
     },
     {
       "page": 4,
-      "art": "raw/page_04.png",
-      "ink_pass": "halftone_seinen",
+      "art": "raw/page_04.jpg",
+      "resize_to_target": true,
+      "ink_pass": "none",
       "panels": [
         { "x": 0.50, "y": 0.0, "w": 0.50, "h": 0.30, "register": "A", "label": "P1: TWO COPPER COINS IN TIN DISH + CHICORY COFFEE CUP" },
         { "x": 0.0, "y": 0.0, "w": 0.47, "h": 0.30, "register": "A", "label": "P2: WORN LEFT BOOT HEEL BESIDE DAMP YELLOW GINKGO LEAF" },
@@ -67,11 +71,11 @@
         { "x": 0.0, "y": 0.68, "w": 1.0, "h": 0.32, "register": "A", "label": "P4: HOBBS WALKING UPHILL TOWARD CALDERIS, HOT CUP IN BOTH PALMS" }
       ],
       "bubbles": [
-        { "type": "narration", "x": 0.70, "y": 0.90, "w": 0.46, "h": 0.075, "text": "Four years I had walked this road, and I had not tired of a single stone." }
+        { "type": "narration", "x": 0.70, "y": 0.75, "w": 0.44, "h": 0.075, "text": "Four years I had walked this road, and I had not tired of a single stone." }
       ],
       "sfx": [
-        { "text": "CLINK.", "x": 0.78, "y": 0.14, "size": 46, "angle": 8, "inverted": false },
-        { "text": "BWOOOOM...", "x": 0.32, "y": 0.45, "size": 60, "angle": -5, "inverted": false }
+        { "text": "CLINK.", "x": 0.62, "y": 0.24, "size": 44, "angle": 7, "inverted": false },
+        { "text": "BWOOOOM...", "x": 0.30, "y": 0.40, "size": 56, "angle": -6, "inverted": false }
       ]
     },
     {
