@@ -76,15 +76,15 @@ Readers must recognize every power tier in pure black-and-white ink before a sin
 | **Dawn** | Guardian of the White King (`180 cm`) | [dawn_sheet.jpg](Character-Sheets/dawn_sheet.jpg) | **Approved** (includes Ithar-Corrupted expression) |
 | **Astoth** | Arch-Mage of Vareth (`188 cm`) | [astoth_sheet.jpg](Character-Sheets/astoth_sheet.jpg) | **Approved** (includes Corrupted & Hijacked expressions) |
 
-### The Six Sigils (2/6 Complete)
+### The Six Sigils (3/6 Complete)
 | Character | Role & Height | Sheet File | Status & Notes |
 | :--- | :--- | :--- | :--- |
 | **Ryo** | Second Sigil — Destruction Rune (`177 cm`) | [ryo_sheet.jpg](Character-Sheets/ryo_sheet.jpg) | Generated from scratch — awaiting review |
 | **Ilyria Sorne** | Third Sigil — Fate Rune (`174 cm`) | [ilyria_sheet.jpg](Character-Sheets/ilyria_sheet.jpg) | Generated from scratch — awaiting review |
-| **Cassian Thorne** | Fifth Sigil — Void Rune (`183 cm`) | *Queued* | Next batch after image quota reset |
-| **Amyas Kell** | Fourth Sigil — Bond Rune (`190 cm`) | *Queued* | Next batch after image quota reset |
-| **Selwyn Vask** | Sixth Sigil — Mind Rune (`182 cm`) | *Queued* | Next batch after image quota reset |
-| **Corvo Ashwake** | Seventh Sigil — Form Rune (`181 cm`) | *Queued* | Next batch after image quota reset |
+| **Cassian Thorne** | Fifth Sigil — Void Rune (`183 cm`) | [cassian_sheet.jpg](Character-Sheets/cassian_sheet.jpg) | **Locked & Approved** (Zero-Width Spatial Blade + Shadow-Hem Cloak) |
+| **Amyas Kell** | Fourth Sigil — Bond Rune (`190 cm`) | *Queued* | Ready in Prompt Pack (#2) |
+| **Selwyn Vask** | Sixth Sigil — Mind Rune (`182 cm`) | *Queued* | Ready in Prompt Pack (#3) |
+| **Corvo Ashwake** | Seventh Sigil — Form Rune (`181 cm`) | *Queued* | Ready in Prompt Pack (#4) |
 
 ---
 
