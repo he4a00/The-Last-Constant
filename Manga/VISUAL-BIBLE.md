@@ -104,3 +104,23 @@ Readers must recognize every power tier in pure black-and-white ink before a sin
 - [ ] **Book 1 Key Props Sheet:** Unmarked pine box + Margin Readers 3-line mark, *The White King's War* folded cream manuscript, *The Ashgate Lantern* (Grade II Remnant), Bureau registry card & carbon paper, 12-foot White Stone pillar.
 - [ ] **Book 1 Key Locations Sheet:** Meridian wet tram riverfront, Harrow Street corner bakery, Calderis North Quadrangle steps, Calderis Library 3rd-floor flood-chart aisle, The Pale Quarry.
 - [ ] **Book 1 Supporting Cast:** Shanli (Campus Variant), Mira Kessler, Corwin Mercer, Alden Vane, Director Vance, Wren Castellan, Dean Marchetti, Adaeze & Kesi.
+
+---
+
+## 8. Anti-AI-Slop Cinematography, Pose, Expression & Ink Standard (MANDATORY)
+
+Every single manga page and panel generated for *The Last Constant* MUST follow these rules so it reads like authentic serialized Japanese manga—never stiff AI illustrations:
+
+1. **Zero "Passport Pose" Stiffness:** Never draw characters standing symmetrically square to the camera unless deliberately invoking uncanny dread (e.g., Okehuang or Hobbs unsealed). Every panel prompt must specify **camera height** (eye-level, worm's-eye, high-angle), **torso twist & weight shift**, **hand action** (hands in pockets, uncapping pen, rubbing knuckle tape, gripping strap), and **eyeline direction**.
+2. **Specific Manga Acting (Ban Generic Emotion Words):** Never prompt *"looks angry"* or *"looks sad."* Always direct concrete physical acting:
+   - **Hobbs:** Heavy-lidded calm, zero startled blink, slight head turn, hands buried deep in coat pockets, dust/shadow unmoving around his silhouette.
+   - **Brian:** Open shoulders, slight forward lean when listening, warm eye-crinkle when smiling, grounded weight on both feet, calloused hands in practical motion.
+   - **Shanli:** Chin tilted 3 degrees when analyzing, arms half-crossed or pen poised mid-stroke, sharp sidelong glance over her shoulder.
+   - **Dax:** Asymmetric kinetic posture, leaning into frames, wide expressive jaw/brow swings, rubbing white cloth tape on his right knuckles when thinking.
+3. **Authentic Right-to-Left Japanese Page Geometry:**
+   - **Horizontal gutters wider than vertical gutters** so the eye reads cleanly right-to-left across each tier before dropping to the next row.
+   - Mix panel shapes purposefully: **wide establishing top tiers**, **razor-thin horizontal eye-slices** for unspoken reactions, **vertical tall panels** for isolation/height, and **full-bleed edge breaks** for Register B cosmic shifts.
+4. **Pure Print-Manga Ink Lock (Zero AI Gloss):**
+   - Pure black G-pen ink, hand-drawn crosshatching, authentic dot/line halftone screentones, and crisp white paper negative space ONLY.
+   - **BANNED:** Smooth airbrushed digital gradients, glossy plastic skin/hair sheen, 3D-render lighting, muddy grey fog, symmetrical generic backgrounds, and **ANY baked-in text or speech bubbles** (all lettering is composited cleanly via [tools/manga-typesetter/typeset.py](../tools/manga-typesetter/typeset.py)).
+
