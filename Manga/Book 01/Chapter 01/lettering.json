@@ -80,8 +80,9 @@
     },
     {
       "page": 5,
-      "art": "raw/page_05.png",
-      "ink_pass": "halftone_seinen",
+      "art": "raw/page_05.jpg",
+      "resize_to_target": true,
+      "ink_pass": "none",
       "panels": [
         { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.28, "register": "A", "label": "P1 [WIDE]: CALDERIS NORTH QUADRANGLE — LIMESTONE STEPS" },
         { "x": 0.48, "y": 0.31, "w": 0.52, "h": 0.36, "register": "A", "label": "P2: DAX FERRO ARGUING WITH DENTED TIN VENDING MACHINE (TAPED RIGHT HAND)" },
@@ -89,17 +90,18 @@
         { "x": 0.0, "y": 0.70, "w": 1.0, "h": 0.30, "register": "A", "label": "P4: CLOSE-UP DAX INDIGNANT" }
       ],
       "bubbles": [
-        { "type": "speech", "x": 0.78, "y": 0.38, "w": 0.34, "h": 0.11, "tail": [0.70, 0.49], "text": "It took the coin! I heard it drop, Shanli. That is plain theft." },
-        { "type": "speech", "x": 0.24, "y": 0.38, "w": 0.34, "h": 0.10, "tail": [0.22, 0.49], "text": "Hit it again and Dean Marchetti will bill you for the frame." },
-        { "type": "speech", "x": 0.22, "y": 0.60, "w": 0.32, "h": 0.10, "tail": [0.25, 0.52], "text": "Pack breakfast like an adult." },
-        { "type": "shout", "x": 0.70, "y": 0.82, "w": 0.44, "h": 0.14, "text": "I DID pack breakfast! Brian's sister stole half of it!" }
+        { "type": "speech", "x": 0.82, "y": 0.41, "w": 0.24, "h": 0.11, "tail": [0.73, 0.47], "font_size": 21, "text": "It took the coin! I heard it drop, Shanli. That is plain theft." },
+        { "type": "speech", "x": 0.16, "y": 0.41, "w": 0.22, "h": 0.10, "tail": [0.26, 0.45], "font_size": 20, "text": "Hit it again and Dean Marchetti will bill you." },
+        { "type": "speech", "x": 0.40, "y": 0.41, "w": 0.17, "h": 0.085, "tail": [0.34, 0.46], "font_size": 19, "text": "Pack breakfast like an adult." },
+        { "type": "shout", "x": 0.78, "y": 0.80, "w": 0.32, "h": 0.13, "font_size": 22, "text": "I DID pack breakfast! Brian's sister stole half of it!" }
       ],
       "sfx": []
     },
     {
       "page": 6,
-      "art": "raw/page_06.png",
-      "ink_pass": "halftone_seinen",
+      "art": "raw/page_06.jpg",
+      "resize_to_target": true,
+      "ink_pass": "none",
       "panels": [
         { "x": 0.52, "y": 0.0, "w": 0.48, "h": 0.32, "register": "A", "label": "P1: BRIAN STEPPING FROM ARCHWAY WITH TWO PAPER PARCELS" },
         { "x": 0.0, "y": 0.0, "w": 0.49, "h": 0.32, "register": "A", "label": "P2: BRIAN TOSSING PARCEL — DAX CATCHING ONE-HANDED" },
@@ -107,18 +109,19 @@
         { "x": 0.0, "y": 0.80, "w": 1.0, "h": 0.20, "register": "A", "label": "P4 [CLOSE-UP]: HOBBS'S COLD FINGERS TAKING WARM PAPER PARCEL" }
       ],
       "bubbles": [
-        { "type": "speech", "x": 0.78, "y": 0.09, "w": 0.34, "h": 0.10, "tail": [0.72, 0.20], "text": "Kesi is nine. She grows an inch every time you turn your back. Here." },
-        { "type": "speech", "x": 0.76, "y": 0.44, "w": 0.36, "h": 0.11, "tail": [0.64, 0.56], "text": "Warm flatbread. Adaeze put pepper salt on the crust. You forgot to eat again." },
-        { "type": "speech", "x": 0.26, "y": 0.88, "w": 0.22, "h": 0.075, "tail": [0.40, 0.89], "text": "I had coffee." }
+        { "type": "speech", "x": 0.82, "y": 0.10, "w": 0.25, "h": 0.10, "tail": [0.75, 0.16], "font_size": 20, "text": "Kesi is nine. She grows an inch every time you turn your back. Here." },
+        { "type": "speech", "x": 0.81, "y": 0.48, "w": 0.26, "h": 0.11, "tail": [0.70, 0.50], "font_size": 20, "text": "Warm flatbread. Adaeze put pepper salt on the crust. You forgot to eat again." },
+        { "type": "speech", "x": 0.18, "y": 0.86, "w": 0.20, "h": 0.068, "tail": [0.30, 0.89], "font_size": 21, "text": "I had coffee." }
       ],
       "sfx": [
-        { "text": "WHUP—", "x": 0.26, "y": 0.14, "size": 52, "angle": -14, "inverted": false }
+        { "text": "WHUP—", "x": 0.29, "y": 0.10, "size": 46, "angle": -14, "inverted": false }
       ]
     },
     {
       "page": 7,
-      "art": "raw/page_07.png",
-      "ink_pass": "halftone_seinen",
+      "art": "raw/page_07.jpg",
+      "resize_to_target": true,
+      "ink_pass": "none",
       "panels": [
         { "x": 0.46, "y": 0.0, "w": 0.54, "h": 0.32, "register": "A", "label": "P1: SHANLI GLANCING UP AT HOBBS'S FRAYED CUFF & COFFEE CUP" },
         { "x": 0.0, "y": 0.0, "w": 0.43, "h": 0.32, "register": "A", "label": "P2: HOBBS FAINT DRY AMUSEMENT" },
@@ -127,18 +130,19 @@
         { "x": 0.0, "y": 0.66, "w": 0.47, "h": 0.34, "register": "A", "label": "P5: SHANLI SNAPPING NOTEBOOK INTO SATCHEL, STANDING" }
       ],
       "bubbles": [
-        { "type": "speech", "x": 0.78, "y": 0.09, "w": 0.34, "h": 0.10, "tail": [0.70, 0.20], "text": "Chicory water is not breakfast, Hobbs. You'd dry up like an old ledger." },
-        { "type": "speech", "x": 0.22, "y": 0.09, "w": 0.28, "h": 0.085, "tail": [0.22, 0.20], "text": "Good thing I keep him around." },
-        { "type": "narration", "x": 0.70, "y": 0.55, "w": 0.46, "h": 0.075, "text": "Whatever made strangers drift around me never touched him at all." },
-        { "type": "speech", "x": 0.78, "y": 0.74, "w": 0.32, "h": 0.10, "tail": [0.74, 0.85], "text": "Tell your mother I forgive Kesi. Mostly. She took the crispy corner." },
-        { "type": "speech", "x": 0.24, "y": 0.74, "w": 0.34, "h": 0.10, "tail": [0.22, 0.85], "text": "Farrow starts in twelve minutes. Sit in front and he'll ask Dax for dates." }
+        { "type": "speech", "x": 0.83, "y": 0.10, "w": 0.23, "h": 0.105, "tail": [0.74, 0.15], "font_size": 20, "text": "Chicory water is not breakfast, Hobbs. You'd dry up like an old ledger." },
+        { "type": "speech", "x": 0.14, "y": 0.10, "w": 0.19, "h": 0.085, "tail": [0.22, 0.16], "font_size": 19, "text": "Good thing I keep him around." },
+        { "type": "narration", "x": 0.74, "y": 0.50, "w": 0.38, "h": 0.075, "text": "Whatever made strangers drift around me never touched him at all." },
+        { "type": "speech", "x": 0.85, "y": 0.70, "w": 0.21, "h": 0.092, "tail": [0.76, 0.75], "font_size": 18, "text": "Tell your mother I forgive Kesi. Mostly. She took the crispy corner." },
+        { "type": "speech", "x": 0.13, "y": 0.70, "w": 0.19, "h": 0.095, "tail": [0.23, 0.74], "font_size": 18, "text": "Farrow starts in twelve minutes. Sit in front and he'll ask Dax for dates." }
       ],
       "sfx": []
     },
     {
       "page": 8,
-      "art": "raw/page_08.png",
-      "ink_pass": "halftone_seinen",
+      "art": "raw/page_08.jpg",
+      "resize_to_target": true,
+      "ink_pass": "none",
       "panels": [
         { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.26, "register": "A", "label": "P1: DAX & SHANLI BANTERING AS THEY WALK ACROSS GRAVEL" },
         { "x": 0.54, "y": 0.29, "w": 0.46, "h": 0.30, "register": "A", "label": "P2: BRIAN TURNING BACK TO HOBBS" },
@@ -147,14 +151,14 @@
         { "x": 0.0, "y": 0.62, "w": 0.45, "h": 0.38, "register": "A", "label": "P5 [EYE-SLICE]: SHANLI STUDYING HOBBS HALF A SECOND" }
       ],
       "bubbles": [
-        { "type": "speech", "x": 0.80, "y": 0.08, "w": 0.28, "h": 0.08, "tail": [0.76, 0.18], "text": "I got two right last week!" },
-        { "type": "speech", "x": 0.46, "y": 0.09, "w": 0.30, "h": 0.085, "tail": [0.44, 0.19], "text": "You guessed the river flood for a tax law." },
-        { "type": "speech", "x": 0.16, "y": 0.16, "w": 0.22, "h": 0.075, "tail": [0.24, 0.18], "text": "Same decade. Close enough." },
-        { "type": "speech", "x": 0.78, "y": 0.36, "w": 0.20, "h": 0.07, "tail": [0.74, 0.45], "text": "Coming?" },
-        { "type": "speech", "x": 0.26, "y": 0.38, "w": 0.38, "h": 0.10, "tail": [0.26, 0.49], "text": "Hold a bench. Need to drop something on the third floor of the library." },
-        { "type": "speech", "x": 0.78, "y": 0.70, "w": 0.30, "h": 0.085, "tail": [0.72, 0.80], "text": "Checking the pine box again?" },
-        { "type": "speech", "x": 0.68, "y": 0.91, "w": 0.28, "h": 0.07, "tail": [0.58, 0.88], "text": "Returning a survey map." },
-        { "type": "speech", "x": 0.24, "y": 0.72, "w": 0.34, "h": 0.11, "tail": [0.24, 0.84], "text": "If the mystery writer left a new chapter, do not hoard it, Hobbs." }
+        { "type": "speech", "x": 0.28, "y": 0.085, "w": 0.20, "h": 0.072, "tail": [0.40, 0.10], "font_size": 20, "text": "I got two right last week!" },
+        { "type": "speech", "x": 0.72, "y": 0.085, "w": 0.22, "h": 0.082, "tail": [0.60, 0.11], "font_size": 19, "text": "You guessed the river flood for a tax law." },
+        { "type": "speech", "x": 0.21, "y": 0.21, "w": 0.20, "h": 0.068, "tail": [0.35, 0.15], "font_size": 19, "text": "Same decade. Close enough." },
+        { "type": "speech", "x": 0.85, "y": 0.40, "w": 0.15, "h": 0.062, "tail": [0.76, 0.43], "font_size": 21, "text": "Coming?" },
+        { "type": "speech", "x": 0.16, "y": 0.41, "w": 0.21, "h": 0.105, "tail": [0.25, 0.44], "font_size": 19, "text": "Hold a bench. Need to drop something on the third floor." },
+        { "type": "speech", "x": 0.85, "y": 0.74, "w": 0.19, "h": 0.082, "tail": [0.76, 0.77], "font_size": 19, "text": "Checking the pine box again?" },
+        { "type": "speech", "x": 0.61, "y": 0.92, "w": 0.20, "h": 0.065, "font_size": 19, "text": "Returning a survey map." },
+        { "type": "speech", "x": 0.16, "y": 0.90, "w": 0.22, "h": 0.092, "tail": [0.27, 0.85], "font_size": 18, "text": "If the mystery writer left a chapter, do not hoard it, Hobbs." }
       ],
       "sfx": []
     },
