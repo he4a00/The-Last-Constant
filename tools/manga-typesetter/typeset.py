@@ -26,25 +26,36 @@ from PIL import Image, ImageDraw, ImageFont
 
 from ink_filter import apply_manga_ink_pass
 
-# Preferred system fonts on Linux (fallbacks included)
+# Preferred studio manga fonts on Linux (fallbacks included)
 FONT_CANDIDATES = {
     "dialogue": [
+        "/usr/share/fonts/opentype/comic-neue/ComicNeue-Bold.otf",
         "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf",
         "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
-        "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+    ],
+    "shout": [
+        "/usr/share/fonts/opentype/comic-neue/ComicNeue-BoldItalic.otf",
+        "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf",
+    ],
+    "whisper": [
+        "/usr/share/fonts/opentype/comic-neue/ComicNeue-Italic.otf",
+        "/usr/share/fonts/truetype/liberation/LiberationSans-Italic.ttf",
     ],
     "narration": [
+        "/usr/share/fonts/opentype/ebgaramond/EBGaramond12-Bold.otf",
         "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf",
-        "/usr/share/fonts/truetype/freefont/FreeSerifBoldItalic.ttf",
-        "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
+    ],
+    "cosmic_narration": [
+        "/usr/share/fonts/opentype/ebgaramond/EBGaramond12-Regular.otf",
+        "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf",
     ],
     "sfx": [
+        "/usr/share/fonts/truetype/cabinsketch/CabinSketch-Bold.ttf",
         "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf",
-        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
     ],
     "title": [
+        "/usr/share/fonts/opentype/ebgaramond/EBGaramond12-Bold.otf",
         "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf",
-        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
     ],
 }
 
@@ -115,14 +126,22 @@ def draw_speech_bubble(
     w_px, h_px = layer.size
     btype = bubble.get("type", "speech")
     text = bubble.get("text", "").strip()
-    if btype in ("speech", "shout", "whisper") and bubble.get("uppercase", True):
+    # Natural mixed-case for calm speech & whispers; ALL CAPS reserved strictly for shouts!
+    default_upper = (btype == "shout")
+    if bubble.get("uppercase", default_upper):
         text = text.upper()
 
     cx = bubble["x"] * w_px
     cy = bubble["y"] * h_px
     bw = bubble.get("w", 0.22) * w_px
     bh = bubble.get("h", 0.14) * h_px
-    font_size = int(bubble.get("font_size", max(20, int(w_px * 0.0175))))
+    base_default = max(25, int(w_px * 0.020)) if btype in ("narration", "cosmic_narration") else max(23, int(w_px * 0.018))
+    font_size = int(bubble.get("font_size", base_default))
+    # Give Comic Neue & EB Garamond comfortable visual optical weight
+    if btype in ("speech", "shout", "whisper") and "font_size" in bubble:
+        font_size = int(font_size * 1.24)
+    elif btype in ("narration", "cosmic_narration") and "font_size" not in bubble:
+        font_size = int(w_px * 0.0205)
 
     # Work on a 2x supersampled patch for razor-clean curves
     pad = int(max(bw, bh) * 0.85) + 80
@@ -141,34 +160,31 @@ def draw_speech_bubble(
     lcy = (cy - y0) * scale
     lbw = bw * scale
     lbh = bh * scale
-    stroke = max(4, int(w_px * 0.0024 * scale))
+    stroke = max(4, int(w_px * 0.0022 * scale))
 
     rect = [lcx - lbw / 2, lcy - lbh / 2, lcx + lbw / 2, lcy + lbh / 2]
 
     if btype == "speech":
-        # Optional tapered speech tail pointing to (tx, ty)
         tail = bubble.get("tail")
         if tail:
             tx = (tail[0] * w_px - x0) * scale
             ty = (tail[1] * h_px - y0) * scale
             angle = math.atan2(ty - lcy, tx - lcx)
             perp = angle + math.pi / 2.0
-            base_half = min(lbw, lbh) * 0.11
+            base_half = min(lbw, lbh) * 0.10
             bx1 = lcx + math.cos(perp) * base_half
             by1 = lcy + math.sin(perp) * base_half
             bx2 = lcx - math.cos(perp) * base_half
             by2 = lcy - math.sin(perp) * base_half
-            # Draw tail border + fill first, then ellipse fill covers inner seam cleanly
             d.polygon([(bx1, by1), (tx, ty), (bx2, by2)], fill=(255, 255, 255, 255), outline=(0, 0, 0, 255), width=stroke)
 
         d.ellipse(rect, fill=(255, 255, 255, 255), outline=(0, 0, 0, 255), width=stroke)
         if tail:
-            # Cleanly erase the inner ellipse border across the tail root
             tx = (tail[0] * w_px - x0) * scale
             ty = (tail[1] * h_px - y0) * scale
             angle = math.atan2(ty - lcy, tx - lcx)
             perp = angle + math.pi / 2.0
-            base_half = min(lbw, lbh) * 0.085
+            base_half = min(lbw, lbh) * 0.08
             bx1 = lcx + math.cos(perp) * base_half
             by1 = lcy + math.sin(perp) * base_half
             bx2 = lcx - math.cos(perp) * base_half
@@ -178,7 +194,6 @@ def draw_speech_bubble(
             d.polygon([(bx1, by1), (mid_x, mid_y), (bx2, by2)], fill=(255, 255, 255, 255))
 
     elif btype == "shout":
-        # Jagged starburst impact bubble
         spikes = int(bubble.get("spikes", 18))
         pts = []
         rx = lbw / 2.0
@@ -190,7 +205,6 @@ def draw_speech_bubble(
         d.polygon(pts, fill=(255, 255, 255, 255), outline=(0, 0, 0, 255), width=stroke)
 
     elif btype == "whisper":
-        # Soft oval with dashed border
         d.ellipse(rect, fill=(255, 255, 255, 245))
         steps = 44
         rx, ry = lbw / 2.0, lbh / 2.0
@@ -202,53 +216,92 @@ def draw_speech_bubble(
             d.line([p0, p1], fill=(0, 0, 0, 255), width=max(2, stroke - 1))
 
     elif btype == "narration":
-        # Clean rectangular white narration box with crisp ink border
         d.rectangle(rect, fill=(255, 255, 255, 255), outline=(0, 0, 0, 255), width=stroke)
 
     elif btype == "cosmic_narration":
-        # Register B stark black narration box with white text & fine white inner frame
         d.rectangle(rect, fill=(10, 10, 12, 255), outline=(255, 255, 255, 255), width=max(2, stroke // 2))
 
-    # Render text inside bubble
-    role = "narration" if btype in ("narration", "cosmic_narration") else "dialogue"
-    font = load_font(role, font_size * scale)
-    pad_ratio = 0.72 if btype in ("speech", "whisper") else (0.64 if btype == "shout" else 0.86)
+    role_map = {
+        "speech": "dialogue",
+        "shout": "shout",
+        "whisper": "whisper",
+        "narration": "narration",
+        "cosmic_narration": "cosmic_narration",
+    }
+    font = load_font(role_map.get(btype, "dialogue"), font_size * scale)
+    pad_ratio = 0.74 if btype in ("speech", "whisper") else (0.64 if btype == "shout" else 0.86)
     lines = wrap_text_to_width(text, font, int(lbw * pad_ratio), d)
     text_fill = (255, 255, 255, 255) if btype == "cosmic_narration" else (12, 12, 14, 255)
-    draw_centered_multiline(d, lines, lcx, lcy, font, fill=text_fill)
+    draw_centered_multiline(d, lines, lcx, lcy, font, fill=text_fill, line_spacing=1.24)
 
     down = patch.resize((x1 - x0, y1 - y0), Image.Resampling.LANCZOS)
     layer.alpha_composite(down, (x0, y0))
 
 
 def draw_sfx(layer: Image.Image, sfx: dict[str, Any]) -> None:
-    """Draw angled, high-contrast hand-inked style SFX with crisp outer stroke."""
+    """
+    Draw hand-inked manga battle/motion/ambient SFX using Cabin Sketch Bold
+    with subtle character-by-character dynamic jitter, crisp white/black halo,
+    and optional kinetic speed-slash cuts.
+    """
     w_px, h_px = layer.size
     text = sfx.get("text", "")
+    if not text:
+        return
     cx = int(sfx["x"] * w_px)
     cy = int(sfx["y"] * h_px)
-    size = int(sfx.get("size", max(42, int(w_px * 0.045))))
+    size = int(sfx.get("size", max(46, int(w_px * 0.045))))
     angle = float(sfx.get("angle", -12))
     inverted = bool(sfx.get("inverted", False))
+    style = sfx.get("style", "impact")  # "impact" | "motion" | "ambient" | "cosmic"
 
-    font = load_font("sfx", size)
-    tmp = Image.new("RGBA", (w_px, h_px), (0, 0, 0, 0))
-    d = ImageDraw.Draw(tmp)
-    bbox = d.textbbox((0, 0), text, font=font, stroke_width=max(5, size // 10))
-    tw, th = bbox[2] - bbox[0] + 40, bbox[3] - bbox[1] + 40
+    fill = (255, 255, 255, 255) if (inverted or style == "cosmic") else (12, 12, 14, 255)
+    stroke_fill = (12, 12, 14, 255) if (inverted or style == "cosmic") else (255, 255, 255, 255)
+    halo_w = max(5, size // 8)
 
-    stamp = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
-    sd = ImageDraw.Draw(stamp)
-    fill = (255, 255, 255, 255) if inverted else (12, 12, 14, 255)
-    stroke_fill = (12, 12, 14, 255) if inverted else (255, 255, 255, 255)
-    sd.text(
-        (20, 20),
-        text,
-        font=font,
-        fill=fill,
-        stroke_width=max(5, size // 9),
-        stroke_fill=stroke_fill,
-    )
+    # Render character-by-character for organic hand-inked manga energy!
+    char_imgs = []
+    total_w = 0
+    max_h = 0
+    for idx, ch in enumerate(text):
+        # Dynamic letter scale & tilt (energetic on impact/motion, gentle on ambient)
+        scale_var = 1.0 + (0.09 if (style == "impact" and idx % 2 == 0) else (-0.04 if style == "impact" else 0.0))
+        ch_size = max(18, int(size * scale_var))
+        font = load_font("sfx", ch_size)
+        probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+        bb = probe.textbbox((0, 0), ch, font=font, stroke_width=halo_w)
+        cw = max(14, bb[2] - bb[0] + halo_w * 2 + 12)
+        ch_h = max(24, bb[3] - bb[1] + halo_w * 2 + 16)
+        c_img = Image.new("RGBA", (cw, ch_h), (0, 0, 0, 0))
+        cd = ImageDraw.Draw(c_img)
+        cd.text(
+            (halo_w + 4, halo_w + 4 - bb[1]),
+            ch,
+            font=font,
+            fill=fill,
+            stroke_width=halo_w,
+            stroke_fill=stroke_fill,
+        )
+        ch_tilt = ((idx % 3) - 1) * (4.5 if style in ("impact", "motion") else 1.5)
+        if ch_tilt != 0:
+            c_img = c_img.rotate(ch_tilt, resample=Image.Resampling.BICUBIC, expand=True)
+        char_imgs.append(c_img)
+        total_w += int(c_img.width * 0.88)
+        max_h = max(max_h, c_img.height)
+
+    stamp = Image.new("RGBA", (total_w + 48, max_h + 48), (0, 0, 0, 0))
+    cur_x = 24
+    for idx, c_img in enumerate(char_imgs):
+        y_jit = ((idx % 2) * 6 - 3) if style in ("impact", "motion") else 0
+        stamp.alpha_composite(c_img, (cur_x, (stamp.height - c_img.height) // 2 + y_jit))
+        cur_x += int(c_img.width * 0.88)
+
+    # Add razor kinetic ink-slash across impact/cosmic battle SFX
+    if style in ("impact", "cosmic") and size >= 52:
+        sd = ImageDraw.Draw(stamp)
+        sy = int(stamp.height * 0.46)
+        sd.line([(12, sy + 6), (stamp.width - 12, sy - 8)], fill=stroke_fill, width=max(2, size // 26))
+
     rotated = stamp.rotate(angle, resample=Image.Resampling.BICUBIC, expand=True)
     rw, rh = rotated.size
     layer.alpha_composite(rotated, (cx - rw // 2, cy - rh // 2))
