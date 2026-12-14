@@ -110,7 +110,7 @@
       ],
       "bubbles": [
         { "type": "speech", "x": 0.82, "y": 0.10, "w": 0.25, "h": 0.10, "tail": [0.75, 0.16], "font_size": 20, "text": "Kesi is nine. She grows an inch every time you turn your back. Here." },
-        { "type": "speech", "x": 0.81, "y": 0.48, "w": 0.26, "h": 0.11, "tail": [0.70, 0.50], "font_size": 20, "text": "Warm flatbread. Adaeze put pepper salt on the crust. You forgot to eat again." },
+        { "type": "speech", "x": 0.81, "y": 0.48, "w": 0.26, "h": 0.11, "tail": [0.70, 0.50], "font_size": 20, "text": "Warm flatbread. Mom put pepper salt on the crust. You forgot to eat again." },
         { "type": "speech", "x": 0.18, "y": 0.86, "w": 0.20, "h": 0.068, "tail": [0.30, 0.89], "font_size": 21, "text": "I had coffee." }
       ],
       "sfx": [
