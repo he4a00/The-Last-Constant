@@ -9,15 +9,27 @@
 
 ## 1. Completed Reusable Character Sheets (`Manga/Character-Sheets/`)
 
+### Core Cast — The Closet Four (4/4 Complete)
 | Character | Role & Height | Sheet File | Status & Notes |
 | :--- | :--- | :--- | :--- |
 | **Hobbs** | Calderis Student Cover (`178 cm`) | [hobbs_sheet.jpg](Character-Sheets/hobbs_sheet.jpg) | Turnaround & expressions locked; **TODO:** dedicated cosmic weapon/mask refinement pass later |
 | **Brian Okafor-Lindqvist** | Bearer of the White Rune (`181 cm`) | [brian_sheet.jpg](Character-Sheets/brian_sheet.jpg) | Turnaround & expressions locked; **TODO:** dedicated cosmic blade refinement pass later |
+| **Shanli Okoro-Venn** | Causal Archivist (`166 cm`) | [shanli_sheet.jpg](Character-Sheets/shanli_sheet.jpg) | **Approved** |
+| **Dax Ferro** | Bond-Anchor Vanguard (`184 cm`) | [dax_sheet.jpg](Character-Sheets/dax_sheet.jpg) | Generated from scratch — awaiting review |
+
+### Okehuang & The Guardians (4/4 Complete)
+| Character | Role & Height | Sheet File | Status & Notes |
+| :--- | :--- | :--- | :--- |
 | **Okehuang** | The White King / Former White Rune Bearer (`185 cm`) | [okehuang_sheet.jpg](Character-Sheets/okehuang_sheet.jpg) | **Locked & Approved** |
-| **Shanli Okoro-Venn** | Causal Archivist (`166 cm`) | [shanli_sheet.jpg](Character-Sheets/shanli_sheet.jpg) | Generated from author concept — awaiting review |
-| **Vit** | Guardian of the White King (`194 cm`) | [vit_sheet.jpg](Character-Sheets/vit_sheet.jpg) | Generated from author concept (includes Ithar-Corrupted expression) — awaiting review |
-| **Dawn** | Guardian of the White King (`180 cm`) | [dawn_sheet.jpg](Character-Sheets/dawn_sheet.jpg) | Generated from author concept (includes Ithar-Corrupted expression) — awaiting review |
-| **Astoth** | Arch-Mage of Vareth (`188 cm`) | [astoth_sheet.jpg](Character-Sheets/astoth_sheet.jpg) | Generated from author concept (includes Corrupted & Hijacked expressions) — awaiting review |
+| **Vit** | Guardian of the White King (`194 cm`) | [vit_sheet.jpg](Character-Sheets/vit_sheet.jpg) | **Approved** (includes Ithar-Corrupted expression) |
+| **Dawn** | Guardian of the White King (`180 cm`) | [dawn_sheet.jpg](Character-Sheets/dawn_sheet.jpg) | **Approved** (includes Ithar-Corrupted expression) |
+| **Astoth** | Arch-Mage of Vareth (`188 cm`) | [astoth_sheet.jpg](Character-Sheets/astoth_sheet.jpg) | **Approved** (includes Corrupted & Hijacked expressions) |
+
+### The Six Sigils (2/6 Complete)
+| Character | Role & Height | Sheet File | Status & Notes |
+| :--- | :--- | :--- | :--- |
+| **Ryo** | Second Sigil — Bearer of the Destruction Rune (`177 cm`) | [ryo_sheet.jpg](Character-Sheets/ryo_sheet.jpg) | Generated from scratch — awaiting review |
+| **Ilyria Sorne** | Third Sigil — Bearer of the Fate Rune (`174 cm`) | [ilyria_sheet.jpg](Character-Sheets/ilyria_sheet.jpg) | Generated from scratch — awaiting review |
 
 ---
 
@@ -33,7 +45,10 @@
 
 ## 3. Upcoming Production Queue
 
-- [ ] **Dax Ferro** (complete the Closet Four)
+- [ ] **Remaining Four Sigils** (ready to generate next):
+  - **Cassian Thorne** (Void Rune — `183 cm`)
+  - **Amyas Kell** (Bond Rune — `190 cm`)
+  - **Selwyn Vask** (Mind Rune — `182 cm`)
+  - **Corvo Ashwake** (Form Rune — `181 cm`)
 - [ ] **Dedicated Cosmic Weapons & Relics Sheet** (refined high-res designs for Hobbs's `Niang` & Dark Mask, Brian's Fluid White-Light Blade, and Guardian/Sigil relics)
-- [ ] **The Other Six Sigils** (Ryo, Cassian Thorne, Ilyria Sorne, Selwyn Vask, Amyas Kell, Corvo Ashwake)
 - [ ] **Book 1 Nova Supporting Cast** (Mira Kessler, Corwin Mercer, Wren Castellan, Adaeze & Kesi)
