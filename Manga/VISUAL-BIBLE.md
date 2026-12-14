@@ -60,31 +60,32 @@ Readers must recognize every power tier in pure black-and-white ink before a sin
 
 ## 5. Character Production Sheet Registry (`Manga/Character-Sheets/`)
 
-### Core Cast — The Closet Four (4/4 Complete)
+### Core Cast — The Closet Four (4/4 Complete + Book 1 Campus Variant)
 | Character | Role & Height | Sheet File | Status & Notes |
 | :--- | :--- | :--- | :--- |
 | **Hobbs** | Calderis Student Cover (`178 cm`) | [hobbs_sheet.jpg](Character-Sheets/hobbs_sheet.jpg) | Turnaround & expressions locked; **TODO:** dedicated cosmic weapon/mask refinement pass |
 | **Brian Okafor-Lindqvist** | Bearer of the White Rune (`181 cm`) | [brian_sheet.jpg](Character-Sheets/brian_sheet.jpg) | Turnaround & expressions locked; **TODO:** dedicated cosmic blade refinement pass |
-| **Shanli Okoro-Venn** | Causal Archivist (`166 cm`) | [shanli_sheet.jpg](Character-Sheets/shanli_sheet.jpg) | **Approved** (Cosmic Archivist attire); **TODO:** Book 1 Campus Outfit variant |
-| **Dax Ferro** | Bond-Anchor Vanguard (`184 cm`) | [dax_sheet.jpg](Character-Sheets/dax_sheet.jpg) | Generated from scratch — awaiting review |
+| **Shanli Okoro-Venn (Campus)** | Book 1 Calderis Scholar (`166 cm`) | [shanli_campus_sheet.jpg](Character-Sheets/shanli_campus_sheet.jpg) | **Locked & Approved** (Book 1 blazer, brass hair pencil, satchel & *White King's War*) |
+| **Shanli Okoro-Venn (Cosmic)** | Causal Archivist (`166 cm`) | [shanli_sheet.jpg](Character-Sheets/shanli_sheet.jpg) | **Locked & Approved** (Kethys / Convergence Archivist robes) |
+| **Dax Ferro** | Bond-Anchor Vanguard (`184 cm`) | [dax_sheet.jpg](Character-Sheets/dax_sheet.jpg) | **Locked & Approved** |
 
 ### Okehuang & The Guardians (4/4 Complete)
 | Character | Role & Height | Sheet File | Status & Notes |
 | :--- | :--- | :--- | :--- |
 | **Okehuang** | The White King / Former White Rune Bearer (`185 cm`) | [okehuang_sheet.jpg](Character-Sheets/okehuang_sheet.jpg) | **Locked & Approved** |
-| **Vit** | Guardian of the White King (`194 cm`) | [vit_sheet.jpg](Character-Sheets/vit_sheet.jpg) | **Approved** (includes Ithar-Corrupted expression) |
-| **Dawn** | Guardian of the White King (`180 cm`) | [dawn_sheet.jpg](Character-Sheets/dawn_sheet.jpg) | **Approved** (includes Ithar-Corrupted expression) |
-| **Astoth** | Arch-Mage of Vareth (`188 cm`) | [astoth_sheet.jpg](Character-Sheets/astoth_sheet.jpg) | **Approved** (includes Corrupted & Hijacked expressions) |
+| **Vit** | Guardian of the White King (`194 cm`) | [vit_sheet.jpg](Character-Sheets/vit_sheet.jpg) | **Locked & Approved** (includes Ithar-Corrupted expression) |
+| **Dawn** | Guardian of the White King (`180 cm`) | [dawn_sheet.jpg](Character-Sheets/dawn_sheet.jpg) | **Locked & Approved** (includes Ithar-Corrupted expression) |
+| **Astoth** | Arch-Mage of Vareth (`188 cm`) | [astoth_sheet.jpg](Character-Sheets/astoth_sheet.jpg) | **Locked & Approved** (includes Corrupted & Hijacked expressions) |
 
-### The Six Sigils (3/6 Complete)
+### The Six Sigils (6/6 Complete!)
 | Character | Role & Height | Sheet File | Status & Notes |
 | :--- | :--- | :--- | :--- |
-| **Ryo** | Second Sigil — Destruction Rune (`177 cm`) | [ryo_sheet.jpg](Character-Sheets/ryo_sheet.jpg) | Generated from scratch — awaiting review |
-| **Ilyria Sorne** | Third Sigil — Fate Rune (`174 cm`) | [ilyria_sheet.jpg](Character-Sheets/ilyria_sheet.jpg) | Generated from scratch — awaiting review |
+| **Ryo** | Second Sigil — Destruction Rune (`177 cm`) | [ryo_sheet.jpg](Character-Sheets/ryo_sheet.jpg) | **Locked & Approved** |
+| **Ilyria Sorne** | Third Sigil — Fate Rune (`174 cm`) | [ilyria_sheet.jpg](Character-Sheets/ilyria_sheet.jpg) | **Locked & Approved** |
+| **Amyas Kell** | Fourth Sigil — Bond Rune (`190 cm`) | [amyas_sheet.jpg](Character-Sheets/amyas_sheet.jpg) | **Locked & Approved** (Chain Half-Mantle + Red-Quartz Ring) |
 | **Cassian Thorne** | Fifth Sigil — Void Rune (`183 cm`) | [cassian_sheet.jpg](Character-Sheets/cassian_sheet.jpg) | **Locked & Approved** (Zero-Width Spatial Blade + Shadow-Hem Cloak) |
-| **Amyas Kell** | Fourth Sigil — Bond Rune (`190 cm`) | *Queued* | Ready in Prompt Pack (#2) |
-| **Selwyn Vask** | Sixth Sigil — Mind Rune (`182 cm`) | *Queued* | Ready in Prompt Pack (#3) |
-| **Corvo Ashwake** | Seventh Sigil — Form Rune (`181 cm`) | *Queued* | Ready in Prompt Pack (#4) |
+| **Selwyn Vask** | Sixth Sigil — Mind Rune (`182 cm`) | [selwyn_sheet.jpg](Character-Sheets/selwyn_sheet.jpg) | **Locked & Approved** (Architect's Cane + Hexagonal Sigil) |
+| **Corvo Ashwake** | Seventh Sigil — Form Rune (`181 cm`) | [corvo_sheet.jpg](Character-Sheets/corvo_sheet.jpg) | **Locked & Approved** (Metamorphic Feather/Crystal Cuff + Sigil) |
 
 ---
 
@@ -123,4 +124,8 @@ Every single manga page and panel generated for *The Last Constant* MUST follow 
 4. **Pure Print-Manga Ink Lock (Zero AI Gloss):**
    - Pure black G-pen ink, hand-drawn crosshatching, authentic dot/line halftone screentones, and crisp white paper negative space ONLY.
    - **BANNED:** Smooth airbrushed digital gradients, glossy plastic skin/hair sheen, 3D-render lighting, muddy grey fog, symmetrical generic backgrounds, and **ANY baked-in text or speech bubbles** (all lettering is composited cleanly via [tools/manga-typesetter/typeset.py](../tools/manga-typesetter/typeset.py)).
+5. **Youthful Early-20s Character Age Lock (Core Cast & All Seven Sigils):**
+   - All core protagonists (Closet Four) and all **Seven Sigils** must be drawn with **youthful, sharp, charismatic early-20s anime-seinen proportions** (sleek jawlines, clean youthful skin, crisp manga eyes).
+   - **BANNED for Core Cast / Sigils:** Aged 30s–40s faces, deep forehead/cheek wrinkles, heavy stubble, or weathered middle-aged realism. (Only explicitly older characters like Professor Farrow, Dean Marchetti, or Alden Vane show age.)
+
 
