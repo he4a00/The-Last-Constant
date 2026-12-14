@@ -24,6 +24,8 @@ from typing import Any
 
 from PIL import Image, ImageDraw, ImageFont
 
+from ink_filter import apply_manga_ink_pass
+
 # Preferred system fonts on Linux (fallbacks included)
 FONT_CANDIDATES = {
     "dialogue": [
@@ -258,6 +260,9 @@ def render_page(page_spec: dict[str, Any], base_dir: Path, default_size: tuple[i
         canvas = Image.open(base_dir / art_rel).convert("RGBA")
         if page_spec.get("resize_to_target", False):
             canvas = canvas.resize(default_size, Image.Resampling.LANCZOS)
+        ink_mode = page_spec.get("ink_pass", "none")
+        if ink_mode and ink_mode != "none":
+            canvas = apply_manga_ink_pass(canvas, mode=ink_mode)
     else:
         # Clean white manga paper canvas + optional wireframe panels for Nēmu thumbnailing
         canvas = Image.new("RGBA", default_size, (255, 255, 255, 255))

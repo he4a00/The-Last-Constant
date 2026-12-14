@@ -1,0 +1,305 @@
+{
+  "slug": "book_01_chapter_01_the_weight_of_ordinary_days",
+  "title": "Chapter 1: The Weight of Ordinary Days",
+  "reading_order": "RTL",
+  "width": 1600,
+  "height": 2400,
+  "pages": [
+    {
+      "page": 1,
+      "art": "raw/page_01.png",
+      "ink_pass": "register_b",
+      "panels": [
+        { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.66, "register": "B", "label": "P1 [REG B]: SKY FRACTURING OVER MERIDIAN (41 YRS AGO) — 7 WHITE STREAKS" },
+        { "x": 0.0, "y": 0.69, "w": 1.0, "h": 0.31, "register": "A", "label": "P2 [REG A]: MATCH-CUT — WET IRON TRAM RAIL SPARKING AT DAWN" }
+      ],
+      "bubbles": [
+        { "type": "cosmic_narration", "x": 0.72, "y": 0.11, "w": 0.44, "h": 0.08, "text": "Forty-one years after the sky broke open over Meridian..." },
+        { "type": "narration", "x": 0.28, "y": 0.89, "w": 0.44, "h": 0.075, "text": "...most people treated a dry morning as a minor convenience." }
+      ],
+      "sfx": [
+        { "text": "KSHH—", "x": 0.77, "y": 0.80, "size": 76, "angle": -11, "inverted": false }
+      ]
+    },
+    {
+      "page": 2,
+      "art": "raw/page_02.png",
+      "ink_pass": "halftone_seinen",
+      "panels": [
+        { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.42, "register": "A", "label": "P1 [WIDE]: MERIDIAN RIVERFRONT AT DAWN — TRAM & CALDERIS HILLS" },
+        { "x": 0.48, "y": 0.45, "w": 0.52, "h": 0.26, "register": "A", "label": "P2: HARROW ST. BAKER HEATING GRIDDLE WITH WARMTH JOKIN" },
+        { "x": 0.0, "y": 0.45, "w": 0.45, "h": 0.26, "register": "A", "label": "P3: BUREAU OF MEASURES REGISTRY PLACARD" },
+        { "x": 0.0, "y": 0.74, "w": 1.0, "h": 0.26, "register": "A", "label": "P4: HOBBS STEPPING INTO CROWDED STREET, HANDS IN GRAY COAT" }
+      ],
+      "bubbles": [
+        { "type": "narration", "x": 0.28, "y": 0.09, "w": 0.48, "h": 0.07, "text": "CHAPTER 1: THE WEIGHT OF ORDINARY DAYS" },
+        { "type": "narration", "x": 0.72, "y": 0.89, "w": 0.36, "h": 0.065, "text": "I walked through the middle of it." }
+      ],
+      "sfx": [
+        { "text": "HSSSS...", "x": 0.80, "y": 0.54, "size": 50, "angle": -6, "inverted": false }
+      ]
+    },
+    {
+      "page": 3,
+      "art": "raw/page_03.png",
+      "ink_pass": "halftone_seinen",
+      "panels": [
+        { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.16, "register": "A", "label": "P1 [MACRO]: BUREAU REGISTRY CARD — HOBBS, AGE 20, CALDERIS 4TH YR" },
+        { "x": 0.0, "y": 0.19, "w": 1.0, "h": 0.44, "register": "A", "label": "P2 [KEY VISUAL]: OVERHEAD SIDEWALK — CROWD PARTING AROUND HOBBS LIKE WATER" },
+        { "x": 0.52, "y": 0.66, "w": 0.48, "h": 0.34, "register": "A", "label": "P3: COMMUTER PASSING INCHES AWAY, EYES AHEAD, UNAWARE" },
+        { "x": 0.0, "y": 0.66, "w": 0.49, "h": 0.34, "register": "A", "label": "P4: CLOSE-UP HOBBS'S CALM SHADOWED EYES" }
+      ],
+      "bubbles": [
+        { "type": "narration", "x": 0.74, "y": 0.26, "w": 0.40, "h": 0.075, "text": "People did not look twice. They parted without breaking stride." },
+        { "type": "narration", "x": 0.74, "y": 0.90, "w": 0.38, "h": 0.065, "text": "Nobody ever noticed they had moved." },
+        { "type": "narration", "x": 0.25, "y": 0.90, "w": 0.28, "h": 0.06, "text": "I liked it that way." }
+      ],
+      "sfx": []
+    },
+    {
+      "page": 4,
+      "art": "raw/page_04.png",
+      "ink_pass": "halftone_seinen",
+      "panels": [
+        { "x": 0.50, "y": 0.0, "w": 0.50, "h": 0.30, "register": "A", "label": "P1: TWO COPPER COINS IN TIN DISH + CHICORY COFFEE CUP" },
+        { "x": 0.0, "y": 0.0, "w": 0.47, "h": 0.30, "register": "A", "label": "P2: WORN LEFT BOOT HEEL BESIDE DAMP YELLOW GINKGO LEAF" },
+        { "x": 0.0, "y": 0.33, "w": 1.0, "h": 0.32, "register": "A", "label": "P3 [WIDE]: DOCKS STEAM HORN — PIGEONS LIFTING IN ONE TURN" },
+        { "x": 0.0, "y": 0.68, "w": 1.0, "h": 0.32, "register": "A", "label": "P4: HOBBS WALKING UPHILL TOWARD CALDERIS, HOT CUP IN BOTH PALMS" }
+      ],
+      "bubbles": [
+        { "type": "narration", "x": 0.70, "y": 0.90, "w": 0.46, "h": 0.075, "text": "Four years I had walked this road, and I had not tired of a single stone." }
+      ],
+      "sfx": [
+        { "text": "CLINK.", "x": 0.78, "y": 0.14, "size": 46, "angle": 8, "inverted": false },
+        { "text": "BWOOOOM...", "x": 0.32, "y": 0.45, "size": 60, "angle": -5, "inverted": false }
+      ]
+    },
+    {
+      "page": 5,
+      "art": "raw/page_05.png",
+      "ink_pass": "halftone_seinen",
+      "panels": [
+        { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.28, "register": "A", "label": "P1 [WIDE]: CALDERIS NORTH QUADRANGLE — LIMESTONE STEPS" },
+        { "x": 0.48, "y": 0.31, "w": 0.52, "h": 0.36, "register": "A", "label": "P2: DAX FERRO ARGUING WITH DENTED TIN VENDING MACHINE (TAPED RIGHT HAND)" },
+        { "x": 0.0, "y": 0.31, "w": 0.45, "h": 0.36, "register": "A", "label": "P3: SHANLI ON TOP STEP, HAIR PINNED WITH BRASS PENCIL, WRITING" },
+        { "x": 0.0, "y": 0.70, "w": 1.0, "h": 0.30, "register": "A", "label": "P4: CLOSE-UP DAX INDIGNANT" }
+      ],
+      "bubbles": [
+        { "type": "speech", "x": 0.78, "y": 0.38, "w": 0.34, "h": 0.11, "tail": [0.70, 0.49], "text": "It took the coin! I heard it drop, Shanli. That is plain theft." },
+        { "type": "speech", "x": 0.24, "y": 0.38, "w": 0.34, "h": 0.10, "tail": [0.22, 0.49], "text": "Hit it again and Dean Marchetti will bill you for the frame." },
+        { "type": "speech", "x": 0.22, "y": 0.60, "w": 0.32, "h": 0.10, "tail": [0.25, 0.52], "text": "Pack breakfast like an adult." },
+        { "type": "shout", "x": 0.70, "y": 0.82, "w": 0.44, "h": 0.14, "text": "I DID pack breakfast! Brian's sister stole half of it!" }
+      ],
+      "sfx": []
+    },
+    {
+      "page": 6,
+      "art": "raw/page_06.png",
+      "ink_pass": "halftone_seinen",
+      "panels": [
+        { "x": 0.52, "y": 0.0, "w": 0.48, "h": 0.32, "register": "A", "label": "P1: BRIAN STEPPING FROM ARCHWAY WITH TWO PAPER PARCELS" },
+        { "x": 0.0, "y": 0.0, "w": 0.49, "h": 0.32, "register": "A", "label": "P2: BRIAN TOSSING PARCEL — DAX CATCHING ONE-HANDED" },
+        { "x": 0.0, "y": 0.35, "w": 1.0, "h": 0.42, "register": "A", "label": "P3 [KEY MIRROR TO P3]: BRIAN STEPPING STRAIGHT INTO HOBBS'S SPACE — ZERO FLINCH" },
+        { "x": 0.0, "y": 0.80, "w": 1.0, "h": 0.20, "register": "A", "label": "P4 [CLOSE-UP]: HOBBS'S COLD FINGERS TAKING WARM PAPER PARCEL" }
+      ],
+      "bubbles": [
+        { "type": "speech", "x": 0.78, "y": 0.09, "w": 0.34, "h": 0.10, "tail": [0.72, 0.20], "text": "Kesi is nine. She grows an inch every time you turn your back. Here." },
+        { "type": "speech", "x": 0.76, "y": 0.44, "w": 0.36, "h": 0.11, "tail": [0.64, 0.56], "text": "Warm flatbread. Adaeze put pepper salt on the crust. You forgot to eat again." },
+        { "type": "speech", "x": 0.26, "y": 0.88, "w": 0.22, "h": 0.075, "tail": [0.40, 0.89], "text": "I had coffee." }
+      ],
+      "sfx": [
+        { "text": "WHUP—", "x": 0.26, "y": 0.14, "size": 52, "angle": -14, "inverted": false }
+      ]
+    },
+    {
+      "page": 7,
+      "art": "raw/page_07.png",
+      "ink_pass": "halftone_seinen",
+      "panels": [
+        { "x": 0.46, "y": 0.0, "w": 0.54, "h": 0.32, "register": "A", "label": "P1: SHANLI GLANCING UP AT HOBBS'S FRAYED CUFF & COFFEE CUP" },
+        { "x": 0.0, "y": 0.0, "w": 0.43, "h": 0.32, "register": "A", "label": "P2: HOBBS FAINT DRY AMUSEMENT" },
+        { "x": 0.0, "y": 0.35, "w": 1.0, "h": 0.28, "register": "A", "label": "P3: BRIAN SMILING EASY — PALE SAWDUST ON CANVAS JACKET CUFFS" },
+        { "x": 0.50, "y": 0.66, "w": 0.50, "h": 0.34, "register": "A", "label": "P4: DAX TEARING INTO FLATBREAD" },
+        { "x": 0.0, "y": 0.66, "w": 0.47, "h": 0.34, "register": "A", "label": "P5: SHANLI SNAPPING NOTEBOOK INTO SATCHEL, STANDING" }
+      ],
+      "bubbles": [
+        { "type": "speech", "x": 0.78, "y": 0.09, "w": 0.34, "h": 0.10, "tail": [0.70, 0.20], "text": "Chicory water is not breakfast, Hobbs. You'd dry up like an old ledger." },
+        { "type": "speech", "x": 0.22, "y": 0.09, "w": 0.28, "h": 0.085, "tail": [0.22, 0.20], "text": "Good thing I keep him around." },
+        { "type": "narration", "x": 0.70, "y": 0.55, "w": 0.46, "h": 0.075, "text": "Whatever made strangers drift around me never touched him at all." },
+        { "type": "speech", "x": 0.78, "y": 0.74, "w": 0.32, "h": 0.10, "tail": [0.74, 0.85], "text": "Tell your mother I forgive Kesi. Mostly. She took the crispy corner." },
+        { "type": "speech", "x": 0.24, "y": 0.74, "w": 0.34, "h": 0.10, "tail": [0.22, 0.85], "text": "Farrow starts in twelve minutes. Sit in front and he'll ask Dax for dates." }
+      ],
+      "sfx": []
+    },
+    {
+      "page": 8,
+      "art": "raw/page_08.png",
+      "ink_pass": "halftone_seinen",
+      "panels": [
+        { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.26, "register": "A", "label": "P1: DAX & SHANLI BANTERING AS THEY WALK ACROSS GRAVEL" },
+        { "x": 0.54, "y": 0.29, "w": 0.46, "h": 0.30, "register": "A", "label": "P2: BRIAN TURNING BACK TO HOBBS" },
+        { "x": 0.0, "y": 0.29, "w": 0.51, "h": 0.30, "register": "A", "label": "P3: HOBBS TUCKING WARM FLATBREAD INTO COAT POCKET" },
+        { "x": 0.48, "y": 0.62, "w": 0.52, "h": 0.38, "register": "A", "label": "P4: SHANLI GLANCING BACK, ARMS HALF-CROSSED" },
+        { "x": 0.0, "y": 0.62, "w": 0.45, "h": 0.38, "register": "A", "label": "P5 [EYE-SLICE]: SHANLI STUDYING HOBBS HALF A SECOND" }
+      ],
+      "bubbles": [
+        { "type": "speech", "x": 0.80, "y": 0.08, "w": 0.28, "h": 0.08, "tail": [0.76, 0.18], "text": "I got two right last week!" },
+        { "type": "speech", "x": 0.46, "y": 0.09, "w": 0.30, "h": 0.085, "tail": [0.44, 0.19], "text": "You guessed the river flood for a tax law." },
+        { "type": "speech", "x": 0.16, "y": 0.16, "w": 0.22, "h": 0.075, "tail": [0.24, 0.18], "text": "Same decade. Close enough." },
+        { "type": "speech", "x": 0.78, "y": 0.36, "w": 0.20, "h": 0.07, "tail": [0.74, 0.45], "text": "Coming?" },
+        { "type": "speech", "x": 0.26, "y": 0.38, "w": 0.38, "h": 0.10, "tail": [0.26, 0.49], "text": "Hold a bench. Need to drop something on the third floor of the library." },
+        { "type": "speech", "x": 0.78, "y": 0.70, "w": 0.30, "h": 0.085, "tail": [0.72, 0.80], "text": "Checking the pine box again?" },
+        { "type": "speech", "x": 0.68, "y": 0.91, "w": 0.28, "h": 0.07, "tail": [0.58, 0.88], "text": "Returning a survey map." },
+        { "type": "speech", "x": 0.24, "y": 0.72, "w": 0.34, "h": 0.11, "tail": [0.24, 0.84], "text": "If the mystery writer left a new chapter, do not hoard it, Hobbs." }
+      ],
+      "sfx": []
+    },
+    {
+      "page": 9,
+      "art": "raw/page_09.png",
+      "ink_pass": "halftone_seinen",
+      "panels": [
+        { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.38, "register": "A", "label": "P1 [WIDE BACK-SHOT]: HOBBS WATCHING FRIENDS CROSS UNDER GINKGO TREES" },
+        { "x": 0.46, "y": 0.41, "w": 0.54, "h": 0.59, "register": "A", "label": "P2 [VERTICAL]: CALDERIS LIBRARY OAK DOORS & STONE STAIRS" },
+        { "x": 0.0, "y": 0.41, "w": 0.43, "h": 0.59, "register": "A", "label": "P3 [ASCENDING]: PAST FIRST-YEARS OVER JOKIN MANUALS INTO SHADOW" }
+      ],
+      "bubbles": [
+        { "type": "speech", "x": 0.80, "y": 0.09, "w": 0.18, "h": 0.065, "tail": [0.76, 0.18], "text": "Noted." }
+      ],
+      "sfx": [
+        { "text": "...rustle...", "x": 0.24, "y": 0.72, "size": 40, "angle": -6, "inverted": false }
+      ]
+    },
+    {
+      "page": 10,
+      "art": "raw/page_10.png",
+      "ink_pass": "halftone_seinen",
+      "panels": [
+        { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.36, "register": "A", "label": "P1 [WIDE]: THIRD FLOOR AISLES — FLOOD CHARTS, DUST SHAFTS, EMPTY" },
+        { "x": 0.50, "y": 0.39, "w": 0.50, "h": 0.30, "register": "A", "label": "P2: HOBBS WALKING SILENTLY DOWN BACK AISLE" },
+        { "x": 0.0, "y": 0.39, "w": 0.47, "h": 0.30, "register": "A", "label": "P3: REACHING BEHIND THICK LEATHER ALMANACS" },
+        { "x": 0.0, "y": 0.72, "w": 1.0, "h": 0.28, "register": "A", "label": "P4 [CLOSE-UP]: PLAIN UNMARKED PINE BOX — NO NAMEPLATE, NO STAMP" }
+      ],
+      "bubbles": [
+        { "type": "narration", "x": 0.28, "y": 0.90, "w": 0.38, "h": 0.065, "text": "No nameplate. No catalog stamp." }
+      ],
+      "sfx": [
+        { "text": "tsss...", "x": 0.84, "y": 0.26, "size": 36, "angle": 0, "inverted": false }
+      ]
+    },
+    {
+      "page": 11,
+      "art": "raw/page_11.png",
+      "ink_pass": "register_b",
+      "panels": [
+        { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.26, "register": "A", "label": "P1: HOBBS DRAWING FOLDED CREAM PAPER FROM INSIDE COAT POCKET" },
+        { "x": 0.0, "y": 0.29, "w": 1.0, "h": 0.71, "register": "B", "label": "P2 [HUGE REG B INSERT]: OKEHUANG IN WHITE, VIT & DAWN, BURNING KINGDOM" }
+      ],
+      "bubbles": [
+        { "type": "narration", "x": 0.70, "y": 0.09, "w": 0.48, "h": 0.08, "text": "For four years, whenever the quiet in my chest grew too heavy to carry alone..." },
+        { "type": "cosmic_narration", "x": 0.72, "y": 0.40, "w": 0.44, "h": 0.08, "text": "A king in white. Three sworn guardians. A war that ended in ash." },
+        { "type": "cosmic_narration", "x": 0.28, "y": 0.90, "w": 0.40, "h": 0.075, "text": "I called it THE WHITE KING'S WAR." }
+      ],
+      "sfx": []
+    },
+    {
+      "page": 12,
+      "art": "raw/page_12.png",
+      "ink_pass": "halftone_seinen",
+      "panels": [
+        { "x": 0.50, "y": 0.0, "w": 0.50, "h": 0.32, "register": "A", "label": "P1 [FLASH]: BRIAN AT DESK FOLDING MANUSCRIPT CORNER CAREFULLY" },
+        { "x": 0.0, "y": 0.0, "w": 0.47, "h": 0.32, "register": "A", "label": "P2 [FLASH]: SHANLI'S BOUND COPY + RIVER MAP MARGIN NOTES" },
+        { "x": 0.0, "y": 0.35, "w": 1.0, "h": 0.36, "register": "A", "label": "P3: HOBBS KNEELING BY OAK SHELF, FINGERS ON PINE LID" },
+        { "x": 0.0, "y": 0.74, "w": 1.0, "h": 0.26, "register": "A", "label": "P4 [TIGHT CLOSE-UP]: LID LIFTING TWO INCHES" }
+      ],
+      "bubbles": [],
+      "sfx": [
+        { "text": "...chk.", "x": 0.74, "y": 0.84, "size": 44, "angle": 5, "inverted": false }
+      ]
+    },
+    {
+      "page": 13,
+      "art": "raw/page_13.png",
+      "ink_pass": "halftone_seinen",
+      "panels": [
+        { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.24, "register": "A", "label": "P1 [FREEZE]: HOBBS'S HAND STOPS DEAD AN INCH ABOVE WOOD" },
+        { "x": 0.50, "y": 0.27, "w": 0.50, "h": 0.34, "register": "A", "label": "P2 [TOP-DOWN]: 9-DAY-OLD CHAPTER NEATLY ALIGNED INSIDE" },
+        { "x": 0.0, "y": 0.27, "w": 0.47, "h": 0.34, "register": "A", "label": "P3 [MACRO]: FAINT WAXY SCENT-WISP RISING OFF DRY PINE" },
+        { "x": 0.0, "y": 0.64, "w": 1.0, "h": 0.36, "register": "B", "label": "P4 [FLASH]: HANDS PRESSING DARK BUREAU CARBON PAPER OVER PAGES" }
+      ],
+      "bubbles": [
+        { "type": "narration", "x": 0.74, "y": 0.54, "w": 0.38, "h": 0.07, "text": "The pages were aligned just as I had left them." },
+        { "type": "narration", "x": 0.24, "y": 0.54, "w": 0.36, "h": 0.07, "text": "What was not normal was the smell." },
+        { "type": "cosmic_narration", "x": 0.68, "y": 0.90, "w": 0.50, "h": 0.08, "text": "Bureau-grade carbon paper. Someone had copied the pages right here." }
+      ],
+      "sfx": []
+    },
+    {
+      "page": 14,
+      "art": "raw/page_14.png",
+      "ink_pass": "halftone_seinen",
+      "panels": [
+        { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.42, "register": "A", "label": "P1: HOBBS TILTING PINE LID TOWARD SLANT OF MORNING SUNLIGHT" },
+        { "x": 0.0, "y": 0.45, "w": 1.0, "h": 0.24, "register": "A", "label": "P2 [EYE-SLICE]: HOBBS'S UNBLINKING DARK EYES LOCKING ON INNER LIP" },
+        { "x": 0.0, "y": 0.72, "w": 1.0, "h": 0.28, "register": "A", "label": "P3 [PAGE-TURN BUILD]: SUNBEAM CRAWLING ACROSS WOOD GRAIN" }
+      ],
+      "bubbles": [],
+      "sfx": []
+    },
+    {
+      "page": 15,
+      "art": "raw/page_15.png",
+      "ink_pass": "register_b",
+      "panels": [
+        { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.58, "register": "B", "label": "P1 [GIANT MACRO REVEAL]: MARGIN READERS MARK — 3 HORIZONTAL LINES CUT BY 1 VERTICAL STROKE" },
+        { "x": 0.48, "y": 0.61, "w": 0.52, "h": 0.39, "register": "A", "label": "P2 [WIDE STILL]: HOBBS MOTIONLESS BETWEEN TOWERING FLOOD CHARTS" },
+        { "x": 0.0, "y": 0.61, "w": 0.45, "h": 0.39, "register": "A", "label": "P3: HOBBS'S SILHOUETTE IN PALE DUST LIGHT" }
+      ],
+      "bubbles": [
+        { "type": "narration", "x": 0.25, "y": 0.90, "w": 0.40, "h": 0.085, "text": "That mark did not belong to any student society. Nor to the library." }
+      ],
+      "sfx": []
+    },
+    {
+      "page": 16,
+      "art": "raw/page_16.png",
+      "ink_pass": "halftone_seinen",
+      "panels": [
+        { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.32, "register": "A", "label": "P1: HOBBS LOWERING LID BACK INTO SHADOW" },
+        { "x": 0.0, "y": 0.35, "w": 1.0, "h": 0.34, "register": "A", "label": "P2 [OVER-SHOULDER]: OPEN BOX + FRESH FOLDED CHAPTER IN LEFT HAND" },
+        { "x": 0.0, "y": 0.72, "w": 1.0, "h": 0.28, "register": "A", "label": "P3 [SILENT ABSOLUTE HINT]: DUST MOTES FROZEN DEAD IN MIDAIR AROUND HOBBS" }
+      ],
+      "bubbles": [
+        { "type": "narration", "x": 0.70, "y": 0.10, "w": 0.46, "h": 0.08, "text": "Someone outside the campus had found a quiet box meant for nobody..." },
+        { "type": "narration", "x": 0.30, "y": 0.58, "w": 0.48, "h": 0.08, "text": "...and left a sign that they knew the box was still being fed." }
+      ],
+      "sfx": []
+    },
+    {
+      "page": 17,
+      "art": "raw/page_17.png",
+      "ink_pass": "halftone_seinen",
+      "panels": [
+        { "x": 0.50, "y": 0.0, "w": 0.50, "h": 0.48, "register": "A", "label": "P1 [CLOSE-UP]: SETTING FRESH FOLDED CHAPTER SQUARELY ON TOP" },
+        { "x": 0.0, "y": 0.0, "w": 0.47, "h": 0.48, "register": "A", "label": "P2: LOWERING PINE LID WITHOUT A SOUND" },
+        { "x": 0.50, "y": 0.51, "w": 0.50, "h": 0.49, "register": "A", "label": "P3: SLIDING BOX BACK BEHIND THICK ALMANACS" },
+        { "x": 0.0, "y": 0.51, "w": 0.47, "h": 0.49, "register": "A", "label": "P4 [LOW ANGLE]: STRAIGHTENING GRAY COAT, TURNING FOR STAIRS" }
+      ],
+      "bubbles": [],
+      "sfx": []
+    },
+    {
+      "page": 18,
+      "art": "raw/page_18.png",
+      "ink_pass": "halftone_seinen",
+      "panels": [
+        { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.74, "register": "A", "label": "P1 [TALL ATMOSPHERIC]: HOBBS WALKING DOWN DIM AISLE TOWARD SUNLIT STAIRS" },
+        { "x": 0.0, "y": 0.77, "w": 1.0, "h": 0.23, "register": "B", "label": "P2 [RAZOR EYE-SLICE]: HOBBS'S CALM, UNREADABLE, AWAKE DARK EYES" }
+      ],
+      "bubbles": [
+        { "type": "cosmic_narration", "x": 0.26, "y": 0.93, "w": 0.42, "h": 0.06, "text": "NEXT CHAPTER: THE COAT-CLOSET FOUR" }
+      ],
+      "sfx": []
+    }
+  ]
+}
