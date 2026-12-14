@@ -164,24 +164,26 @@
     },
     {
       "page": 9,
-      "art": "raw/page_09.png",
-      "ink_pass": "halftone_seinen",
+      "art": "raw/page_09.jpg",
+      "resize_to_target": true,
+      "ink_pass": "none",
       "panels": [
         { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.38, "register": "A", "label": "P1 [WIDE BACK-SHOT]: HOBBS WATCHING FRIENDS CROSS UNDER GINKGO TREES" },
         { "x": 0.46, "y": 0.41, "w": 0.54, "h": 0.59, "register": "A", "label": "P2 [VERTICAL]: CALDERIS LIBRARY OAK DOORS & STONE STAIRS" },
         { "x": 0.0, "y": 0.41, "w": 0.43, "h": 0.59, "register": "A", "label": "P3 [ASCENDING]: PAST FIRST-YEARS OVER JOKIN MANUALS INTO SHADOW" }
       ],
       "bubbles": [
-        { "type": "speech", "x": 0.80, "y": 0.09, "w": 0.18, "h": 0.065, "tail": [0.76, 0.18], "text": "Noted." }
+        { "type": "speech", "x": 0.16, "y": 0.11, "w": 0.14, "h": 0.055, "tail": [0.24, 0.16], "font_size": 20, "text": "Noted." }
       ],
       "sfx": [
-        { "text": "...rustle...", "x": 0.24, "y": 0.72, "size": 40, "angle": -6, "inverted": false }
+        { "text": "...rustle...", "x": 0.24, "y": 0.72, "size": 36, "angle": -6, "style": "ambient", "inverted": false }
       ]
     },
     {
       "page": 10,
-      "art": "raw/page_10.png",
-      "ink_pass": "halftone_seinen",
+      "art": "raw/page_10.jpg",
+      "resize_to_target": true,
+      "ink_pass": "none",
       "panels": [
         { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.36, "register": "A", "label": "P1 [WIDE]: THIRD FLOOR AISLES — FLOOD CHARTS, DUST SHAFTS, EMPTY" },
         { "x": 0.50, "y": 0.39, "w": 0.50, "h": 0.30, "register": "A", "label": "P2: HOBBS WALKING SILENTLY DOWN BACK AISLE" },
@@ -189,31 +191,33 @@
         { "x": 0.0, "y": 0.72, "w": 1.0, "h": 0.28, "register": "A", "label": "P4 [CLOSE-UP]: PLAIN UNMARKED PINE BOX — NO NAMEPLATE, NO STAMP" }
       ],
       "bubbles": [
-        { "type": "narration", "x": 0.28, "y": 0.90, "w": 0.38, "h": 0.065, "text": "No nameplate. No catalog stamp." }
+        { "type": "narration", "x": 0.24, "y": 0.76, "w": 0.36, "h": 0.058, "text": "No nameplate. No catalog stamp." }
       ],
       "sfx": [
-        { "text": "tsss...", "x": 0.84, "y": 0.26, "size": 36, "angle": 0, "inverted": false }
+        { "text": "tsss...", "x": 0.25, "y": 0.24, "size": 34, "angle": -4, "style": "ambient", "inverted": false }
       ]
     },
     {
       "page": 11,
-      "art": "raw/page_11.png",
-      "ink_pass": "register_b",
+      "art": "raw/page_11.jpg",
+      "resize_to_target": true,
+      "ink_pass": "none",
       "panels": [
         { "x": 0.0, "y": 0.0, "w": 1.0, "h": 0.26, "register": "A", "label": "P1: HOBBS DRAWING FOLDED CREAM PAPER FROM INSIDE COAT POCKET" },
         { "x": 0.0, "y": 0.29, "w": 1.0, "h": 0.71, "register": "B", "label": "P2 [HUGE REG B INSERT]: OKEHUANG IN WHITE, VIT & DAWN, BURNING KINGDOM" }
       ],
       "bubbles": [
-        { "type": "narration", "x": 0.70, "y": 0.09, "w": 0.48, "h": 0.08, "text": "For four years, whenever the quiet in my chest grew too heavy to carry alone..." },
-        { "type": "cosmic_narration", "x": 0.72, "y": 0.40, "w": 0.44, "h": 0.08, "text": "A king in white. Three sworn guardians. A war that ended in ash." },
-        { "type": "cosmic_narration", "x": 0.28, "y": 0.90, "w": 0.40, "h": 0.075, "text": "I called it THE WHITE KING'S WAR." }
+        { "type": "narration", "x": 0.74, "y": 0.14, "w": 0.38, "h": 0.095, "text": "For four years, whenever the quiet in my chest grew too heavy to carry alone..." },
+        { "type": "cosmic_narration", "x": 0.72, "y": 0.36, "w": 0.44, "h": 0.075, "text": "A king in white. Three sworn guardians. A war that ended in ash." },
+        { "type": "cosmic_narration", "x": 0.27, "y": 0.94, "w": 0.42, "h": 0.062, "text": "I called it The White King's War." }
       ],
       "sfx": []
     },
     {
       "page": 12,
-      "art": "raw/page_12.png",
-      "ink_pass": "halftone_seinen",
+      "art": "raw/page_12.jpg",
+      "resize_to_target": true,
+      "ink_pass": "none",
       "panels": [
         { "x": 0.50, "y": 0.0, "w": 0.50, "h": 0.32, "register": "A", "label": "P1 [FLASH]: BRIAN AT DESK FOLDING MANUSCRIPT CORNER CAREFULLY" },
         { "x": 0.0, "y": 0.0, "w": 0.47, "h": 0.32, "register": "A", "label": "P2 [FLASH]: SHANLI'S BOUND COPY + RIVER MAP MARGIN NOTES" },
@@ -222,7 +226,7 @@
       ],
       "bubbles": [],
       "sfx": [
-        { "text": "...chk.", "x": 0.74, "y": 0.84, "size": 44, "angle": 5, "inverted": false }
+        { "text": "...chk.", "x": 0.22, "y": 0.80, "size": 42, "angle": -6, "style": "ambient", "inverted": false }
       ]
     },
     {
