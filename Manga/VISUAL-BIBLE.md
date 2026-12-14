@@ -99,12 +99,12 @@ Readers must recognize every power tier in pure black-and-white ink before a sin
 
 ---
 
-## 7. Book 1 Prop & Location Reference Queue (Pre-Chapter-1 Assets)
+## 7. Book 1 Prop & Location Reference Sheets (`Manga/Assets/`)
 
-- [ ] **Cosmic Weapons & Relics Sheet:** Refined high-res designs for Hobbs's `Niang` & Dark Mask, Brian's Fluid White-Light Blade.
-- [ ] **Book 1 Key Props Sheet:** Unmarked pine box + Margin Readers 3-line mark, *The White King's War* folded cream manuscript, *The Ashgate Lantern* (Grade II Remnant), Bureau registry card & carbon paper, 12-foot White Stone pillar.
-- [ ] **Book 1 Key Locations Sheet:** Meridian wet tram riverfront, Harrow Street corner bakery, Calderis North Quadrangle steps, Calderis Library 3rd-floor flood-chart aisle, The Pale Quarry.
-- [ ] **Book 1 Supporting Cast:** Shanli (Campus Variant), Mira Kessler, Corwin Mercer, Alden Vane, Director Vance, Wren Castellan, Dean Marchetti, Adaeze & Kesi.
+- [x] **Book 1 Key Props & Clues Sheet:** [book01_props_sheet.jpg](Assets/book01_props_sheet.jpg) — **Locked & Approved** (Unmarked pine box + Margin Readers 3-line mark, *The White King's War* sheets & ledger, Bureau Registry Card & Carbon Paper, *The Ashgate Lantern*, 12-foot White Stone Pillar).
+- [x] **Book 1 Key Locations Sheet:** [book01_locations_sheet.jpg](Assets/book01_locations_sheet.jpg) — **Locked & Approved** (Meridian Riverfront & Wet Tram Street, Calderis North Quadrangle, Calderis Library 3rd-Floor Aisle, Harrow Street Boarding House).
+- [ ] **Cosmic Weapons & Relics Sheet:** Refined high-res designs for Hobbs's `Niang` & Dark Mask, Brian's Fluid White-Light Blade (needed later in Book 1/2+).
+- [ ] **Book 1 Supporting Cast:** Mira Kessler, Corwin Mercer, Professor Farrow, Alden Vane, Director Vance, Wren Castellan, Dean Marchetti, Adaeze & Kesi (needed before Ch. 2–6).
 
 ---
 
